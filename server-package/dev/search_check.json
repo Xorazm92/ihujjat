@@ -1,0 +1,188 @@
+{
+  "date": "2026-10-14",
+  "indexed_documents": 670,
+  "queries": [
+    {
+      "query": "ijara",
+      "results": 32,
+      "milliseconds": 3.77,
+      "first_ids": [
+        "25",
+        "36",
+        "2517",
+        "2696",
+        "2525"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "ижара",
+      "results": 32,
+      "milliseconds": 3.63,
+      "first_ids": [
+        "25",
+        "36",
+        "2517",
+        "2696",
+        "2525"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "ko‘chmas mulk",
+      "results": 31,
+      "milliseconds": 5.44,
+      "first_ids": [
+        "58",
+        "2637",
+        "1064",
+        "748",
+        "107"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "kochmas mulk",
+      "results": 31,
+      "milliseconds": 5.45,
+      "first_ids": [
+        "58",
+        "2637",
+        "1064",
+        "748",
+        "107"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "mehnat shartnomasi",
+      "results": 44,
+      "milliseconds": 6.01,
+      "first_ids": [
+        "120",
+        "1907",
+        "1922",
+        "2425",
+        "2559"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "mashina ijara",
+      "results": 1,
+      "milliseconds": 4.2,
+      "first_ids": [
+        "2548"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "contract",
+      "results": 283,
+      "milliseconds": 13.28,
+      "first_ids": [
+        "22",
+        "81",
+        "1048",
+        "831",
+        "1039"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "alment",
+      "results": 4,
+      "milliseconds": 30.93,
+      "first_ids": [
+        "2094",
+        "1855",
+        "2006",
+        "1515"
+      ],
+      "match_types": [
+        "Yaqin moslik"
+      ]
+    },
+    {
+      "query": "ishonchnma",
+      "results": 17,
+      "milliseconds": 35.57,
+      "first_ids": [
+        "127",
+        "108",
+        "110",
+        "112",
+        "123"
+      ],
+      "match_types": [
+        "Yaqin moslik"
+      ]
+    },
+    {
+      "query": "2703",
+      "results": 1,
+      "milliseconds": 0.01,
+      "first_ids": [
+        "2703"
+      ],
+      "match_types": [
+        "ID bo‘yicha"
+      ]
+    },
+    {
+      "query": "2538",
+      "results": 1,
+      "milliseconds": 0.01,
+      "first_ids": [
+        "2538"
+      ],
+      "match_types": [
+        "ID bo‘yicha"
+      ]
+    },
+    {
+      "query": "suv taminoti",
+      "results": 1,
+      "milliseconds": 4.09,
+      "first_ids": [
+        "662"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    },
+    {
+      "query": "notarial vasiyatnoma",
+      "results": 15,
+      "milliseconds": 4.3,
+      "first_ids": [
+        "226",
+        "264",
+        "265",
+        "70",
+        "267"
+      ],
+      "match_types": [
+        "title_category"
+      ]
+    }
+  ],
+  "tests": "offline only",
+  "live_telegram": "not_run",
+  "search_tests_passed": 7,
+  "full_suite_tests_passed": 60
+}

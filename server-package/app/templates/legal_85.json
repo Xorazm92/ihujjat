@@ -1,0 +1,619 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "КОРХОНАНИ СОТИШ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{4}} {{5}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Кейинги ўринларда “Сотувчи” деб {{7}} {{8}} асосида ҳаракат қилувчи {{9}} орқали бир томондан, кейинги ўринларда “Сотиб олувчи” деб аталадиган {{10}} {{11}} асосида ҳаракат қилувчи {{12}} иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. Шартнома предмети",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Сотувчи {{16}} ни (кейинги ўринларда “корхона” деб юритилади) мулкий мажмуа сифатида топшириш, Сотиб олувчи эса уни қабул қилиб олиш ва ҳақини тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Сотувчининг фирма номи, товар белгилари, хизмат кўрсатиш белгилари ва Сотувчини ҳамда унинг маҳсулотини, у бажарадиган иш ёки кўрсатадиган хизматларни шахсийлаштирадиган бошқа воситалардан фойдаланиш ҳуқуқлари Сотиб олувчига ўтади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. Сотилаётган корхона таркиби мазкур шартномага илова қилинаётган инвентаризация далолатномасига мувофиқ аниқланган бўлиб, унинг таркибига қуйидагилар киради:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{17}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. Шартнома суммаси ва ҳисоб-китоб қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Корхона қиймати шартномада инвентаризациялашнинг белгиланган қоидаларига мувофиқ ўтказиладиган корхонани тўлиқ инвентаризациялаш асосида аниқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Шу тарзда аниқланган корхона қиймати {{18}} (ёзма равишда) сўмни ташкил этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Шартнома имзолангунга қадар инвентаризация далолатномаси, бухгалтерия баланси, мустақил аудиторнинг корхона таркиби ва унинг қиймати тўғрисидаги хулосасини, шунингдек кредиторлар, улар қўяётган талаблар хусусияти, миқдори ва муддатлари кўрсатилган ҳолда корхона таркибига киритиладиган барча қарз (мажбурият)лар рўйхатини тарафлар тузган ва кўриб чиққан бўлиши керак.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Сотувчи ва Сотиб олувчи ўртасида ҳисоб-китоблар қуйидаги шаклда ва тартибда амалга оширилади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. Тарафларнинг мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Сотувчининг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "корхонани Сотиб олувчига топширишни топшириш далолатномасига мувофиқ амалга ошириш ва унда корхонанинг таркиби ва кредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, шунингдек топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар ва йўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхатини кўрсатиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ўз ҳисобидан корхонани топширишга тайёрлаш, шу жумладан топшириш далолатномасини тузиш ва имзолашга тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мазкур шартноманинг 2.2-бандида кўрсатилган барча ҳужжатларни Сотув олувчига топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "корхона таркибига киритилган мажбуриятлар бўйича унинг сотилиши тўғрисида барча кредиторларни хабардор қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Сотиб олувчининг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "корхона қийматини шартномада белгиланган тартиб ва муддатларда тўлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "корхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун бажара олмайдиган мажбуриятлар киритилганлиги сабабли тегишли лицензияни олиш ва юклатилган мажбуриятларни ўз вақтида бажариш учун барча зарур ҳаракатларни амалга ошириш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. Тарафларнинг жавобгарлиги ва низоларни ҳал қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Корхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун Сотиб олувчи бажара олмайдиган мажбуриятлар киритилганлиги сабабли, Сотувчи шу кредиторлар олдида солидар жавобгар бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Корхона Сотиб олувчига топширилганидан сўнг Сотувчи ва Сотиб олувчи топширилган корхона таркибига киритилган, Сотиб олувчига кредиторнинг розилигисиз ўтказилган қарзлар бўйича солидар жавобгар бўладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Тарафлар шартнома мажбуриятларини бажармаган ёки лозим даражада бажармаган тақдирда амалдаги қонун ҳужжатларига мувофиқ жавобгарликка тортиладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Ушбу шартнома юзасидан ёки у билан боғлиқ ҳолда тарафлар ўртасида келиб чиқадиган низо ва зиддиятлар тарафлар ўртасида музокаралар олиб бориш йўли билан ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Музокаралар олиб бориш йўли билан низони ҳал этиш имконияти бўлмаган тақдирда, низо талабнома билдириш тартибига риоя қилингандан кейин судда кўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. Бошқа шартлар",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Сотувчининг корхонани Сотиб олувчига топшириши топшириш далолатномасига мувофиқ амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Топшириш далолатномасида:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "корхонанинг таркиби;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "кредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "йўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхати кўрсатилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Тарафлар топшириш далолатномасини имзолаган кундан бошлаб корхона Сотиб олувчига топширилган ҳисобланади. Шу пайтдан бошлаб корхона таркибида топширилган мол-мулкнинг тасодифан нобуд бўлиши ёки тасодифан бузилиши хавфи Сотиб олувчига ўтади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Корхона Сотиб олувчига топширилган пайтдан бошлаб корхонага мулк ҳуқуқи Сотиб олувчига ўтади ва давлат рўйхатидан ўтказилади. Корхонага мулк ҳуқуқининг ўтиш пайти бу ҳуқуқнинг давлат рўйхатидан ўтказилиши пайти билан белгиланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.4. Сотиб олувчига корхона таркибида Сотувчининг мазкур шартномада ёки топшириш далолатномасида кўрсатилмаган қарзлари (мажбуриятлари) ҳам топширилган тақдирда, агар Сотиб олувчи шартнома тузиш ва корхонани топшириш вақтида бундай қарз (мажбурият)лар борлигини билганини Сотувчи исботламаса, Сотиб олувчи харид нархини камайтиришни талаб қилиш ҳуқуқига эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.5. Сотувчи корхона таркибида топширилган мол-мулкдаги камчиликлар тўғрисида ёки топширилиши лозим бўлган айрим турдаги мол-мулкнинг бу таркибда йўқлиги тўғрисида Сотиб олувчидан билдириш хати олган ҳолларда тегишли даражада сифатли бўлмаган мол-мулкни дарҳол алмаштириши ёки Сотиб олувчига етишмаётган мол-мулкни бериши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.6. Корхонанинг Сотувчи жавобгар бўлган камчиликлар туфайли мазкур шартномада айтиб ўтилган мақсадлар учун яроқсизлиги ва бу камчиликлар амалдаги қонун ҳужжатларига мувофиқ белгиланган шартларда, тартиб ва муддатларда Сотувчи томонидан бартараф қилинмаганлиги ёки бундай камчиликларни бартараф қилиб бўлмаслиги аниқланган бўлса, Сотиб олувчи ушбу шартномани бекор қилиш ёки ўзгартиришни ва тарафлар шартномага мувофиқ бажарганларини қайтаришни суд тартибида талаб қилиш ҳуқуқига эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. Якуний қоидалар",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Ушбу шартнома тарафлар имзолаган ёзма шаклдаги битта ҳужжат тарзида тузилиб, у нотариал гувоҳлантирилиши ҳамда давлат рўйхатидан ўтказилиши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Мазкур шартнома давлат рўйхатидан ўтказилган пайтдан бошлаб тузилган деб ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Мазкур шартнома 3 нусхада тузилган бўлиб, биринчи нусхаси Сотувчига, иккинчиси Сотиб олувчига ва учинчиси (давлат рўйхатидан ўтказувчи орган номи)га сақлаш учун берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. Тарафларнинг реквизитлари",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Сотувчи:</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк номи</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк рақами (коди) МФО</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг СТИР рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг телефон рақамлари</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Товарни юклаш реквизитлари:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________________________</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 318.18282548476px;\" 0=\"\">\n<p style=\"text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Сотиб олувчи:</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк рақам (коди) МФО</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг СТИР рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг телефон рақамлари</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Товарни юклаш реквизитлари:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">__________________________________</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Сотувчи:\n{{20}}\n{{21}}\n{{22}}\n{{23}}\n{{24}},\n{{25}}\nТоварни юклаш реквизитлари:\n \n_______________________________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Сотиб олувчи:\n{{27}}\n{{28}}\n{{29}} \n{{30}}\n{{31}},\n{{32}}\nТоварни юклаш реквизитлари:\n \n__________________________________"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(вилоят, туман (шаҳар))",
+      "id": "5",
+      "label": "Шартнома тузилган ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Сотувчининг номи (ташкилот, корхона, ёки тадбиркорнинг Ф.И.О.)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(низом, ишончнома ва бошқалар)",
+      "id": "8",
+      "label": "Корхонанинг фаолиятини белгиловчи ҳужжат тури",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Сотувчи номидан ҳаракатланувчининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Сотиб олувчи корхонанинг номи (ташкилот, корхона ёки тадбиркорнинг Ф.И.О.)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(низом, ишончнома ва бошқалар)",
+      "id": "11",
+      "label": "Кохонанинг фаолиятини белгиловчи ҳужжат тури",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Сотиб олувчининг номидан ҳаракатланувчининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Корхонанинг тўлиқ номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(бино, транспорт воситалари, жиҳозлар ва бошқалар)",
+      "id": "17",
+      "label": "Сотилаётган корхонанинг мол-мулк рўйхати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам ҳамда қавс ичида сўз билан ёзилади)",
+      "id": "18",
+      "label": "Корхонанинг баҳоланган қиймати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "20",
+      "label": "Сотувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "21",
+      "label": "Сотувчининг валюта ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "23",
+      "label": "Банк рақами (коди) МФО",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Сотувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "25",
+      "label": "Сотувчининг телефон рақамлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "27",
+      "label": "Сотиб олувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "28",
+      "label": "Сотиб олувчининг валюта ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "30",
+      "label": "Банк рақам (коди) МФО",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(рақам билан ёзилади)",
+      "id": "31",
+      "label": "Сотиб олувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Сотиб олувчининг телефон рақамлари",
+      "options": []
+    }
+  ],
+  "full_text": "КОРХОНАНИ СОТИШ ШАРТНОМАСИ\n \n{{4}} {{5}}\n \nКейинги ўринларда “Сотувчи” деб {{7}} {{8}} асосида ҳаракат қилувчи {{9}} орқали бир томондан, кейинги ўринларда “Сотиб олувчи” деб аталадиган {{10}} {{11}} асосида ҳаракат қилувчи {{12}} иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:\n1. Шартнома предмети\n1.1. Сотувчи {{16}} ни (кейинги ўринларда “корхона” деб юритилади) мулкий мажмуа сифатида топшириш, Сотиб олувчи эса уни қабул қилиб олиш ва ҳақини тўлаш мажбуриятини олади.\n1.2. Сотувчининг фирма номи, товар белгилари, хизмат кўрсатиш белгилари ва Сотувчини ҳамда унинг маҳсулотини, у бажарадиган иш ёки кўрсатадиган хизматларни шахсийлаштирадиган бошқа воситалардан фойдаланиш ҳуқуқлари Сотиб олувчига ўтади.\n1.3. Сотилаётган корхона таркиби мазкур шартномага илова қилинаётган инвентаризация далолатномасига мувофиқ аниқланган бўлиб, унинг таркибига қуйидагилар киради: \n{{17}}\n2. Шартнома суммаси ва ҳисоб-китоб қилиш тартиби\n2.1. Корхона қиймати шартномада инвентаризациялашнинг белгиланган қоидаларига мувофиқ ўтказиладиган корхонани тўлиқ инвентаризациялаш асосида аниқланади. \nШу тарзда аниқланган корхона қиймати {{18}} (ёзма равишда) сўмни ташкил этади.\n2.2. Шартнома имзолангунга қадар инвентаризация далолатномаси, бухгалтерия баланси, мустақил аудиторнинг корхона таркиби ва унинг қиймати тўғрисидаги хулосасини, шунингдек кредиторлар, улар қўяётган талаблар хусусияти, миқдори ва муддатлари кўрсатилган ҳолда корхона таркибига киритиладиган барча қарз (мажбурият)лар рўйхатини тарафлар тузган ва кўриб чиққан бўлиши керак.\n2.3. Сотувчи ва Сотиб олувчи ўртасида ҳисоб-китоблар қуйидаги шаклда ва тартибда амалга оширилади:\n3. Тарафларнинг мажбуриятлари\n3.1. Сотувчининг мажбуриятлари:\nкорхонани Сотиб олувчига топширишни топшириш далолатномасига мувофиқ амалга ошириш ва унда корхонанинг таркиби ва кредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, шунингдек топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар ва йўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхатини кўрсатиш;\nўз ҳисобидан корхонани топширишга тайёрлаш, шу жумладан топшириш далолатномасини тузиш ва имзолашга тақдим этиш;\nмазкур шартноманинг 2.2-бандида кўрсатилган барча ҳужжатларни Сотув олувчига топшириш;\nкорхона таркибига киритилган мажбуриятлар бўйича унинг сотилиши тўғрисида барча кредиторларни хабардор қилиш.\n3.2. Сотиб олувчининг мажбуриятлари:\nкорхона қийматини шартномада белгиланган тартиб ва муддатларда тўлаш;\nкорхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун бажара олмайдиган мажбуриятлар киритилганлиги сабабли тегишли лицензияни олиш ва юклатилган мажбуриятларни ўз вақтида бажариш учун барча зарур ҳаракатларни амалга ошириш.\n4. Тарафларнинг жавобгарлиги ва низоларни ҳал қилиш тартиби\n4.1. Корхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун Сотиб олувчи бажара олмайдиган мажбуриятлар киритилганлиги сабабли, Сотувчи шу кредиторлар олдида солидар жавобгар бўлади. \n4.2. Корхона Сотиб олувчига топширилганидан сўнг Сотувчи ва Сотиб олувчи топширилган корхона таркибига киритилган, Сотиб олувчига кредиторнинг розилигисиз ўтказилган қарзлар бўйича солидар жавобгар бўладилар.\n4.3. Тарафлар шартнома мажбуриятларини бажармаган ёки лозим даражада бажармаган тақдирда амалдаги қонун ҳужжатларига мувофиқ жавобгарликка тортиладилар.\n4.4. Ушбу шартнома юзасидан ёки у билан боғлиқ ҳолда тарафлар ўртасида келиб чиқадиган низо ва зиддиятлар тарафлар ўртасида музокаралар олиб бориш йўли билан ҳал этилади.\nМузокаралар олиб бориш йўли билан низони ҳал этиш имконияти бўлмаган тақдирда, низо талабнома билдириш тартибига риоя қилингандан кейин судда кўриб чиқилади.\n5. Бошқа шартлар\n5.1. Сотувчининг корхонани Сотиб олувчига топшириши топшириш далолатномасига мувофиқ амалга оширилади.\nТопшириш далолатномасида:\nкорхонанинг таркиби; \nкредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар;\nйўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхати кўрсатилади.\n5.2. Тарафлар топшириш далолатномасини имзолаган кундан бошлаб корхона Сотиб олувчига топширилган ҳисобланади. Шу пайтдан бошлаб корхона таркибида топширилган мол-мулкнинг тасодифан нобуд бўлиши ёки тасодифан бузилиши хавфи Сотиб олувчига ўтади.\n5.3. Корхона Сотиб олувчига топширилган пайтдан бошлаб корхонага мулк ҳуқуқи Сотиб олувчига ўтади ва давлат рўйхатидан ўтказилади. Корхонага мулк ҳуқуқининг ўтиш пайти бу ҳуқуқнинг давлат рўйхатидан ўтказилиши пайти билан белгиланади.\n5.4. Сотиб олувчига корхона таркибида Сотувчининг мазкур шартномада ёки топшириш далолатномасида кўрсатилмаган қарзлари (мажбуриятлари) ҳам топширилган тақдирда, агар Сотиб олувчи шартнома тузиш ва корхонани топшириш вақтида бундай қарз (мажбурият)лар борлигини билганини Сотувчи исботламаса, Сотиб олувчи харид нархини камайтиришни талаб қилиш ҳуқуқига эга.\n5.5. Сотувчи корхона таркибида топширилган мол-мулкдаги камчиликлар тўғрисида ёки топширилиши лозим бўлган айрим турдаги мол-мулкнинг бу таркибда йўқлиги тўғрисида Сотиб олувчидан билдириш хати олган ҳолларда тегишли даражада сифатли бўлмаган мол-мулкни дарҳол алмаштириши ёки Сотиб олувчига етишмаётган мол-мулкни бериши мумкин.\n5.6. Корхонанинг Сотувчи жавобгар бўлган камчиликлар туфайли мазкур шартномада айтиб ўтилган мақсадлар учун яроқсизлиги ва бу камчиликлар амалдаги қонун ҳужжатларига мувофиқ белгиланган шартларда, тартиб ва муддатларда Сотувчи томонидан бартараф қилинмаганлиги ёки бундай камчиликларни бартараф қилиб бўлмаслиги аниқланган бўлса, Сотиб олувчи ушбу шартномани бекор қилиш ёки ўзгартиришни ва тарафлар шартномага мувофиқ бажарганларини қайтаришни суд тартибида талаб қилиш ҳуқуқига эга.\n6. Якуний қоидалар\n6.1. Ушбу шартнома тарафлар имзолаган ёзма шаклдаги битта ҳужжат тарзида тузилиб, у нотариал гувоҳлантирилиши ҳамда давлат рўйхатидан ўтказилиши лозим. \nМазкур шартнома давлат рўйхатидан ўтказилган пайтдан бошлаб тузилган деб ҳисобланади.\n6.2. Мазкур шартнома 3 нусхада тузилган бўлиб, биринчи нусхаси Сотувчига, иккинчиси Сотиб олувчига ва учинчиси (давлат рўйхатидан ўтказувчи орган номи)га сақлаш учун берилади.\n7. Тарафларнинг реквизитлари\n \n\n\n\nСотувчи:\n{{20}}\n{{21}}\n{{22}}\n{{23}}\n{{24}},\n{{25}}\nТоварни юклаш реквизитлари:\n \n_______________________________\n \n \n\n\nСотиб олувчи:\n{{27}}\n{{28}}\n{{29}} \n{{30}}\n{{31}},\n{{32}}\nТоварни юклаш реквизитлари:\n \n__________________________________",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">КОРХОНАНИ СОТИШ ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span><span class=\"structures structure-5\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган ҳудуд</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кейинги ўринларда “Сотувчи” деб </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг номи (ташкилот, корхона, ёки тадбиркорнинг Ф.И.О.)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Корхонанинг фаолиятини белгиловчи ҳужжат тури</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">асосида ҳаракат қилувчи </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи номидан ҳаракатланувчининг Ф.И.О.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">орқали бир томондан, кейинги ўринларда “Сотиб олувчи” деб аталадиган </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчи корхонанинг номи (ташкилот, корхона ёки тадбиркорнинг Ф.И.О.)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кохонанинг фаолиятини белгиловчи ҳужжат тури</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">асосида ҳаракат қилувчи </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг номидан ҳаракатланувчининг Ф.И.О.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">1.&nbsp;Шартнома предмети</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1.&nbsp;Сотувчи </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Корхонанинг тўлиқ номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ни (кейинги ўринларда “корхона” деб юритилади) мулкий мажмуа сифатида топшириш, Сотиб олувчи эса уни қабул қилиб олиш ва ҳақини тўлаш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\"> мажбуриятини олади</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.2.&nbsp;Сотувчининг ф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">ирма номи, товар белгилари, хизмат кўрсатиш белгилари <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span>ва Сотувчини ҳамда унинг маҳсулотини, у бажарадиган иш ёки кўрсатадиган хизматларни шахсийлаштирадиган бошқа воситалардан фойдаланиш ҳуқуқлари Сотиб олувчига ўтади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.3.&nbsp;Сотилаётган корхона таркиби мазкур шартномага илова қилинаётган инвентаризация далолатномасига мувофиқ аниқланган бўлиб, унинг таркибига қуйидагилар киради: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотилаётган корхонанинг мол-мулк рўйхати</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2.&nbsp;Шартнома суммаси ва ҳисоб-китоб қилиш тартиби</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.&nbsp;К</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">орхона қиймати шартномада инвентаризациялашнинг белгиланган қоидаларига мувофиқ ўтказиладиган корхонани тўлиқ инвентаризациялаш асосида аниқланади.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шу тарзда аниқланган корхона қиймати </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Корхонанинг баҳоланган қиймати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">(ёзма равишда) </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сўмни ташкил этади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2.&nbsp;Ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">артнома имзолангунга қадар инвентаризация далолатномаси, бухгалтерия баланси, мустақил аудиторнинг корхона таркиби ва унинг қиймати тўғрисидаги хулосасини, шунингдек кредиторлар, улар қўяётган талаблар хусусияти, миқдори ва муддатлари кўрсатилган ҳолда корхона таркибига киритиладиган барча қарз (мажбурият)лар рўйхатини тарафлар тузган ва кўриб чиққан бўлиши керак.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">2.3.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">&nbsp;Сотувчи ва Сотиб олувчи ўртасида ҳисоб-китоблар қуйидаги шаклда ва тартибда амалга оширилади:</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">3.&nbsp;Тарафларнинг мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.&nbsp;Сотувчининг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">корхонани Сотиб олувчига топширишни топшириш далолатномасига мувофиқ амалга ошириш ва унда корхонанинг таркиби ва кредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, шунингдек топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар ва йўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхатини кўрсатиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">ўз ҳисобидан корхонани топширишга тайёрлаш, шу жумладан топшириш далолатномасини тузиш ва имзолашга тақдим этиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мазкур шартноманинг 2.2-бандида кўрсатилган барча ҳужжатларни Сотув олувчига топшириш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">корхона таркибига киритилган мажбуриятлар бўйича унинг сотилиши тўғрисида барча кредиторларни хабардор қилиш.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.&nbsp;Сотиб олувчининг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">корхона қийматини шартномада белгиланган тартиб ва муддатларда тўлаш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">корхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун бажара олмайдиган мажбуриятлар киритилганлиги сабабли тегишли лицензияни олиш ва юклатилган мажбуриятларни ўз вақтида бажариш учун барча зарур ҳаракатларни амалга ошириш.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">4.&nbsp;Тарафларнинг жавобгарлиги ва низоларни ҳал қилиш тартиби</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1.&nbsp;Корхона таркибига махсус рухсатнома (лицензия)га эга бўлмаганлиги учун Сотиб олувчи бажара олмайдиган мажбуриятлар киритилганлиги сабабли, Сотувчи шу кредиторлар олдида солидар жавобгар бўлади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">&nbsp;Корхона Сотиб олувчига топширилганидан сўнг Сотувчи ва Сотиб олувчи топширилган корхона таркибига киритилган, Сотиб олувчига кредиторнинг розилигисиз ўтказилган қарзлар бўйича солидар жавобгар бўладилар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3.&nbsp;Тарафлар шартнома мажбуриятларини бажармаган ёки лозим даражада бажармаган тақдирда амалдаги қонун ҳужжатларига мувофиқ жавобгарликка тортиладилар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.4.&nbsp;Ушбу шартнома юзасидан ёки у билан боғлиқ ҳолда тарафлар ўртасида келиб чиқадиган низо ва зиддиятлар тарафлар ўртасида музокаралар олиб бориш йўли билан ҳал этилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Музокаралар олиб бориш йўли билан низони ҳал этиш имконияти бўлмаган тақдирда, низо талабнома билдириш тартибига риоя қилингандан кейин судда кўриб чиқилади.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 24px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">5.&nbsp;Бошқа шартлар</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1.&nbsp;Сотувчининг корхонани Сотиб олувчига топшириши топшириш далолатномасига мувофиқ амалга оширилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Топшириш далолатномасида:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">корхонанинг таркиби; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кредиторлар корхона сотилиши тўғрисида хабардор қилинганлиги, топширилган мол-мулкда аниқланган камчиликлар ҳақида маълумотлар;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йўқолганлиги туфайли топшириш мажбуриятлари вужудга келиши мумкин бўлмайдиган мол-мулкнинг рўйхати кўрсатилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2.&nbsp;Тарафлар топшириш далолатномасини имзолаган кундан бошлаб корхона Сотиб олувчига топширилган ҳисобланади. Шу пайтдан бошлаб корхона таркибида топширилган мол-мулкнинг тасодифан нобуд бўлиши ёки тасодифан бузилиши хавфи Сотиб олувчига ўтади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.3.&nbsp;Корхона Сотиб олувчига топширилган пайтдан бошлаб корхонага мулк ҳуқуқи Сотиб олувчига ўтади ва давлат рўйхатидан ўтказилади. Корхонага мулк ҳуқуқининг ўтиш пайти бу ҳуқуқнинг давлат рўйхатидан ўтказилиши пайти билан белгиланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.4.&nbsp;Сотиб олувчига корхона таркибида Сотувчининг мазкур шартномада ёки топшириш далолатномасида кўрсатилмаган қарзлари (мажбуриятлари) ҳам топширилган тақдирда, агар Сотиб олувчи шартнома тузиш ва корхонани топшириш вақтида бундай қарз (мажбурият)лар борлигини билганини Сотувчи исботламаса, Сотиб олувчи харид нархини камайтиришни талаб қилиш ҳуқуқига эга.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.5.&nbsp;Сотувчи корхона таркибида топширилган мол-мулкдаги камчиликлар тўғрисида ёки топширилиши лозим бўлган айрим турдаги мол-мулкнинг бу таркибда йўқлиги тўғрисида Сотиб олувчидан билдириш хати олган ҳолларда тегишли даражада сифатли бўлмаган мол-мулкни дарҳол алмаштириши ёки Сотиб олувчига етишмаётган мол-мулкни бериши мумкин.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.6.&nbsp;Корхонанинг Сотувчи жавобгар бўлган камчиликлар туфайли мазкур шартномада айтиб ўтилган мақсадлар учун яроқсизлиги ва бу камчиликлар амалдаги қонун ҳужжатларига мувофиқ белгиланган шартларда, тартиб ва муддатларда Сотувчи томонидан бартараф қилинмаганлиги ёки бундай камчиликларни бартараф қилиб бўлмаслиги аниқланган бўлса, Сотиб олувчи ушбу шартномани бекор қилиш ёки ўзгартиришни ва тарафлар шартномага мувофиқ бажарганларини қайтаришни суд тартибида талаб қилиш ҳуқуқига эга.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">6. Якуний қоидалар</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1.&nbsp;Ушбу шартнома тарафлар имзолаган ёзма шаклдаги битта ҳужжат тарзида тузилиб, у нотариал гувоҳлантирилиши ҳамда давлат рўйхатидан ўтказилиши лозим. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мазкур шартнома давлат рўйхатидан ўтказилган пайтдан бошлаб тузилган деб ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2.&nbsp;Мазкур шартнома 3 нусхада тузилган бўлиб, биринчи нусхаси Сотувчига, иккинчиси Сотиб олувчига ва учинчиси (давлат рўйхатидан ўтказувчи орган номи)га сақлаш учун берилади.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">7. Тарафларнинг реквизитлари</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Сотувчи:</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк номи</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк рақами (коди) МФО</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг СТИР рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг телефон рақамлари</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Товарни юклаш реквизитлари:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________________________</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 318.18282548476px;\" 0=\"\">\n<p style=\"text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Сотиб олувчи:</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Банк рақам (коди) МФО</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг СТИР рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг телефон рақамлари</span></p>\n<p style=\"text-align: justify; text-indent: 35.533333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Товарни юклаш реквизитлари:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">__________________________________</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/85",
+  "title": "Корхонани сотиш шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "85",
+  "form_groups": [
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(вилоят, туман (шаҳар))",
+      "id": "5",
+      "label": "Шартнома тузилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Сотувчининг номи (ташкилот, корхона, ёки тадбиркорнинг Ф.И.О.)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(низом, ишончнома ва бошқалар)",
+      "id": "8",
+      "label": "Корхонанинг фаолиятини белгиловчи ҳужжат тури",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Сотувчи номидан ҳаракатланувчининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Сотиб олувчи корхонанинг номи (ташкилот, корхона ёки тадбиркорнинг Ф.И.О.)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(низом, ишончнома ва бошқалар)",
+      "id": "11",
+      "label": "Кохонанинг фаолиятини белгиловчи ҳужжат тури",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Сотиб олувчининг номидан ҳаракатланувчининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Корхонанинг тўлиқ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(бино, транспорт воситалари, жиҳозлар ва бошқалар)",
+      "id": "17",
+      "label": "Сотилаётган корхонанинг мол-мулк рўйхати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам ҳамда қавс ичида сўз билан ёзилади)",
+      "id": "18",
+      "label": "Корхонанинг баҳоланган қиймати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "20",
+      "label": "Сотувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "21",
+      "label": "Сотувчининг валюта ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "23",
+      "label": "Банк рақами (коди) МФО",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Сотувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "25",
+      "label": "Сотувчининг телефон рақамлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "27",
+      "label": "Сотиб олувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "28",
+      "label": "Сотиб олувчининг валюта ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "30",
+      "label": "Банк рақам (коди) МФО",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(рақам билан ёзилади)",
+      "id": "31",
+      "label": "Сотиб олувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Сотиб олувчининг телефон рақамлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+[
+  {
+    "id": "242",
+    "title": "Эр-хотиннинг умумий мол-мулкидаги улушга бўлган мулк ҳуқуқи тўғрисидаги гувоҳнома бериш ҳақидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/242",
+    "questions": 16,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "31",
+      "33",
+      "37",
+      "38"
+    ],
+    "recovered_source_fields": [
+      "29",
+      "30",
+      "35",
+      "36"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38089,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "241",
+    "title": "Эр ва хотиннинг умумий мол-мулкини сотишга, гаровга қўйишга, ижарага беришга розилик аризаси",
+    "source": "https://yurxizmat.uz/uz/document/241",
+    "questions": 14,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [
+      "23",
+      "24"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 37698,
+    "visual_check_report": "visual_check.json"
+  }
+]

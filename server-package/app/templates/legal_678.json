@@ -1,0 +1,1156 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "Йўловчилар ташиш йўналишларида хизмат кўрсатиш бўйича",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-size: 12pt;\">Шартнома рақами </span><span style=\"font-size: 12pt;\">-</span><span style=\"font-size: 12pt;\">с</span><span style=\"font-size: 12pt;\">о</span><span style=\"font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзбекистон Республикаси {{6}} номидан иш кўрувчи {{7}},бундан кейин “Буюртмачи” деб аталувчи бир томондан ва {{14}} раҳбари {{15}},бундан кейин “Ташувчи” деб аталувчи иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "I.ШАРТНОМАНИНГ МАВЗУСИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Буюртмачи {{22}} санасидан {{23}} санасигача бўлган муддатда Ташувчига ушбу шартноманинг 1-иловасида белгиланган шартларда, {{24}}-сонли {{25}} йўналишида йўловчиларни мунтазам ташишни амалга ошириш ҳуқуқини беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "II. ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.1. “Ташувчи”нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.1. Шартноманинг иловасида белгиланган йўналишга хизмат кўрсатишнинг талаб ва шартлари тўлиқ риоя қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.2. Шартноманинг амалдаги муддати давомида транспорт хизмати кўрсатиш учун берилган йўналишда йўловчиларни мунтазам ташиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.3. Хизмат кўрсатиш чоғида ташиш ҳуқуқини берувчи лицензияга ҳамда мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномага эга бўлиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.4. Сертификатга эга бўлган ва Ўзбекистон Республикаси Вазирлар Маҳкамаси томонидан белгиланган тартибда рўйхатга олинган ишга яроқли транспорт воситаларидан фойдаланиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.5. Йўловчилар ва багаж ташишнинг белгиланган қоидаларига риоя қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.6. Йўловчининг хавфсизлигини, хизмат кўрсатишнинг зарур қулайликлари ва шартларини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.7. Ишлаб чиқариш санитарияси ва экология талабларини бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.8. Ташувчи ташишни давом эттиришдан бош тортган тақдирда мижоз кўрган зарарни қоплаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.9. Фуқароларнинг айрим тоифаларини бепул ва имтиёзли ташиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.10. Қонунчилик ҳужжатларида назарда тутилган бошқа мажбуриятларни бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.11. Йўналишнинг белгиланган схемасидан ўзбошимчалик билан четга чиқмаслик, ҳаракат жадвалини бузмаслик ҳамда йўловчиларга қонунчилик ҳужжатларида назарда тутилмаган бирон-бир талабни қўймаслик.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.12. Йўналиш талаблари ҳамда очиқ тендерда ташувчи томонидан лот бўйича тақдим этилган маълумотлар ва таклифларга мувофиқ хизматларни кўрсатиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{26}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.2. “Буюртмачи”нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.1. Ташувчидан шартнома шартларига ўзгартириш киритиш бўйича тушган таклифларни ўрнатилган тартибда кўриб чиқиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.2. Ташувчининг автотранспорт воситаларига мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномани тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.3. йўловчиларнинг ҳуқуқлари таъминланишини назорат қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.4. ёқилғи-мойлаш материаллари, электр энергияси, асосий эҳтиёт қисмлар ва материаллар нархлари ўзгарганда тарифларни ошириш ёки камайтириш бўйича Ташувчининг таклиф ва хисоб-китобларини кўриб чиқиши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.5. йўналиш бўйича белгиланган тарифларни ўзгартирилганлиги ҳақида Ташувчига хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.6. шартнома бир томонлама бекор қилинган тақдирда 5 кун муддатда Ташувчини ёзма равишда хабардор қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{27}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.3. “Ташувчи”нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.1. фуқаролар ҳаётига, йўл ҳаракати хавфсизлигига таҳдид солувчи, экология ва санитария нормалари бузилишига ёки бошқа ғайриқонуний ҳаракатларга сабаб бўлувчи ҳолатларда ташишдан воз кечиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.2. шартнома шартларини ўзгартириш ёки шартномани бекор қилиш юзасидан Буюртмачига асосланган таклифлар киритиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.3. Буюртмачи томонидан шартнома асоссиз равишда бекор қилинганда суд органларига мурожаат қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.4. ўз ихтиёри билан Буюртмачини хабардор қилган ҳолда, белгиланган тарифни пасайтириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.5. Ташувчи қонунчилик ҳужжатларига мувофиқ бошқа ҳуқуқларга ҳам эга бўлиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{28}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.4. “Буюртмачи”нинг ҳуқуқлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4.1. Мазкур шартнома талаб ва шартларига, шунингдек, йўловчи ва багаж ташиш қоидаларига риоя этилишини назорат қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4.2. Ташувчи томондан шартнома шартларига риоя этилмаслик ҳолатлари икки маротабагача қайд этилган тақдирда Ташувчига огоҳлантириш ва камчиликларни бартараф этиш чораларини кўриш бўйича кўрсатма бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4.3. қуйидаги ҳолларда шартномани бир томонлама бекор қилиш:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) мониторинг натижаларига кўра Ташувчининг лот бўйича берган таклифлари ҳақиқий эмас деб топилса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) ташувчи шартнома талаб ва шартларини уч маротаба бузса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) ташувчининг лицензияси бекор қилинса, тугатилса ёки суд қарорига асосан ўн кундан ортиқ муддатга тўхтатилса.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4.4. қонунчилик ҳужжатларига мувофиқ бошқа ваколатларни амалга ошириш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{29}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "III. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Томонлар ушбу шартнома мажбуриятларини бажармаган ёки зарур даражада бажармаган тақдирда қонунчилик ҳужжатларида назарда тутилган тартибда жавоб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IV. ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС-МАЖОР) ҲОЛАТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Агар ушбу шартнома бўйича мажбуриятлар қисман ёки тўлиқ бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва агар бу ҳолатлар мазкур шартноманинг бажарилишига бевосита таъсир этса, томонлар бундай қисман ёки тўлиқ бажармаслик учун жавобгарликдан озод этиладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Мазкур шартнома бўйича мажбуриятларни бажариш муддати енгиб бўлмайдиган куч ҳолатлари амал қилган, шунингдек ушбу ҳолатлар юзага келтирган вақтга мутаносиб равишда узайтирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Агар енгиб бўлмайдиган куч ҳолатлари ёки уларнинг оқибатлари беш кундан кўп вақтга чўзилса, у ҳолда Буюртмачи ва Ташувчи қандай чоралар кўрилишини муҳокама қиладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "V. НИЗОЛАРНИ ҲАЛ ЭТИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Мазкур шартномани тузиш, ижро этиш, ўзгартириш ва бекор қилишда вужудга келадиган низоларни Томонлар музокаралар йўли билан ҳал этиш чораларини кўрадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Томонлар низоларни ҳал этаолмасалар, улар қонунчилик ҳужжатларида белгиланган тартибда суд томонидан кўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VI. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, УНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Мазкур шартнома имзоланган кундан бошлаб кучга киради ва ушбу шартноманинг 1.1. бандида белгиланган муддатларда амалда бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Мазкур шартномани ўзгартириш ва бекор қилиш томонларнинг келишувига кўра, шунингдек, шартноманинг 2.4.3. бандига ҳамда Ўзбекистон Республикасининг қонунчилик ҳужжатларига мувофиқ амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3 Мазкур шартнома томонларнинг ҳар бири учун бир хил тенг юридик кучга эга бўлган икки нусхада тузилди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VII. ШАРТНОМАГА ИЛОВА ҚИЛИНАДИГАН ҲУЖЖАТЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Йўналишга хизмат кўрсатишнинг талаб ва шартлари мазкур шартноманинг иловасида берилган бўлиб, шартноманинг ажралмас қисми хисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VIII. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ ВА ЮРИДИК МАНЗИЛЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 310.60387811634px;\" 0=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Буюртмачи:</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 0=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ташувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 1=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг манзили</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 1=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 2=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 2=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 3=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 3=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 4=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 4=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 5=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг телефон рақами </span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 5=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг телефон рақами</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Буюртмачи:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ташувчи:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{16}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк {{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{20}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{4}} санадаги {{3}} - сонли",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартномага илова",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Йўналишга хизмат кўрсатиш талаб ва шартлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{14}} раҳбари {{15}}, бундан кейин “Ташувчи” {{22}} санасидан {{23}} санасигача бўлган муддатда қуйида келтирилган шартларда, {{24}}-сонли {{25}} йўналишида йўловчиларни ташишни амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1. Ташувчи йўналишда йўловчиларни ташиш учун қуйидаги давлат рақамига, русумига, ўриндиқлар сонига мос келувчи жами {{30}} дона автотранспортдан фойдаланади:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": true,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">т№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Автотранспорт русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Давлат рақами</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ўриндиқлар сони</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">Умумий сиғими</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">11.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">22.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">33.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">44.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">55.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "т№"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Автотранспорт русуми"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Давлат рақами"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ўриндиқлар сони"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Умумий сиғими"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "11."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "22."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "33."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "44."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "55."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ташувчи йўловчи ташиш хизматларини кўрсатишда қуйидаги чораларни кўради:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "йўловчиларни ташишда Ўзбекистон Республикасининг “Автомобиль транспорти тўғрисида”ги ва «Йўл ҳаракати хавфсизлиги тўғрисида»ги Қонунлари, Ўзбекистон Республикаси Вазирлар Маҳкамасининг 2003 йил 4 ноябрдаги 482-сонли қарори билан тасдиқланган «Ўзбекистон Республикасида автомобиль транспортида йўловчилар ва багаж ташиш қоидалари» ва «Ўзбекистон Республикасида автобусларда йўловчилар ташиш хавфсизлигини таъминлашга доир талаблар» ва «Йўл ҳаракати қоидалари»га қатъий амал қилинишини таъминлаш ҳамда уларда белгиланган талаб ва шартларнинг тўлиқ бажарилишини таъминлашга ташувчи (биринчи раҳбар) шахсан жавобгар;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. йўловчиларни сифатли ташиш ва хизмат кўрсатиш маданиятини ошириш, транспорт воситаларини бошқариш ҳуқуқи учун мувофиқ тоифага, шунингдек шаҳарлараро йўловчилар ташиш йўналишларида норматив-ҳуқуқий ҳужжатлар талаблари асосида белгиланган иш стажига ва тажрибага эга бўлган ҳайдовчиларни ишлатишни таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. «Ташувчининг фуқаролик жавобгарлигини мажбурий суғурта қилиш тўғрисида»ги Ўзбекистон Республикаси Қонуни талаблари асосида ташувчининг фуқаролик жавобгарлигини суғурта қилиш бўйича белгиланган мажбуриятларнинг бажарилишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Агар ташувчининг лот бўйича тақдим қилган таклифида автотранспорт воситалари навигация ҳамда тўловни автоматик қабул қилувчи валидатор қурилмалари билан жиҳозланганлиги тўғрисида маълумот берган бўлса, у ҳолда навигация ва валидатор қурилмаларини доимий равишда ишлашини таъминлаш, қурилмаларни ҳайдовчилар томонидан ўчириб қўйилишига йўл қўймаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5. белгиланган иш тартиби, тасдиқланган қатнов жадвали, ҳаракатланувчи таркибнинг йўналишда ишлаши учун режалаштирилган сонига қатъий амал қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6. шаҳарлараро ва халқаро йўналишларда қатновчи автобуслар тахографлар билан жихозланган бўлишини ва уларнинг доимий соз ҳолда ишлашини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.7. ҳар бир автобус ва микроавтобуснинг салонида йўналиш схемаси, йўл ҳақи қийматининг тариф жадвали осиб қўйилишини, “Ташувчи”нинг телефон рақамлари, люк, деразаларни шошилинч очиш усуллари ва йўл-транспорт ходисаси юз берганида автобус салонидаги ойналарни кўчириш усуллари тўғрисида ахборотлар, ўт ўчиргич, аптечкалар, авария холатида ташқарига чиқиш жойлари ишоралар билан кўрсатиб қўйилиши ва бошқа қонунчилик талаблари асосида жихозланишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.8. автобусни олд томонининг пастки ва ўнг томондаги олдинги эшикнинг ёнига йўналишнинг рақами ва қисқача тавсифи кўрсатилган трафаретлар жойлаштирилиши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.9. автобус давлат андозаси ва уни ишлаб чиқарган заводнинг техник шартларига мувофиқ жихозланиши, шу жумладан фалокат юз берганида йўловчилар ташқарига чиқадиган жой, ўриндиқлар соз холда бўлиши, ўриндиқлари рақамлаштирилган бўлиши, салонига кирадиган эшиклар, ҳеч қандай тўсиқсиз, автомат усулда, ҳайдовчининг бошқаруви билан очилиб-ёпилиши, микроавтобуснинг салонида бегона нарсалар (захира қисмлар солинган яшиклар, ишлатиш учун керакли суюқликлар солинган идишлар ва ш.к.) сақланишига йўл қўймаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.10. йўловчиларни ташишда йўналиш бўйича тасдиқланган йўлкира ҳақи тарификациясида белгиланган миқдорида тариф қўллаш. Ташиш учун тарифни ошириш томонига ўзгартиришга йўл қўймаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.11. йўналиш бўйича тасдиқланган қатнов жадвалига, йўналиш схемасига мувофиқ, фақат шартнома тузилган автовокзал ва автостанциялар орқали амалга оширилишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.12. автобусни ишлатиш пайтида ҳаракатланишга хавф солувчи, транспорт воситаси тизимлари ва механизмларида техник томондан бузилиш юз берса автобусни тўхтатиш, ҳамда эшикларни (зарурат бўлса авария люкларини) очиш, йўловчиларни салондан пастга тушириш, уларни мавжуд чипталари билан, шу йўналиш бўйлаб келаётган кейинги автобусга чиқаришни ташкил қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.13. ҳайдовчи қатнов олдидан автобуснинг кунлик техник кўрикдан ўтганлиги ва ўзининг кунлик тиббий кўрикдан ўтганлигини қайд эттирилган йўл варақасини олиб юришини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.14. транспорт воситаларининг йўналишда мунтазам равишда қатновини таъминлаш учун транспорт воситалари йўналишдан чиқиб кетган вазиятларда автобусларни бир йўналишдан иккинчи йўналишга ўтказиш. Техник ёки бошқа сабабларга кўра йўналишдан чиқиб кетган автотранспортларни тезкорлик билан алмаштириш учун {{31}}та захира автотрансптортга эга бўлиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.15. автотранспорт воситалари салонида ҳайдовчилар ва йўловчиларга чекиш, фақат ўтириб кетиш учун мўлжалланган автотранспорт воситалари салонида ўриндиқлар сонидан ортиқ йўловчиларни олиб юриш, автобус салонида ва томида юк ташиш, салонда спиртли ичимликлар ичиш қатъиян ман этилади.",
+      "type": "paragraph"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Буюртмачи ташкилот номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачининг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Буюртмачининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Ташувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Ташувчи тараф номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Ташувчи тарафнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Ташувчи тарафнинг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Ташувчи тарафнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Ташувчи тарафнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Ташувчи тарафнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Ташувчи томонидан йўловчи ташиш фаолияти бошланиш вақти",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Ташувчи томонидан йўловчи ташиш фаолияти тугаш вақти",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Йўловчи ташиш фаолиятининг ҳаракат йўналиши рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Йўловчи ташиш фаолиятининг ҳаракат йўналиши номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Ташувчининг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Буюртмачининг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Ташувчининг бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Буюртмачининг бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Йўловчиларни ташиш учун фойдаланиладиган автотранспортлар сони",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Зарурий ҳолларда фойдаланиш учун заҳира автотранспортларининг сони",
+      "options": []
+    }
+  ],
+  "full_text": "Йўловчилар ташиш йўналишларида хизмат кўрсатиш бўйича\nШАРТНОМА\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \nЎзбекистон Республикаси {{6}} номидан иш кўрувчи {{7}},бундан кейин “Буюртмачи” деб аталувчи бир томондан ва {{14}} раҳбари {{15}},бундан кейин “Ташувчи” деб аталувчи иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар.\n \nI.ШАРТНОМАНИНГ МАВЗУСИ\n\n\nБуюртмачи {{22}} санасидан {{23}} санасигача бўлган муддатда Ташувчига ушбу шартноманинг 1-иловасида белгиланган шартларда, {{24}}-сонли {{25}} йўналишида йўловчиларни мунтазам ташишни амалга ошириш ҳуқуқини беради.\n \nII. ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n \n2.1. “Ташувчи”нинг мажбуриятлари:\n2.1.1. Шартноманинг иловасида белгиланган йўналишга хизмат кўрсатишнинг талаб ва шартлари тўлиқ риоя қилиш;\n2.1.2. Шартноманинг амалдаги муддати давомида транспорт хизмати кўрсатиш учун берилган йўналишда йўловчиларни мунтазам ташиш;\n2.1.3. Хизмат кўрсатиш чоғида ташиш ҳуқуқини берувчи лицензияга ҳамда мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномага эга бўлиш;\n2.1.4. Сертификатга эга бўлган ва Ўзбекистон Республикаси Вазирлар Маҳкамаси томонидан белгиланган тартибда рўйхатга олинган ишга яроқли транспорт воситаларидан фойдаланиш;\n2.1.5. Йўловчилар ва багаж ташишнинг белгиланган қоидаларига риоя қилиш;\n2.1.6. Йўловчининг хавфсизлигини, хизмат кўрсатишнинг зарур қулайликлари ва шартларини таъминлаш;\n2.1.7. Ишлаб чиқариш санитарияси ва экология талабларини бажариш;\n2.1.8. Ташувчи ташишни давом эттиришдан бош тортган тақдирда мижоз кўрган зарарни қоплаш;\n2.1.9. Фуқароларнинг айрим тоифаларини бепул ва имтиёзли ташиш;\n2.1.10. Қонунчилик ҳужжатларида назарда тутилган бошқа мажбуриятларни бажариш;\n2.1.11. Йўналишнинг белгиланган схемасидан ўзбошимчалик билан четга чиқмаслик, ҳаракат жадвалини бузмаслик ҳамда йўловчиларга қонунчилик ҳужжатларида назарда тутилмаган бирон-бир талабни қўймаслик.\n2.1.12. Йўналиш талаблари ҳамда очиқ тендерда ташувчи томонидан лот бўйича тақдим этилган маълумотлар ва таклифларга мувофиқ хизматларни кўрсатиш. \n{{26}}\n2.2. “Буюртмачи”нинг мажбуриятлари:\n2.2.1. Ташувчидан шартнома шартларига ўзгартириш киритиш бўйича тушган таклифларни ўрнатилган тартибда кўриб чиқиш;\n2.2.2. Ташувчининг автотранспорт воситаларига мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномани тақдим этиш;\n2.2.3. йўловчиларнинг ҳуқуқлари таъминланишини назорат қилиш;\n2.2.4. ёқилғи-мойлаш материаллари, электр энергияси, асосий эҳтиёт қисмлар ва материаллар нархлари ўзгарганда тарифларни ошириш ёки камайтириш бўйича Ташувчининг таклиф ва хисоб-китобларини кўриб чиқиши;\n2.2.5. йўналиш бўйича белгиланган тарифларни ўзгартирилганлиги ҳақида Ташувчига хабар бериш;\n2.2.6. шартнома бир томонлама бекор қилинган тақдирда 5 кун муддатда Ташувчини ёзма равишда хабардор қилиш.\n{{27}}\n \n2.3. “Ташувчи”нинг ҳуқуқлари:\n2.3.1. фуқаролар ҳаётига, йўл ҳаракати хавфсизлигига таҳдид солувчи, экология ва санитария нормалари бузилишига ёки бошқа ғайриқонуний ҳаракатларга сабаб бўлувчи ҳолатларда ташишдан воз кечиш;\n2.3.2. шартнома шартларини ўзгартириш ёки шартномани бекор қилиш юзасидан Буюртмачига асосланган таклифлар киритиш;\n2.3.3. Буюртмачи томонидан шартнома асоссиз равишда бекор қилинганда суд органларига мурожаат қилиш;\n2.3.4. ўз ихтиёри билан Буюртмачини хабардор қилган ҳолда, белгиланган тарифни пасайтириш;\n2.3.5. Ташувчи қонунчилик ҳужжатларига мувофиқ бошқа ҳуқуқларга ҳам эга бўлиши мумкин.\n{{28}}\n \n2.4. “Буюртмачи”нинг ҳуқуқлари\n2.4.1. Мазкур шартнома талаб ва шартларига, шунингдек, йўловчи ва багаж ташиш қоидаларига риоя этилишини назорат қилиш;\n2.4.2. Ташувчи томондан шартнома шартларига риоя этилмаслик ҳолатлари икки маротабагача қайд этилган тақдирда Ташувчига огоҳлантириш ва камчиликларни бартараф этиш чораларини кўриш бўйича кўрсатма бериш; \n2.4.3. қуйидаги ҳолларда шартномани бир томонлама бекор қилиш:\nа) мониторинг натижаларига кўра Ташувчининг лот бўйича берган таклифлари ҳақиқий эмас деб топилса; \nб) ташувчи шартнома талаб ва шартларини уч маротаба бузса; \nв) ташувчининг лицензияси бекор қилинса, тугатилса ёки суд қарорига асосан ўн кундан ортиқ муддатга тўхтатилса.\n2.4.4. қонунчилик ҳужжатларига мувофиқ бошқа ваколатларни амалга ошириш.\n{{29}}\n \nIII. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ\n \n3.1. Томонлар ушбу шартнома мажбуриятларини бажармаган ёки зарур даражада бажармаган тақдирда қонунчилик ҳужжатларида назарда тутилган тартибда жавоб беради.\n \nIV. ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС-МАЖОР) ҲОЛАТЛАРИ\n \n4.1. Агар ушбу шартнома бўйича мажбуриятлар қисман ёки тўлиқ бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва агар бу ҳолатлар мазкур шартноманинг бажарилишига бевосита таъсир этса, томонлар бундай қисман ёки тўлиқ бажармаслик учун жавобгарликдан озод этиладилар.\n4.2. Мазкур шартнома бўйича мажбуриятларни бажариш муддати енгиб бўлмайдиган куч ҳолатлари амал қилган, шунингдек ушбу ҳолатлар юзага келтирган вақтга мутаносиб равишда узайтирилади.\n4.3. Агар енгиб бўлмайдиган куч ҳолатлари ёки уларнинг оқибатлари беш кундан кўп вақтга чўзилса, у ҳолда Буюртмачи ва Ташувчи қандай чоралар кўрилишини муҳокама қиладилар.\nV. НИЗОЛАРНИ ҲАЛ ЭТИШ ТАРТИБИ\n \n5.1. Мазкур шартномани тузиш, ижро этиш, ўзгартириш ва бекор қилишда вужудга келадиган низоларни Томонлар музокаралар йўли билан ҳал этиш чораларини кўрадилар.\n5.2. Томонлар низоларни ҳал этаолмасалар, улар қонунчилик ҳужжатларида белгиланган тартибда суд томонидан кўриб чиқилади.\n \nVI. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, УНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ\n \n6.1. Мазкур шартнома имзоланган кундан бошлаб кучга киради ва ушбу шартноманинг 1.1. бандида белгиланган муддатларда амалда бўлади. \n6.2. Мазкур шартномани ўзгартириш ва бекор қилиш томонларнинг келишувига кўра, шунингдек, шартноманинг 2.4.3. бандига ҳамда Ўзбекистон Республикасининг қонунчилик ҳужжатларига мувофиқ амалга оширилади.\n6.3 Мазкур шартнома томонларнинг ҳар бири учун бир хил тенг юридик кучга эга бўлган икки нусхада тузилди.\n \nVII. ШАРТНОМАГА ИЛОВА ҚИЛИНАДИГАН ҲУЖЖАТЛАР\n \n7.1. Йўналишга хизмат кўрсатишнинг талаб ва шартлари мазкур шартноманинг иловасида берилган бўлиб, шартноманинг ажралмас қисми хисобланади. \n \nVIII. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ ВА ЮРИДИК МАНЗИЛЛАРИ\nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ\n \n\n\n\nБуюртмачи:\n\n\nТашувчи:\n\n\n\n\nМанзил: {{8}}\n\n\nМанзил: {{16}}\n\n\n\n\nБанк {{9}}\n\n\nБанк {{17}}\n\n\n\n\nҲ/Р: {{10}}\n\n\nҲ/Р: {{18}}\n\n\n\n\nСТИР: {{11}}\n\n\nСТИР: {{19}}\n\n\n\n\nТелефон: {{12}}\n\n\nТелефон: {{20}}\n\n\n\n \n \n{{4}} санадаги {{3}} - сонли \nшартномага илова \n \nЙўналишга хизмат кўрсатиш талаб ва шартлари\n \n{{14}} раҳбари {{15}}, бундан кейин “Ташувчи” {{22}} санасидан {{23}} санасигача бўлган муддатда қуйида келтирилган шартларда, {{24}}-сонли {{25}} йўналишида йўловчиларни ташишни амалга оширади. \n \n1. Ташувчи йўналишда йўловчиларни ташиш учун қуйидаги давлат рақамига, русумига, ўриндиқлар сонига мос келувчи жами {{30}} дона автотранспортдан фойдаланади:\n\n\n\n\nт№\n\n\nАвтотранспорт русуми\n\n\nДавлат рақами\n\n\nЎриндиқлар сони\n\n\nУмумий сиғими\n\n\n\n\n11.\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n22.\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n33.\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n44.\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n55.\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n \n\nТашувчи йўловчи ташиш хизматларини кўрсатишда қуйидаги чораларни кўради: \n\nйўловчиларни ташишда Ўзбекистон Республикасининг “Автомобиль транспорти тўғрисида”ги ва «Йўл ҳаракати хавфсизлиги тўғрисида»ги Қонунлари, Ўзбекистон Республикаси Вазирлар Маҳкамасининг 2003 йил 4 ноябрдаги 482-сонли қарори билан тасдиқланган «Ўзбекистон Республикасида автомобиль транспортида йўловчилар ва багаж ташиш қоидалари» ва «Ўзбекистон Республикасида автобусларда йўловчилар ташиш хавфсизлигини таъминлашга доир талаблар» ва «Йўл ҳаракати қоидалари»га қатъий амал қилинишини таъминлаш ҳамда уларда белгиланган талаб ва шартларнинг тўлиқ бажарилишини таъминлашга ташувчи (биринчи раҳбар) шахсан жавобгар;\n2.2. йўловчиларни сифатли ташиш ва хизмат кўрсатиш маданиятини ошириш, транспорт воситаларини бошқариш ҳуқуқи учун мувофиқ тоифага, шунингдек шаҳарлараро йўловчилар ташиш йўналишларида норматив-ҳуқуқий ҳужжатлар талаблари асосида белгиланган иш стажига ва тажрибага эга бўлган ҳайдовчиларни ишлатишни таъминлаш;\n2.3. «Ташувчининг фуқаролик жавобгарлигини мажбурий суғурта қилиш тўғрисида»ги Ўзбекистон Республикаси Қонуни талаблари асосида ташувчининг фуқаролик жавобгарлигини суғурта қилиш бўйича белгиланган мажбуриятларнинг бажарилишини таъминлаш;\n2.4. Агар ташувчининг лот бўйича тақдим қилган таклифида автотранспорт воситалари навигация ҳамда тўловни автоматик қабул қилувчи валидатор қурилмалари билан жиҳозланганлиги тўғрисида маълумот берган бўлса, у ҳолда навигация ва валидатор қурилмаларини доимий равишда ишлашини таъминлаш, қурилмаларни ҳайдовчилар томонидан ўчириб қўйилишига йўл қўймаслик;\n2.5. белгиланган иш тартиби, тасдиқланган қатнов жадвали, ҳаракатланувчи таркибнинг йўналишда ишлаши учун режалаштирилган сонига қатъий амал қилиш; \n2.6. шаҳарлараро ва халқаро йўналишларда қатновчи автобуслар тахографлар билан жихозланган бўлишини ва уларнинг доимий соз ҳолда ишлашини таъминлаш; \n2.7. ҳар бир автобус ва микроавтобуснинг салонида йўналиш схемаси, йўл ҳақи қийматининг тариф жадвали осиб қўйилишини, “Ташувчи”нинг телефон рақамлари, люк, деразаларни шошилинч очиш усуллари ва йўл-транспорт ходисаси юз берганида автобус салонидаги ойналарни кўчириш усуллари тўғрисида ахборотлар, ўт ўчиргич, аптечкалар, авария холатида ташқарига чиқиш жойлари ишоралар билан кўрсатиб қўйилиши ва бошқа қонунчилик талаблари асосида жихозланишини таъминлаш;\n2.8. автобусни олд томонининг пастки ва ўнг томондаги олдинги эшикнинг ёнига йўналишнинг рақами ва қисқача тавсифи кўрсатилган трафаретлар жойлаштирилиши;\n2.9. автобус давлат андозаси ва уни ишлаб чиқарган заводнинг техник шартларига мувофиқ жихозланиши, шу жумладан фалокат юз берганида йўловчилар ташқарига чиқадиган жой, ўриндиқлар соз холда бўлиши, ўриндиқлари рақамлаштирилган бўлиши, салонига кирадиган эшиклар, ҳеч қандай тўсиқсиз, автомат усулда, ҳайдовчининг бошқаруви билан очилиб-ёпилиши, микроавтобуснинг салонида бегона нарсалар (захира қисмлар солинган яшиклар, ишлатиш учун керакли суюқликлар солинган идишлар ва ш.к.) сақланишига йўл қўймаслик;\n2.10. йўловчиларни ташишда йўналиш бўйича тасдиқланган йўлкира ҳақи тарификациясида белгиланган миқдорида тариф қўллаш. Ташиш учун тарифни ошириш томонига ўзгартиришга йўл қўймаслик;\n2.11. йўналиш бўйича тасдиқланган қатнов жадвалига, йўналиш схемасига мувофиқ, фақат шартнома тузилган автовокзал ва автостанциялар орқали амалга оширилишини таъминлаш; \n2.12. автобусни ишлатиш пайтида ҳаракатланишга хавф солувчи, транспорт воситаси тизимлари ва механизмларида техник томондан бузилиш юз берса автобусни тўхтатиш, ҳамда эшикларни (зарурат бўлса авария люкларини) очиш, йўловчиларни салондан пастга тушириш, уларни мавжуд чипталари билан, шу йўналиш бўйлаб келаётган кейинги автобусга чиқаришни ташкил қилиш;\n2.13. ҳайдовчи қатнов олдидан автобуснинг кунлик техник кўрикдан ўтганлиги ва ўзининг кунлик тиббий кўрикдан ўтганлигини қайд эттирилган йўл варақасини олиб юришини талаб қилиш;\n2.14. транспорт воситаларининг йўналишда мунтазам равишда қатновини таъминлаш учун транспорт воситалари йўналишдан чиқиб кетган вазиятларда автобусларни бир йўналишдан иккинчи йўналишга ўтказиш. Техник ёки бошқа сабабларга кўра йўналишдан чиқиб кетган автотранспортларни тезкорлик билан алмаштириш учун {{31}}та захира автотрансптортга эга бўлиш;\n2.15. автотранспорт воситалари салонида ҳайдовчилар ва йўловчиларга чекиш, фақат ўтириб кетиш учун мўлжалланган автотранспорт воситалари салонида ўриндиқлар сонидан ортиқ йўловчиларни олиб юриш, автобус салонида ва томида юк ташиш, салонда спиртли ичимликлар ичиш қатъиян ман этилади.",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">Йўловчилар ташиш йўналишларида хизмат кўрсатиш бўйича</span></p>\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-size: 12pt;\">Шартнома рақами </span><span style=\"font-size: 12pt;\">-</span><span style=\"font-size: 12pt;\">с</span><span style=\"font-size: 12pt;\">о</span><span style=\"font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">Ўзбекистон Республикаси </span><span class=\"structures structure-6\" style=\"font-size: 12pt;\">Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> номидан иш кўрувчи </span><span class=\"structures structure-7\" style=\"font-size: 12pt;\">Буюртмачи ташкилот номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-size: 12pt;\">,<span class=\"leading\"></span>бундан кейин “Буюртмачи” деб аталувчи бир томондан ва </span><span class=\"structures structure-14\" style=\"font-size: 12pt;\">Ташувчи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> раҳбари </span><span class=\"structures structure-15\" style=\"font-size: 12pt;\">Ташувчи тараф номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-size: 12pt;\">,<span class=\"leading\"></span>бундан кейин “Ташувчи” деб аталувчи иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">I.ШАРТНОМАНИНГ МАВЗУСИ</span></p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"></p>\n\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">Буюртмачи </span><span class=\"structures structure-22\" style=\"font-size: 12pt;\">Ташувчи томонидан йўловчи ташиш фаолияти бошланиш вақти</span><span style=\"font-size: 12pt;\"> санасидан </span><span class=\"structures structure-23\" style=\"font-size: 12pt;\">Ташувчи томонидан йўловчи ташиш фаолияти тугаш вақти</span><span style=\"font-size: 12pt;\"> санасигача бўлган муддатда Ташувчига ушбу шартноманинг 1-иловасида белгиланган шартларда, </span><span class=\"structures structure-24\" style=\"font-size: 12pt;\">Йўловчи ташиш фаолиятининг ҳаракат йўналиши рақами</span><span style=\"font-size: 12pt;\">-сонли </span><span class=\"structures structure-25\" style=\"font-size: 12pt;\">Йўловчи ташиш фаолиятининг ҳаракат йўналиши номи</span><span style=\"font-size: 12pt;\"> йўналишида йўловчиларни мунтазам ташишни амалга ошириш ҳуқуқини беради.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">II. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2.1. “Ташувчи”нинг мажбуриятлари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">:</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.1.1. Шартноманинг иловасида белгиланган йўналишга хизмат кўрсатишнинг талаб ва шартлари тўлиқ риоя қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.2. Шартноманинг амалдаги муддати давомида транспорт хизмати кўрсатиш учун берилган йўналишда йўловчиларни мунтазам ташиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.3. </span><span style=\"font-size: 12pt; color: #000000;\">Хизмат кўрсатиш чоғида ташиш ҳуқуқини берувчи лицензияга ҳамда мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномага эга бўлиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.4. Сертификатга эга бўлган ва Ўзбекистон Республикаси Вазирлар Маҳкамаси томонидан белгиланган тартибда рўйхатга олинган ишга яроқли транспорт воситаларидан фойдаланиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.5. Йўловчилар ва багаж ташишнинг белгиланган қоидаларига риоя қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.6. Йўловчининг хавфсизлигини, хизмат кўрсатишнинг зарур қулайликлари ва шартларини таъминлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.7. Ишлаб чиқариш санитарияси ва экология талабларини бажариш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.8. </span><span style=\"font-size: 12pt; color: #000000;\">Ташувчи ташишни давом эттиришдан бош тортган тақдирда мижоз кўрган зарарни қоплаш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.9. Фуқароларнинг айрим тоифаларини бепул ва имтиёзли ташиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.10. </span><span style=\"font-size: 12pt; color: #000000;\">Қонунчилик ҳужжатларида назарда тутилган бошқа мажбуриятларни бажариш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.11. Йўналишнинг белгиланган схемасидан ўзбошимчалик билан четга чиқмаслик, ҳаракат жадвалини бузмаслик ҳамда йўловчиларга қонунчилик ҳужжатларида назарда тутилмаган бирон-бир талабни қўймаслик.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.1.12. Йўналиш талаблари ҳамда очиқ тендерда ташувчи томонидан лот бўйича тақдим этилган маълумотлар ва таклифларга мувофиқ хизматларни кўрсатиш. </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-26\" style=\"font-size: 12pt;\">Ташувчининг бошқа мажбуриятлари</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2.2. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">“Буюртмачи”нинг мажбуриятлари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">:</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.1. Ташувчидан шартнома шартларига ўзгартириш киритиш бўйича тушган таклифларни ўрнатилган тартибда кўриб чиқиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.2. Ташувчининг автотранспорт воситаларига мунтазам йўналишда йўловчи ташиш хизматларини кўрсатиш ҳуқуқини тасдиқловчи гувоҳномани тақдим этиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.3. йўловчиларнинг ҳуқуқлари таъминланишини назорат қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.4. ёқилғи-мойлаш материаллари, электр энергияси, асосий эҳтиёт қисмлар ва материаллар нархлари ўзгарганда тарифларни ошириш ёки камайтириш бўйича Ташувчининг таклиф ва хисоб-китобларини кўриб чиқиши;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.5. йўналиш бўйича белгиланган тарифларни ўзгартирилганлиги ҳақида Ташувчига хабар бериш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2.6. шартнома бир томонлама бекор қилинган тақдирда 5 кун муддатда Ташувчини ёзма равишда хабардор қилиш.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-27\" style=\"font-size: 12pt;\">Буюртмачининг бошқа мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2.3. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">“Ташувчи”нинг ҳуқуқлари:</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3.1. </span><span style=\"font-size: 12pt; color: #000000;\">фуқаролар ҳаётига, йўл ҳаракати хавфсизлигига таҳдид солувчи, экология ва санитария нормалари бузилишига ёки бошқа ғайриқонуний ҳаракатларга сабаб бўлувчи ҳолатларда ташишдан воз кечиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3.2. шартнома шартларини ўзгартириш ёки шартномани бекор қилиш юзасидан Буюртмачига асосланган таклифлар киритиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3.3. Буюртмачи томонидан шартнома асоссиз равишда бекор қилинганда суд органларига мурожаат қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3.4. ўз ихтиёри билан Буюртмачини хабардор қилган ҳолда, белгиланган тарифни пасайтириш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3.5. </span><span style=\"font-size: 12pt; color: #000000;\">Ташувчи қонунчилик ҳужжатларига мувофиқ бошқа ҳуқуқларга ҳам эга бўлиши мумкин.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-28\" style=\"font-size: 12pt;\">Ташувчининг бошқа ҳуқуқлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt; font-weight: bold;\">2.4. <span class=\"leading\"></span>“</span><span style=\"font-size: 12pt; font-weight: bold;\">Буюртмачи”нинг ҳуқуқлари</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.4.1. Мазкур шартнома талаб ва шартларига, шунингдек, йўловчи ва багаж ташиш қоидаларига риоя этилишини назорат қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.4.2. Ташувчи томондан шартнома шартларига риоя этилмаслик ҳолатлари икки маротабагача қайд этилган тақдирда Ташувчига огоҳлантириш ва камчиликларни бартараф этиш чораларини кўриш бўйича кўрсатма бериш; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.4.3. қуйидаги ҳолларда шартномани бир томонлама бекор </span><span style=\"font-size: 12pt;\">қилиш:</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">а) мониторинг натижаларига кўра Ташувчининг лот бўйича берган таклифлари ҳақиқий эмас деб топилса; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">б) ташувчи шартнома талаб ва шартларини уч маротаба бузса; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">в) ташувчининг лицензияси бекор қилинса, тугатилса ёки суд қарорига асосан ўн кундан ортиқ муддатга тўхтатилса.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.4.4. қонунчилик ҳужжатларига мувофиқ бошқа ваколатларни амалга ошириш.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-29\" style=\"font-size: 12pt;\">Буюртмачининг бошқа ҳуқуқлари</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">III. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">3.1. Томонлар ушбу шартнома мажбуриятларини бажармаган ёки зарур даражада бажармаган тақдирда қонунчилик ҳужжатларида назарда тутилган тартибда жавоб беради.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">IV. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС-МАЖОР) ҲОЛАТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">4.1. Агар ушбу </span><span style=\"font-size: 12pt;\">шартнома бўйича мажбуриятлар қисман ёки тўлиқ бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва агар бу ҳолатлар мазкур ш</span><span style=\"font-size: 12pt;\">артноманинг бажарилишига бевосита таъсир этса, томонлар бундай қисман ёки тўлиқ бажармаслик учун жавобгарликдан озод этиладилар.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">4.2. Мазкур </span><span style=\"font-size: 12pt;\">ш</span><span style=\"font-size: 12pt;\">артнома бўйича мажбуриятларни бажариш муддати енгиб бўлмайдиган куч ҳолатлари амал қилган, шунингдек ушбу ҳолатлар юзага келтирган вақтга мутаносиб равишда узайтирилади.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">4.3. Агар енгиб бўлмайдиган куч ҳолатлари ёки уларнинг оқибатлари беш кундан кўп вақтга чўзилса, у ҳолда Буюртмачи ва Ташувчи қандай чоралар кўрилишини муҳокама қиладилар.</span></p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">V. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">НИЗОЛАРНИ ҲАЛ ЭТИШ ТАРТИБИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">5.1. Мазкур </span><span style=\"font-size: 12pt;\">ш</span><span style=\"font-size: 12pt;\">артномани тузиш, ижро этиш, ўзгартириш ва бекор қилишда вужудга келадиган низоларни Томонлар музокаралар йўли билан ҳал этиш чораларини кўрадилар.</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">5.2. Томонлар низоларни ҳал эт</span><span style=\"font-size: 12pt;\">а<span class=\"leading\"></span>о</span><span style=\"font-size: 12pt;\">лмасалар, </span><span style=\"font-size: 12pt;\">улар қонун</span><span style=\"font-size: 12pt;\">чилик</span><span style=\"font-size: 12pt;\"> ҳужжатларида белгиланган тартибда суд томонидан кўриб чиқилади.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">VI. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, УНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">6.1. Мазкур шартнома имзоланган кундан бошлаб кучга киради ва ушбу шартноманинг 1.1. бандида белгиланган муддатларда амалда бўлади. </span></p>\n<p class=\"customClass21\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">6.2. Мазкур шартномани ўзгартириш ва бекор қилиш томонларнинг келишувига кўра, шунингдек, шартноманинг 2.4.3. бандига ҳамда Ўзбекистон Республикасининг қонунчилик ҳужжатларига мувофиқ амалга оширилади.</span></p>\n<p class=\"customClass21\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">6.3 Мазкур шартнома томонларнинг ҳар бири учун бир хил тенг юридик кучга эга бўлган икки нусхада тузилди.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">VII. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМАГА ИЛОВА ҚИЛИНАДИГАН ҲУЖЖАТЛАР</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">7.1. Йўналишга хизмат кўрсатишнинг талаб ва шартлари мазкур шартноманинг иловасида берилган бўлиб, шартноманинг ажралмас қисми хисобланади. </span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">VIII. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ ВА ЮРИДИК МАНЗИЛЛАРИ</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 310.60387811634px;\" 0=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Буюртмачи:</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 0=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ташувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 1=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг манзили</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 1=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 2=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 2=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 3=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 3=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 4=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 4=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 310.60387811634px;\" 5=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг телефон рақами </span></p>\n</td>\n<td style=\" width: 310.6703601108px;\" 5=\"\">\n<p class=\"af\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тарафнинг телефон рақами</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">Шартнома тузилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> санадаги </span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> - сонли </span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">шартномага илова </span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Йўналишга хизмат кўрсатиш талаб ва шартлари</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> раҳбари </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи тараф номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бундан кейин “Ташувчи” </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи томонидан йўловчи ташиш фаолияти бошланиш вақти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> санасидан </span><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи томонидан йўловчи ташиш фаолияти тугаш вақти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> санасигача бўлган муддатда қуйида келтирилган шартларда, </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Йўловчи ташиш фаолиятининг ҳаракат йўналиши рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-сонли </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Йўловчи ташиш фаолиятининг ҳаракат йўналиши номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йўналишида йўловчиларни ташишни амалга оширади. </span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">1. Ташувчи йўналишда йўловчиларни ташиш учун қуйидаги давлат рақамига, русумига, ўриндиқлар сонига мос келувчи жами </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Йўловчиларни ташиш учун фойдаланиладиган автотранспортлар сони</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">дона автотранспортдан фойдаланади:</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">т№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Автотранспорт русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Давлат рақами</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ўриндиқлар сони</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #000000;\">Умумий сиғими</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">11.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">22.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">33.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">44.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 34.238227146814px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">55.</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 170.32686980609px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 146.26038781163px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 133.22991689751px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ташувчи йўловчи ташиш хизматларини кўрсатишда қуйидаги чораларни кўради: </span></p>\n\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йўловчиларни ташишда Ўзбекистон Республикасининг “Автомобиль транспорти тўғрисида”ги ва «Йўл ҳаракати хавфсизлиги тўғрисида»ги Қонунлари, Ўзбекистон Республикаси Вазирлар Маҳкамасининг 2003 йил 4 ноябрдаги 482-сонли қарори билан тасдиқланган «Ўзбекистон Республикасида автомобиль транспортида йўловчилар ва багаж ташиш қоидалари» ва «Ўзбекистон Республикасида автобусларда йўловчилар ташиш хавфсизлигини таъминлашга доир талаблар» ва «Йўл ҳаракати қоидалари»га қатъий амал қилинишини таъминлаш ҳамда уларда белгиланган талаб ва шартларнинг тўлиқ бажарилишини таъминлашга ташувчи (биринчи раҳбар) шахсан жавобгар;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.2. йўловчиларни сифатли ташиш ва хизмат кўрсатиш маданиятини ошириш, транспорт воситаларини бошқариш ҳуқуқи учун мувофиқ тоифага, шунингдек шаҳарлараро йўловчилар ташиш йўналишларида норматив-ҳуқуқий ҳужжатлар талаблари асосида белгиланган иш стажига ва тажрибага эга бўлган ҳайдовчиларни ишлатишни таъминлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.3. «Ташувчининг фуқаролик жавобгарлигини мажбурий суғурта қилиш тўғрисида»ги Ўзбекистон Республикаси Қонуни талаблари асосида </span><span style=\"font-size: 12pt;\">ташувчининг фуқаролик жавобгарлигини суғурта қилиш бўйича белгиланган мажбуриятларнинг бажарилишини таъминлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.4. Агар ташувчининг лот бўйича тақдим қилган таклифида автотранспорт воситалари навигация ҳамда тўловни автоматик қабул қилувчи валидатор қурилмалари билан жиҳозланганлиги тўғрисида маълумот берган бўлса, у ҳолда навигация ва валидатор қурилмаларини доимий равишда ишлашини таъминлаш, қурилмаларни ҳайдовчилар томонидан ўчириб қўйилишига йўл қўймаслик;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.5. белгиланган иш тартиби, тасдиқланган қатнов жадвали, ҳаракатланувчи таркибнинг йўналишда ишлаши учун режалаштирилган сонига қатъий амал қилиш; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.6. шаҳарлараро ва халқаро йўналишларда қатновчи автобуслар тахографлар билан жихозланган бўлишини ва уларнинг доимий соз ҳолда ишлашини таъминлаш; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.7. ҳар бир автобус ва микроавтобуснинг салонида йўналиш схемаси, йўл ҳақи қийматининг тариф жадвали осиб қўйилишини, “Ташувчи”нинг телефон рақамлари, люк, деразаларни шошилинч очиш усуллари ва йўл-транспорт ходисаси юз берганида автобус салонидаги ойналарни кўчириш усуллари тўғрисида ахборотлар, ўт ўчиргич, аптечкалар, авария холатида ташқарига чиқиш жойлари ишоралар билан кўрсатиб қўйилиши ва бошқа қонунчилик талаблари асосида жихозланишини таъминлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.8. автобусни олд томонининг пастки ва ўнг томондаги олдинги эшикнинг ёнига йўналишнинг рақами ва қисқача тавсифи кўрсатилган трафаретлар жойлаштирилиши;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.9. автобус давлат андозаси ва уни ишлаб чиқарган заводнинг техник шартларига мувофиқ жихозланиши, шу жумладан фалокат юз берганида йўловчилар ташқарига чиқадиган жой, ўриндиқлар соз холда бўлиши, ўриндиқлари рақамлаштирилган бўлиши, салонига кирадиган эшиклар, ҳеч қандай тўсиқсиз, автомат усулда, ҳайдовчининг бошқаруви билан очилиб-ёпилиши, микроавтобуснинг салонида бегона нарсалар (захира қисмлар солинган яшиклар, ишлатиш учун керакли суюқликлар солинган идишлар ва ш.к.) сақланишига йўл қўймаслик;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.10. йўловчиларни ташишда йўналиш бўйича тасдиқланган йўлкира ҳақи тарификациясида белгиланган миқдорида тариф қўллаш. Ташиш учун тарифни ошириш томонига ўзгартиришга йўл қўймаслик;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.11. йўналиш бўйича тасдиқланган қатнов жадвалига, йўналиш схемасига мувофиқ, фақат шартнома тузилган автовокзал ва автостанциялар орқали амалга оширилишини таъминлаш; </span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.12. автобусни ишлатиш пайтида ҳаракатланишга хавф солувчи, транспорт воситаси тизимлари ва механизмларида техник томондан бузилиш юз берса автобусни тўхтатиш, ҳамда эшикларни (зарурат бўлса авария люкларини) очиш, йўловчиларни салондан пастга тушириш, уларни мавжуд чипталари билан, шу йўналиш <span class=\"leading\"></span>бўйлаб келаётган кейинги автобусга чиқаришни ташкил қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.13. ҳайдовчи қатнов олдидан автобуснинг кунлик техник кўрикдан ўтганлиги ва ўзининг кунлик тиббий кўрикдан ўтганлигини қайд эттирилган йўл варақасини олиб юришини талаб қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.14. </span><span style=\"font-size: 12pt; color: #000000;\">транспорт воситаларининг йўналишда мунтазам равишда қатновини таъминлаш учун транспорт воситалари йўналишдан чиқиб кетган вазиятларда автобусларни бир йўналишдан иккинчи йўналишга ўтказиш. Техник ёки бошқа сабабларга кўра йўналишдан чиқиб кетган автотранспортларни тезкорлик билан алмаштириш учун </span><span class=\"structures structure-31\" style=\"font-size: 12pt; color: #000000;\">Зарурий ҳолларда фойдаланиш учун заҳира автотранспортларининг сони</span><span style=\"font-size: 12pt; color: #000000;\">та захира автотрансптортга эга бўлиш;</span></p>\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-size: 12pt;\">2.15. автотранспорт воситалари салонида ҳайдовчилар ва йўловчиларга чекиш, фақат ўтириб кетиш учун мўлжалланган автотранспорт воситалари салонида ўриндиқлар сонидан ортиқ йўловчиларни олиб юриш, автобус салонида ва томида юк ташиш, салонда спиртли ичимликлар ичиш қатъиян ман этилади. </span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/678",
+  "title": "Йўловчилар ташиш йўналишларида хизмат кўрсатиш бўйича шартнома",
+  "id": "678",
+  "retrieved": "2026-10-14",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Буюртмачи ташкилот номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачининг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Буюртмачининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Ташувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Ташувчи тараф номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Ташувчи тарафнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Ташувчи тарафнинг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Ташувчи тарафнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Ташувчи тарафнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Ташувчи тарафнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Ташувчи томонидан йўловчи ташиш фаолияти бошланиш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Ташувчи томонидан йўловчи ташиш фаолияти тугаш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Йўловчи ташиш фаолиятининг ҳаракат йўналиши рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Йўловчи ташиш фаолиятининг ҳаракат йўналиши номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Ташувчининг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Буюртмачининг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Ташувчининг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Буюртмачининг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Йўловчиларни ташиш учун фойдаланиладиган автотранспортлар сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Зарурий ҳолларда фойдаланиш учун заҳира автотранспортларининг сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

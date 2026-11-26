@@ -1,0 +1,19 @@
+[
+  {
+    "id": "266",
+    "title": "Ишончнома (Ташкилот томонидан ходимга бериладиган)",
+    "source": "https://yurxizmat.uz/uz/document/266",
+    "questions": 19,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 37761,
+    "visual_check_report": "visual_check.json"
+  }
+]

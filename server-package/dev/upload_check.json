@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-14",
+  "full_suite_tests_passed": 79,
+  "upload_tests_passed": 7,
+  "format_tests": [
+    "split runs",
+    "repeated markers",
+    "tables",
+    "headers",
+    "footers",
+    "style XML unchanged"
+  ],
+  "permissions": [
+    "private chat actor match",
+    "admin guard per step",
+    "revocation before publish denied"
+  ],
+  "sample_visual_qa": {
+    "documents": 2,
+    "pages": 2,
+    "manually_reviewed_pages": 2,
+    "renderer": "Microsoft Word PDF plus canonical render_docx.py with Poppler"
+  },
+  "live_file_upload_test": "not_run"
+}

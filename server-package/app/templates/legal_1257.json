@@ -1,0 +1,594 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "Бино-иншоотнинг олди-сотди шартномаси",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "Ўзбекистон Республикаси {{6}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{7}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{8}}даги {{9}} нотариал идора нотариуси {{10}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Биз – {{11}}да яшовчи – {{12}} (паспорт {{13}},{{14}} томонидан {{15}} йилда берилган) бундан буён матнда СОТУВЧИ деб юритилувчи бир тарафдан ва {{16}}да яшовчи – {{17}}га (паспорт {{18}},{{19}} томонидан {{20}} йилда берилган) бундан буён матнда СОТИБ ОЛУВЧИ деб юритилувчи иккинчи тарафдан ушбу шартномани қуйидагилар ҳақида туздик:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1. Мен – СОТУВЧИ ўзимга тегишли бўлган {{21}} манзилида жойлашган бино ва иншоотларни сотдим, мен – СОТИБ ОЛУВЧИ ушбу бино ва иншоотларни сотиб олдим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2. Сотилаётган бино-иншоотлар қуйидагилардан иборат:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "умумий майдони {{22}} кв.м.ни ташкил этиб – {{23}} -литерлардаги {{24}}хоналардан иборат;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Сотилаётган бино-иншоотларнинг инвентарь баҳоси {{25}} сўмни ташкил этиб, ушбу ҳолатлар {{26}} Давлат солиқ қўмитаси ҳузуридаги Кадастр агентлиги (ер тузиш ва кўчмас мулк кадастри давлат корхонаси) томонидан {{27}} йилда берилган {{28}}-сонли маълумотнома билан тасдиқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3. Сотилаётган бино-иншоотлар СОТУВЧИга {{29}} ҳокимининг {{30}}йилдаги {{31}}-сонли қарорига асосан тегишли бўлиб, {{32}} туманидаги кадастр агентлигида (ер тузиш ва кўчмас мулк кадастри давлат корхонаси) {{33}} йилдаги {{35}}-сонли кадастр китобига {{36}}-тартиб рақами билан ёзилиб, {{37}} кадастр рақами билан рўйхатга олинган.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4. Юқорида кўрсатилган бино-иншоотлар тарафлар томонидан {{38}} сўмга баҳоланиб, шу суммага сотилди ва ушбу пулни мен – СОТУВЧИ мазкур шартнома имзолангунга қадар СОТИБ ОЛУВЧИдан тўлиқ олдим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5. Мазкур шартнома имзолангунга қадар сотилаётган бино-иншоотлар бошқа шахсга ўтказилмаган, гаровга қўйилмаган, ижарага берилмаган, низода йўқ ва сотилиши тақиқланмаган.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6. Мазкур шартномани расмийлаштириш учун сарфланадиган харажатларни СОТИБ ОЛУВЧИ тўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7. Ўзбекистон Республикаси Фуқаролик кодексининг 113–128, 185, 479–482 ва485-моддалари мазмуни биз тарафларга нотариус томонидан тушунтирилди ва тушунарли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8. Мен – СОТУВЧИ ушбу шартномада кўрсатилган бино-иншоотнинг қарзлари юзасидан даъво қилувчилар йўқлигини ҳамда телефон алоқаси хизмати учун, коммунал хизматлар учун тўланадиган мажбурий тўловлар (иссиқ ва совуқ сув, табиий газ, электр энергияси), солиқ ҳамда бошқа мажбурий тўловлар бўйича қарзимиз йўқлигини тасдиқлайман.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9. Ўзбекистон Республикаси Фуқаролик кодекси 185-моддасига асосан ушбу шартнома белгиланган тартибда давлат рўйхатидан ўтказилган пайтдан бошлаб СОТИБ ОЛУВЧИда мулк ҳуқуқи вужудга келади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "10. Биз – тарафлар шартнома матнини тўлиқ ўқиб чиқдик, унинг мазмуни ва моҳияти, ҳуқуқий оқибатлари ҳамда Ўзбекистон Республикаси Фуқаролик кодексининг 113-128-моддалари мазмуни нотариус томонидан тушунтирилди ва бизга тушунарли, шартноманинг мазмуни бизнинг асл хоҳиш-истакларимизга мос келади. Мазкур шартномани тузиб, имзолаганимизда муомала лаёқатига эга бўлганимизни, ўз хатти-ҳаракатларимиз аҳамиятини тўлиқ тушунганлигимизни, ҳеч ким бизни алдамаганлигини, шартномани тузиб, имзолаш ҳақида зўрламаганлигини, тазйиқ ўтказмаганлигини, ушбу битимни тузишга мажбур қилишга олиб келган оғир ҳолатлар йўқлигини билдирамиз.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "11. Мазкур шартнома тарафлар томонидан уч нусхада тузилиб имзоланди, улардан бир нусхаси {{9}} нотариал идора нотариуси {{10}} да сақланади, қолган нусхалар тарафларга давлат рўйхатидан ўтказиш учун берилди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ИМЗОЛАР:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{12}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{17}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Нотариуснинг тасдиқлов ёзуви.",
+      "type": "paragraph"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Шартнома тузилган нотариал округ номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(сўз билан ёзилади)",
+      "id": "7",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(вилоят, туман (шаҳар), кўча номи, уй рақами)",
+      "id": "8",
+      "label": "Шартномани тасдиқлаган нотариал идора жойлашган манзил",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Шартномани тасдиқлаган нотариал идора номи ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Шартномани тасдиқлаган нотариуснинг Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "11",
+      "label": "Сотувчининг яшаш  манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Сотувчининг Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Сотувчининг паспорт серияси ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Сотувчига паспорт берган ИИБ номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Сотувчига паспорт берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "16",
+      "label": "Сотиб олувчининг яшаш  манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Сотиб олувчининг Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Сотиб олувчининг паспорт серияси ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Сотиб олувчига паспорт берган ИИБ номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Сотиб олувчига паспорт берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "21",
+      "label": "Сотилаётган бино-иншоотлар жойлашган  манзил",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Сотилаётган бино-иншоотларнинг умумий майдони",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Сотилаётган бино-иншоотлардаги литерлар номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Сотилаётган бино-иншоотлардаги хоналар (маъмурий бино, ёрдамчи хоналар ва бошқалар) тури ва сони",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Сон ва сўз билан ёзилади",
+      "id": "25",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳосини белгилаган туман (шаҳар) кадастр бўлимининг номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида маълумотнома берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида берилган маълумотнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Сотилаётган бино-иншоотлар сотувчига берилганлиги асоси (туман (шаҳар) ҳокими қарори)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи асоси (туман (шаҳар) ҳокими қарори)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи белгиланган қарор рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқини рўйхатдан ўтказган туман (шаҳар) кадастр бўлими номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган китоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли китобда рўйхатдан ўтказилгандаги регистрация рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Сотилаётган бино-иншоотларга берилган кадастр ҳужжатининг рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Сон ва сўз билан ёзилади",
+      "id": "38",
+      "label": "Сотилаётган бино-иншоотлар тарафларнинг келишувига асосан қиймати",
+      "options": []
+    }
+  ],
+  "full_text": "Бино-иншоотнинг олди-сотди шартномаси\n\nЎзбекистон Республикаси {{6}}\n{{7}}\n{{8}}даги {{9}} нотариал идора нотариуси {{10}}\nБиз – {{11}}да яшовчи – {{12}} (паспорт {{13}},{{14}} томонидан {{15}} йилда берилган) бундан буён матнда СОТУВЧИ деб юритилувчи бир тарафдан ва {{16}}да яшовчи – {{17}}га (паспорт {{18}},{{19}} томонидан {{20}} йилда берилган) бундан буён матнда СОТИБ ОЛУВЧИ деб юритилувчи иккинчи тарафдан ушбу шартномани қуйидагилар ҳақида туздик:\n1. Мен – СОТУВЧИ ўзимга тегишли бўлган {{21}} манзилида жойлашган бино ва иншоотларни сотдим, мен – СОТИБ ОЛУВЧИ ушбу бино ва иншоотларни сотиб олдим.\n2. Сотилаётган бино-иншоотлар қуйидагилардан иборат:\nумумий майдони {{22}} кв.м.ни ташкил этиб – {{23}} -литерлардаги {{24}}хоналардан иборат;\nСотилаётган бино-иншоотларнинг инвентарь баҳоси {{25}} сўмни ташкил этиб, ушбу ҳолатлар {{26}} Давлат солиқ қўмитаси ҳузуридаги Кадастр агентлиги (ер тузиш ва кўчмас мулк кадастри давлат корхонаси) томонидан {{27}} йилда берилган {{28}}-сонли маълумотнома билан тасдиқланади.\n3. Сотилаётган бино-иншоотлар СОТУВЧИга {{29}} ҳокимининг {{30}}йилдаги {{31}}-сонли қарорига асосан тегишли бўлиб, {{32}} туманидаги кадастр агентлигида (ер тузиш ва кўчмас мулк кадастри давлат корхонаси) {{33}} йилдаги {{35}}-сонли кадастр китобига {{36}}-тартиб рақами билан ёзилиб, {{37}} кадастр рақами билан рўйхатга олинган.\n4. Юқорида кўрсатилган бино-иншоотлар тарафлар томонидан {{38}} сўмга баҳоланиб, шу суммага сотилди ва ушбу пулни мен – СОТУВЧИ мазкур шартнома имзолангунга қадар СОТИБ ОЛУВЧИдан тўлиқ олдим.\n5. Мазкур шартнома имзолангунга қадар сотилаётган бино-иншоотлар бошқа шахсга ўтказилмаган, гаровга қўйилмаган, ижарага берилмаган, низода йўқ ва сотилиши тақиқланмаган.\n6. Мазкур шартномани расмийлаштириш учун сарфланадиган харажатларни СОТИБ ОЛУВЧИ тўлади.\n7. Ўзбекистон Республикаси Фуқаролик кодексининг 113–128, 185, 479–482 ва485-моддалари мазмуни биз тарафларга нотариус томонидан тушунтирилди ва тушунарли.\n8. Мен – СОТУВЧИ ушбу шартномада кўрсатилган бино-иншоотнинг қарзлари юзасидан даъво қилувчилар йўқлигини ҳамда телефон алоқаси хизмати учун, коммунал хизматлар учун тўланадиган мажбурий тўловлар (иссиқ ва совуқ сув, табиий газ, электр энергияси), солиқ ҳамда бошқа мажбурий тўловлар бўйича қарзимиз йўқлигини тасдиқлайман.\n9. Ўзбекистон Республикаси Фуқаролик кодекси 185-моддасига асосан ушбу шартнома белгиланган тартибда давлат рўйхатидан ўтказилган пайтдан бошлаб СОТИБ ОЛУВЧИда мулк ҳуқуқи вужудга келади.\n10. Биз – тарафлар шартнома матнини тўлиқ ўқиб чиқдик, унинг мазмуни ва моҳияти, ҳуқуқий оқибатлари ҳамда Ўзбекистон Республикаси Фуқаролик кодексининг 113-128-моддалари мазмуни нотариус томонидан тушунтирилди ва бизга тушунарли, шартноманинг мазмуни бизнинг асл хоҳиш-истакларимизга мос келади. Мазкур шартномани тузиб, имзолаганимизда муомала лаёқатига эга бўлганимизни, ўз хатти-ҳаракатларимиз аҳамиятини тўлиқ тушунганлигимизни, ҳеч ким бизни алдамаганлигини, шартномани тузиб, имзолаш ҳақида зўрламаганлигини, тазйиқ ўтказмаганлигини, ушбу битимни тузишга мажбур қилишга олиб келган оғир ҳолатлар йўқлигини билдирамиз.\n11. Мазкур шартнома тарафлар томонидан уч нусхада тузилиб имзоланди, улардан бир нусхаси {{9}} нотариал идора нотариуси {{10}} да сақланади, қолган нусхалар тарафларга давлат рўйхатидан ўтказиш учун берилди.\n \nИМЗОЛАР: \n \n{{12}} \n \n{{17}} \n \nНотариуснинг тасдиқлов ёзуви.",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Бино-иншоотнинг олди-сотди шартномаси</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ўзбекистон Республикаси <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган нотариал округ номи</span></p>\n<p style=\"text-indent: 283.2px;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span></p>\n<p style=\"text-align: justify; text-indent: 36.6px;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартномани тасдиқлаган нотариал идора жойлашган манзил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">даги </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартномани тасдиқлаган нотариал идора номи ва рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нотариал идора нотариуси </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартномани тасдиқлаган нотариуснинг Ф.И.О</span></p>\n<p style=\"text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Биз – </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг яшаш манзили</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да яшовчи – </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (паспорт </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг паспорт серияси ва рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчига паспорт берган ИИБ номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> томонидан </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчига паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йилда берилган) бундан буён матнда СОТУВЧИ деб юритилувчи бир тарафдан ва </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг яшаш <span class=\"leading\"></span>манзили</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да яшовчи – </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">га (паспорт </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг паспорт серияси ва рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берган ИИБ номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span>томонидан </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йилда берилган) бундан буён матнда СОТИБ ОЛУВЧИ деб юритилувчи иккинчи тарафдан ушбу шартномани қуйидагилар ҳақида туздик:</span></p>\n<p style=\"text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.&nbsp;Мен – СОТУВЧИ ўзимга тегишли бўлган </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотилаётган бино-иншоотлар жойлашган манзил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> манзилида жойлашган бино ва иншоотларни сотдим, мен – СОТИБ ОЛУВЧИ ушбу бино ва иншоотларни сотиб олдим.</span></p>\n<p style=\"text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.&nbsp;Сотилаётган бино-иншоотлар қуйидагилардан иборат:</span></p>\n<p class=\"Text\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman';\">умумий майдони </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг умумий майдони</span><span style=\"font-family: 'Times New Roman';\"> кв.м.ни ташкил этиб – </span><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотлардаги литерлар номи</span><span style=\"font-family: 'Times New Roman';\"> -литерлардаги </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотлардаги хоналар (маъмурий бино, ёрдамчи хоналар ва бошқалар) тури ва сони</span><span style=\"font-family: 'Times New Roman';\">хоналардан иборат;</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг инвентарь баҳоси </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг инвентар баҳоси</span><span style=\"font-family: 'Times New Roman';\"> сўмни ташкил этиб, ушбу ҳолатлар </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг инвентар баҳосини белгилаган туман (шаҳар) кадастр бўлимининг номи</span><span style=\"font-family: 'Times New Roman';\"> Давлат солиқ қўмитаси ҳузуридаги Кадастр агентлиги (ер тузиш ва кўчмас мулк кадастри давлат корхонаси) томонидан </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида маълумотнома берилган сана</span><span style=\"font-family: 'Times New Roman';\"> йилда берилган </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида берилган маълумотнома рақами</span><span style=\"font-family: 'Times New Roman';\">-сонли маълумотнома билан тасдиқланади.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">3.&nbsp;Сотилаётган бино-иншоотлар СОТУВЧИга </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотлар сотувчига берилганлиги асоси (туман (шаҳар) ҳокими қарори)</span><span style=\"font-family: 'Times New Roman';\"> ҳокимининг </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи асоси (туман (шаҳар) ҳокими қарори) </span><span style=\"font-family: 'Times New Roman';\">йилдаги </span><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи белгиланган қарор рақами</span><span style=\"font-family: 'Times New Roman';\">-сонли қарорига асосан тегишли бўлиб, </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқини рўйхатдан ўтказган туман (шаҳар) кадастр бўлими номи</span><span style=\"font-family: 'Times New Roman';\"> туманидаги кадастр агентлигида </span><span style=\"font-family: 'Times New Roman'; font-style: italic;\">(ер тузиш ва кўчмас мулк кадастри давлат корхонаси)</span><span style=\"font-family: 'Times New Roman';\"> </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган сана</span><span style=\"font-family: 'Times New Roman';\"> йилдаги </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган китоб рақами</span><span style=\"font-family: 'Times New Roman';\">-сонли кадастр китобига </span><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли китобда рўйхатдан ўтказилгандаги регистрация рақами </span><span style=\"font-family: 'Times New Roman';\">-тартиб рақами билан ёзилиб, </span><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотларга берилган кадастр ҳужжатининг рақами</span><span style=\"font-family: 'Times New Roman';\"> кадастр рақами билан рўйхатга олинган.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">4.&nbsp;Юқорида кўрсатилган бино-иншоотлар тарафлар томонидан </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman';\">Сотилаётган бино-иншоотлар тарафларнинг келишувига асосан қиймати</span><span style=\"font-family: 'Times New Roman';\"> сўмга баҳоланиб, шу суммага сотилди ва ушбу пулни мен – СОТУВЧИ мазкур шартнома имзолангунга қадар СОТИБ ОЛУВЧИдан тўлиқ олдим.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">5.&nbsp;Мазкур шартнома имзолангунга қадар сотилаётган бино-иншоотлар бошқа шахсга ўтказилмаган, гаровга қўйилмаган, ижарага берилмаган, низода йўқ ва сотилиши тақиқланмаган.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">6.&nbsp;Мазкур шартномани расмийлаштириш учун сарфланадиган харажатларни СОТИБ ОЛУВЧИ тўлади.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">7.&nbsp;Ўзбекистон Республикаси Фуқаролик кодексининг 113–128, 185, 479–482 ва</span><span style=\"font-family: 'Times New Roman';\">485-моддалари мазмуни биз тарафларга нотариус томонидан тушунтирилди ва тушунарли.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">8.&nbsp;Мен – СОТУВЧИ ушбу шартномада кўрсатилган бино-иншоотнинг қарзлари юзасидан даъво қилувчилар йўқлигини ҳамда телефон алоқаси хизмати учун, коммунал хизматлар учун тўланадиган мажбурий тўловлар (иссиқ ва совуқ сув, табиий газ, электр энергияси), солиқ ҳамда бошқа мажбурий тўловлар бўйича қарзимиз йўқлигини тасдиқлайман.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">9.&nbsp;Ўзбекистон Республикаси Фуқаролик кодекси 185-моддасига асосан ушбу шартнома белгиланган тартибда давлат рўйхатидан ўтказилган пайтдан бошлаб СОТИБ ОЛУВЧИда мулк ҳуқуқи вужудга келади.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">10.&nbsp;Биз – тарафлар шартнома матнини тўлиқ ўқиб чиқдик, унинг мазмуни ва моҳияти, ҳуқуқий оқибатлари ҳамда Ўзбекистон Республикаси Фуқаролик кодексининг </span><span style=\"font-family: 'Times New Roman';\">113-128-моддалари мазмуни нотариус томонидан тушунтирилди ва бизга тушунарли, шартноманинг мазмуни бизнинг асл хоҳиш-истакларимизга мос келади. Мазкур шартномани тузиб, имзолаганимизда муомала лаёқатига эга бўлганимизни, ўз хатти-ҳаракатларимиз аҳамиятини тўлиқ тушунганлигимизни, ҳеч ким бизни алдамаганлигини, шартномани тузиб, имзолаш ҳақида зўрламаганлигини, тазйиқ ўтказмаганлигини, ушбу битимни тузишга мажбур қилишга олиб келган оғир ҳолатлар йўқлигини билдирамиз.</span></p>\n<p class=\"Text\" style=\" text-align: justify; text-indent: 36.6px;\"><span style=\"font-family: 'Times New Roman';\">11. Мазкур шартнома тарафлар томонидан уч нусхада тузилиб имзоланди, улардан бир нусхаси </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman';\">Шартномани тасдиқлаган нотариал идора номи ва рақами</span><span style=\"font-family: 'Times New Roman';\"> нотариал идора нотариуси </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman';\">Шартномани тасдиқлаган нотариуснинг Ф.И.О</span><span style=\"font-family: 'Times New Roman';\"> да сақланади, қолган нусхалар тарафларга давлат рўйхатидан ўтказиш учун берилди.</span></p>\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ИМЗОЛАР: </span></p>\n<p>&nbsp;</p>\n<p><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчининг Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p>&nbsp;</p>\n<p class=\"Text\" style=\"\"><span style=\"font-family: 'Times New Roman';\">Нотариуснинг тасдиқлов ёзуви.</span></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1257",
+  "title": "Бино иншоотнинг олди сотди шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1257",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Шартнома тузилган нотариал округ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(сўз билан ёзилади)",
+      "id": "7",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(вилоят, туман (шаҳар), кўча номи, уй рақами)",
+      "id": "8",
+      "label": "Шартномани тасдиқлаган нотариал идора жойлашган манзил",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Шартномани тасдиқлаган нотариал идора номи ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Шартномани тасдиқлаган нотариуснинг Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "11",
+      "label": "Сотувчининг яшаш  манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Сотувчининг Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Сотувчининг паспорт серияси ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Сотувчига паспорт берган ИИБ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Сотувчига паспорт берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "16",
+      "label": "Сотиб олувчининг яшаш  манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Сотиб олувчининг Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Сотиб олувчининг паспорт серияси ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Сотиб олувчига паспорт берган ИИБ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Сотиб олувчига паспорт берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(вилоят, туман (шаҳар), МФЙ, кўча номи, уй рақами)",
+      "id": "21",
+      "label": "Сотилаётган бино-иншоотлар жойлашган  манзил",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Сотилаётган бино-иншоотларнинг умумий майдони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Сотилаётган бино-иншоотлардаги литерлар номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Сотилаётган бино-иншоотлардаги хоналар (маъмурий бино, ёрдамчи хоналар ва бошқалар) тури ва сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Сон ва сўз билан ёзилади",
+      "id": "25",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳосини белгилаган туман (шаҳар) кадастр бўлимининг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида маълумотнома берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Сотилаётган бино-иншоотларнинг инвентар баҳоси тўғрисида берилган маълумотнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Сотилаётган бино-иншоотлар сотувчига берилганлиги асоси (туман (шаҳар) ҳокими қарори)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи асоси (туман (шаҳар) ҳокими қарори)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи белгиланган қарор рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқини рўйхатдан ўтказган туман (шаҳар) кадастр бўлими номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли туман (шаҳар) кадастр бўлими томонидан рўйхатдан ўтказилган китоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Сотилаётган бино-иншоотларга нисбатан сотувчининг мулк ҳуқуқи тегишли китобда рўйхатдан ўтказилгандаги регистрация рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Сотилаётган бино-иншоотларга берилган кадастр ҳужжатининг рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Сон ва сўз билан ёзилади",
+      "id": "38",
+      "label": "Сотилаётган бино-иншоотлар тарафларнинг келишувига асосан қиймати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

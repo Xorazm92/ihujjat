@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-14",
+  "full_suite_tests_passed": 66,
+  "profile_tests_passed": 6,
+  "mapped_documents": 296,
+  "checked_company_roles": 400,
+  "source_buttons_removed": true,
+  "live_bot": "Hujjatlarimuzbot",
+  "live_process_pid": 17512,
+  "live_state": "polling",
+  "live_last_poll": "2026-10-14T12:15:13.249199+00:00",
+  "user_profile_flow_live_test": "not_run",
+  "persistent_company_database": "outside distributable"
+}

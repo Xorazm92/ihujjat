@@ -1,0 +1,951 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "({{24}} пудрати тўғрисида)",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ушбу шартнома келгусида «Буюртмачи» деб аталувчи юридик шахс {{15}}нинг {{16}} {{17}} ҳамда «Пудратчи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}}лар ўртасида қуйидагилар тўғрисида тузилди:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "I. ШАРТНОМАНИНГ МАЗМУНИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. «Пудратчи» мазкур шартнома шартларига мувофиқ «Буюртмачи»нинг топшириғига асосан {{24}} кўринишидаги пудрат ишларини бажаради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "II. ШАРТНОМАНИНГ БАҲОСИ ВА ҲИСОБ КИТОБ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Бажарилиши лозим бўлган ишлар баҳоси тарафларнинг келишувига асосан {{25}} сўмни ташкил этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Бажариладиган ишлар қиймати узил кесил ҳисобланиб, фақатгина ишлар хажми буюртмачи томонидан ўзгартирилганида ва форс-мажор ҳолатлари сабаб бўлганида қайта кўриб чиқилиб, томонлар ўртасида қўшимча битим билан расмийлаштирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Шартнома томонлар ўртасида имзолангандан сўнг 3 банк иш кунида «Буюртмачи» томонидан бажариладиган ишлар умумий қийматининг {{26}} % ини, яъни {{27}} сўмни олдиндан аванс тариқасида «Пудратчи»га тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Шартнома баҳосининг қолган {{28}} сўми «Пудратчи» томонидан бажарилган ишлар топширилганидан куни тўлаб берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5. Бажарилган ишлар учун тўловлар «Буюртмачи» томонидан {{29}} усули билан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "III. ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. «Пудратчи»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Шартнома имзолангандан сўнг ишларни белгиланган муддатда бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ишларни белгиланган сифат талаблари даражасида, давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажарилган ишларни шартномада белгиланган муддатда “Буюртмачи”га топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{30}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. «Пудратчи»нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажарилиши лозим бўлган ишлар бўйича «Буюртмачи»дан маълумотлар, топшириқлар юзасидан тушунтиришлар олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажарилаётган ишлар бўйича «Буюртмачи» вакиллари билан маслаҳатлашиш, улар билан фикр алмашиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажарилган иш учун олдиндан аванс хақ тўланишини ва ишни бажариб топширгандан сўнг тўла ҳажмда ҳисоб китоб қилинишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажариб берилган ишни қабул қилиб олиш асоссиз равишда рад этилиши натижасида етказилган зарар қопланишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. «Буюртмачи»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи»га бажарилиши лозим бўлган ишлар юзасидан топшириқ ва вазифаларни аниқ ва асослантирилган ҳолда тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи»нинг сўровига асосан бажарилиши лозим бўлган ишлар бўйича «Пудратчи»га маълумотлар, топшириқлар юзасидан тушунтиришлар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи»нинг сўровига асосан бажарилаётган ишлар бўйича фикр мулоҳазалар билдириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи” томонидан бажарилган ишларни қабул қилиб олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бажарилган ишлар учун ўз вақтида хақ тўлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. «Буюртмачи»нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ишларнинг бориши, топшириқларнинг бажарилиши бўйича «Буюртмачи»дан маълумотлар ва тушунтиришлар олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи»нинг фаолиятига аралашмаган ҳолда ишларнинг бориши билан танишиб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи»дан бажарилган ишлар давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажарилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Пудратчи» томонидан бажарилган ишларда аниқланган камчиликларни бепул бартараф этилиши ёки камчиликлар бошқа шахс томонидан тўғриланиши харажатларини қопланишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзи томонидан «Пудратчи»га берилган материаллар ва бошқа ашёлар қайтарилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{33}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IV. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1 «Пудратчи» ишни бажариш муддатини бузганлиги учун «Буюртмачи»га кечиктирилган ҳар бир кун учун мажбурият бажарилмаган қисмининг 0,5 фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси бажарилмаган ишлар баҳосининг 50 фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни ишларни бажармаслик ёки хизматларни кўрсатмаслик оқибатида етказилган зарарни қоплашдан озод этмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. «Буюртмачи» бажарилган ишлар хақини ўз вақтида тўламаган тақдирда «Пудратчи»га ўтказиб юборилган ҳар бир кун учун кечиктирилган тўлов суммасининг 0,4 фоизи миқдорида, аммо кечиктирилган тўлов суммасининг 50 фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "V. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1 Ушбу шартнома ёки унга боғлик масалалар юзасидан келиб чикадиган барча низолар тарафларнинг ўзаро келишуви билан ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2 Низоларни тарафларнинг келишуви билан ҳал қилиб бўлмаган тақдирда Ўзбекистон Республикасининг амалдаги қонунчилик ҳужжатларига асосан иқтисодий судида ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VI. БОШКА ШАРТЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1 Ушбу шартномага киритиладиган барча ўзгаришлар ва қўшимчалар ёзма равишда расмийлаштирилиб, тарафлар томонидан имзолангандан кейин ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2 Ушбу шартнома бир хил юридик кучга эга бўлган икки нусхада тузилган бўлиб тарафлар имзоларидан сўнг хақиқий деб ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3 Бажарилган ишларнинг кафолат муддати томонларнинг ўзаро келишувига асосан ишлар бажариб бўлинганидан {{34}} кун этиб белгиланди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VII. ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС МАЖОР) ҲОЛАТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1 Ушбу шартнома бўйича мажбуриятларни тўлиқ ёки қисман бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва бу ҳолатлар шартнома шартларини бажарилишига бевосита таъсир этса томонларнинг жавобгарликдан озод этилиши қонунчилик ҳужжатларида белгиланган тартибда кўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VIII. ШАРТНОМАНИ ЎЗГАРТИРИШ, БЕКОР ҚИЛИШ ВА НИЗОЛАРНИ ХАЛ ҚИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.1. Мазкур шартнома белгиланган шаклда томонларнинг ўзаро келишувига мувофиқ ўзгартирилиши ва бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.2. Мазкур шартнома бўйича юзага келиши мумкун бўлган низо ва келишмовчиликлар ўзаро мухокама йўллари билан хал этилади. Агарда ўзаро муҳокама йўли билан ҳал этиш имкони бўлмаса қонунчилик ҳужжатларида белгиланган тартибда Иқтисодий суди орқали ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IX. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "10.1. Шартнома томонлар имзоланган кундан кучга киради ва {{35}} га қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "10.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг кучли ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "XI. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ПУДРАТЧИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">»</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">БУЮРТМАЧИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">»</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 1=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг манзили </span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 1=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг манзили </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 2=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 2=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 3=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 3=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 4=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг МФО рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 4=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг МФО рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 5=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг ОКЭД рақами </span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 5=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг ОКЭД рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 6=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span></span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 6=\"\">\n<p style=\"text-align: left; margin-bottom: 0pt;\"><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг раҳбари Ф.И.О.си </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 7=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 7=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "«ПУДРАТЧИ»"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "«БУЮРТМАЧИ»"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}\nМанзил: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{15}}\nМанзил: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ.Р: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ.Р: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКЭД: {{13}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКЭД: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{7}} {{8}}(имзо)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{16}} {{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Муҳр"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Муҳр"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Пудратчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Пудратчи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Пудратчи ташкилотнинг раҳбари Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Пудратчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Пудратчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Пудратчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Пудратчи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Пудратчи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Буюртмачи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "16",
+      "label": "Буюртмачи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Буюртмачи ташкилотнинг раҳбари Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Буюртмачи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Буюртмачи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Буюртмачи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Буюртмачи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Буюртмачи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Қуйидаги пудрат турларидан бири ёзилади: 1. илмий текшириш 2.тажриба-конструкторлик 3. технологик ишлар пудрати",
+      "id": "24",
+      "label": "Бажариладиган маиший пудрат ишининг номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Бажариладиган ишлар баҳоси (нархи)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Бажариладиган ишлар учун тўланадиган сумманинг неча фоизи олдиндан тўланади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Олдиндан тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Пудратчи томонидан ишлар бажариб бўлинганидан сўнг тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан нақд пул тўлаш, пул кўчириш ёки бошқа усул",
+      "id": "29",
+      "label": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "«Пудратчи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "«Пудратчи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Буюртмачининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Бажарилган ишлар бўйича бериладиган кафолат муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "ШАРТНОМА\n({{24}} пудрати тўғрисида)\n \n\n\n\n{{2}}\n\n\n№{{3}}\n\n\n{{4}}\n\n\n\n \nУшбу шартнома келгусида «Буюртмачи» деб аталувчи юридик шахс {{15}}нинг {{16}} {{17}} ҳамда «Пудратчи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}}лар ўртасида қуйидагилар тўғрисида тузилди: \n \nI. ШАРТНОМАНИНГ МАЗМУНИ\n \n1.1. «Пудратчи» мазкур шартнома шартларига мувофиқ «Буюртмачи»нинг топшириғига асосан {{24}} кўринишидаги пудрат ишларини бажаради.\n \nII. ШАРТНОМАНИНГ БАҲОСИ ВА ҲИСОБ КИТОБ ТАРТИБИ\n \n2.1. Бажарилиши лозим бўлган ишлар баҳоси тарафларнинг келишувига асосан {{25}} сўмни ташкил этади. \n2.2. Бажариладиган ишлар қиймати узил кесил ҳисобланиб, фақатгина ишлар хажми буюртмачи томонидан ўзгартирилганида ва форс-мажор ҳолатлари сабаб бўлганида қайта кўриб чиқилиб, томонлар ўртасида қўшимча битим билан расмийлаштирилади.\n2.3. Шартнома томонлар ўртасида имзолангандан сўнг 3 банк иш кунида «Буюртмачи» томонидан бажариладиган ишлар умумий қийматининг {{26}} % ини, яъни {{27}} сўмни олдиндан аванс тариқасида «Пудратчи»га тўлайди.\n2.4. Шартнома баҳосининг қолган {{28}} сўми «Пудратчи» томонидан бажарилган ишлар топширилганидан куни тўлаб берилади.\n2.5. Бажарилган ишлар учун тўловлар «Буюртмачи» томонидан {{29}} усули билан амалга оширилади.\n \nIII. ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n \n3.1. «Пудратчи»нинг мажбуриятлари: \nШартнома имзолангандан сўнг ишларни белгиланган муддатда бажариш;\nИшларни белгиланган сифат талаблари даражасида, давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажариш;\nБажарилган ишларни шартномада белгиланган муддатда “Буюртмачи”га топшириш;\n{{30}}\n3.2. «Пудратчи»нинг ҳуқуқлари:\nБажарилиши лозим бўлган ишлар бўйича «Буюртмачи»дан маълумотлар, топшириқлар юзасидан тушунтиришлар олиш;\nБажарилаётган ишлар бўйича «Буюртмачи» вакиллари билан маслаҳатлашиш, улар билан фикр алмашиш; \nБажарилган иш учун олдиндан аванс хақ тўланишини ва ишни бажариб топширгандан сўнг тўла ҳажмда ҳисоб китоб қилинишини талаб қилиш;\nБажариб берилган ишни қабул қилиб олиш асоссиз равишда рад этилиши натижасида етказилган зарар қопланишини талаб қилиш;\n{{31}}\n3.3. «Буюртмачи»нинг мажбуриятлари:\n«Пудратчи»га бажарилиши лозим бўлган ишлар юзасидан топшириқ ва вазифаларни аниқ ва асослантирилган ҳолда тақдим этиш;\n«Пудратчи»нинг сўровига асосан бажарилиши лозим бўлган ишлар бўйича «Пудратчи»га маълумотлар, топшириқлар юзасидан тушунтиришлар бериш;\n«Пудратчи»нинг сўровига асосан бажарилаётган ишлар бўйича фикр мулоҳазалар билдириш;\n«Пудратчи” томонидан бажарилган ишларни қабул қилиб олиш;\nБажарилган ишлар учун ўз вақтида хақ тўлаш;\n{{32}}\n3.4. «Буюртмачи»нинг ҳуқуқлари:\nИшларнинг бориши, топшириқларнинг бажарилиши бўйича «Буюртмачи»дан маълумотлар ва тушунтиришлар олиш; \n«Пудратчи»нинг фаолиятига аралашмаган ҳолда ишларнинг бориши билан танишиб бориш; \n«Пудратчи»дан бажарилган ишлар давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажарилишини талаб қилиш;\n«Пудратчи» томонидан бажарилган ишларда аниқланган камчиликларни бепул бартараф этилиши ёки камчиликлар бошқа шахс томонидан тўғриланиши харажатларини қопланишини талаб қилиш;\nЎзи томонидан «Пудратчи»га берилган материаллар ва бошқа ашёлар қайтарилишини талаб қилиш;\n{{33}}\nIV. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ\n \n4.1 «Пудратчи» ишни бажариш муддатини бузганлиги учун «Буюртмачи»га кечиктирилган ҳар бир кун учун мажбурият бажарилмаган қисмининг 0,5 фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси бажарилмаган ишлар баҳосининг 50 фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни ишларни бажармаслик ёки хизматларни кўрсатмаслик оқибатида етказилган зарарни қоплашдан озод этмайди.\n4.2. «Буюртмачи» бажарилган ишлар хақини ўз вақтида тўламаган тақдирда «Пудратчи»га ўтказиб юборилган ҳар бир кун учун кечиктирилган тўлов суммасининг 0,4 фоизи миқдорида, аммо кечиктирилган тўлов суммасининг 50 фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.\n \nV. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ\n \n5.1 Ушбу шартнома ёки унга боғлик масалалар юзасидан келиб чикадиган барча низолар тарафларнинг ўзаро келишуви билан ҳал қилинади.\n5.2 Низоларни тарафларнинг келишуви билан ҳал қилиб бўлмаган тақдирда Ўзбекистон Республикасининг амалдаги қонунчилик ҳужжатларига асосан иқтисодий судида ҳал қилинади.\nVI. БОШКА ШАРТЛАР\n \n6.1 Ушбу шартномага киритиладиган барча ўзгаришлар ва қўшимчалар ёзма равишда расмийлаштирилиб, тарафлар томонидан имзолангандан кейин ҳақиқий ҳисобланади.\n6.2 Ушбу шартнома бир хил юридик кучга эга бўлган икки нусхада тузилган бўлиб тарафлар имзоларидан сўнг хақиқий деб ҳисобланади.\n6.3 Бажарилган ишларнинг кафолат муддати томонларнинг ўзаро келишувига асосан ишлар бажариб бўлинганидан {{34}} кун этиб белгиланди.\n \nVII. ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС МАЖОР) ҲОЛАТЛАРИ\n \n7.1 Ушбу шартнома бўйича мажбуриятларни тўлиқ ёки қисман бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва бу ҳолатлар шартнома шартларини бажарилишига бевосита таъсир этса томонларнинг жавобгарликдан озод этилиши қонунчилик ҳужжатларида белгиланган тартибда кўриб чиқилади.\n \nVIII. ШАРТНОМАНИ ЎЗГАРТИРИШ, БЕКОР ҚИЛИШ ВА НИЗОЛАРНИ ХАЛ ҚИЛИШ ТАРТИБИ\n \n8.1. Мазкур шартнома белгиланган шаклда томонларнинг ўзаро келишувига мувофиқ ўзгартирилиши ва бекор қилиниши мумкин.\n8.2. Мазкур шартнома бўйича юзага келиши мумкун бўлган низо ва келишмовчиликлар ўзаро мухокама йўллари билан хал этилади. Агарда ўзаро муҳокама йўли билан ҳал этиш имкони бўлмаса қонунчилик ҳужжатларида белгиланган тартибда Иқтисодий суди орқали ҳал этилади.\n \nIX. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТЛАРИ\n \n10.1. Шартнома томонлар имзоланган кундан кучга киради ва {{35}} га қадар амал қилади.\n10.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг кучли ҳисобланади. \n \nXI. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ\n \n\n\n\n«ПУДРАТЧИ»\n\n\n \n\n\n«БУЮРТМАЧИ»\n\n\n\n\n{{6}}\nМанзил: {{9}}\n\n\n \n\n\n{{15}}\nМанзил: {{18}}\n\n\n\n\nҲ.Р: {{10}}\n\n\n \n\n\nҲ.Р: {{19}}\n\n\n\n\nСТИР: {{11}}\n\n\n \n\n\nСТИР: {{20}}\n\n\n\n\nМФО: {{12}}\n\n\n \n\n\nМФО: {{21}}\n\n\n\n\nОКЭД: {{13}}\n\n\n \n\n\nОКЭД: {{22}}\n\n\n\n\n{{7}} {{8}}(имзо)\n\n\n \n\n\n{{16}} {{17}}\n\n\n\n\nМуҳр\n\n\n \n\n\nМуҳр",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">(</span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажариладиган маиший пудрат ишининг номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> пудрати тўғрисида)</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.2px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ушбу шартнома келгусида «Буюртмачи» деб аталувчи юридик шахс </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг раҳбари Ф.И.О.си </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳамда «Пудратчи» деб аталувчи юридик шахс </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лар ўртасида қуйидагилар тўғрисида тузилди: </span></p>\n<p>&nbsp;</p>\n<p class=\"customClass7\" style=\" text-align: center; margin-top: 0pt; margin-bottom: 0pt;\"><span style=\"font-weight: bold;\">I. ШАРТНОМАНИНГ МАЗМУНИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. «Пудратчи» мазкур шартнома шартларига мувофиқ «Буюртмачи»нинг топшириғига асосан </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажариладиган маиший пудрат ишининг номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кўринишидаги пудрат ишларини бажаради.</span></p>\n<p>&nbsp;</p>\n<p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">II. ШАРТНОМАНИНГ БАҲОСИ ВА ҲИСОБ КИТОБ ТАРТИБИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Бажарилиши лозим бўлган ишлар баҳоси тарафларнинг келишувига асосан </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажариладиган ишлар баҳоси (нархи)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўмни ташкил этади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. <span class=\"leading\"></span>Бажариладиган ишлар қиймати узил кесил ҳисобланиб, фақатгина ишлар хажми буюртмачи томонидан ўзгартирилганида ва форс-мажор ҳолатлари сабаб бўлганида қайта кўриб чиқилиб, томонлар ўртасида қўшимча битим билан расмийлаштирилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.3. Шартнома томонлар ўртасида имзолангандан сўнг 3 банк иш кунида «Буюртмачи» томонидан бажариладиган ишлар умумий қийматининг </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажариладиган ишлар учун тўланадиган сумманинг неча фоизи олдиндан тўланади</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> % ини, яъни </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Олдиндан тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўмни олдиндан аванс тариқасида «Пудратчи»га тўлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.4. Шартнома баҳосининг қолган </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи томонидан ишлар бажариб бўлинганидан сўнг тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўми «Пудратчи» томонидан бажарилган ишлар топширилганидан куни тўлаб берилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.2px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.5. Бажарилган ишлар учун тўловлар «Буюртмачи» томонидан </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> Бажарилган ишлар учун тўловларни амалга ошириш усули</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> усули билан амалга оширилади.</span></p>\n<p>&nbsp;</p>\n<p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">III. ТОМОНЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1. «Пудратчи»нинг мажбуриятлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома имзолангандан сўнг ишларни белгиланган муддатда бажариш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ишларни белгиланган сифат талаблари даражасида, давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажариш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилган ишларни шартномада белгиланган муддатда “Буюртмачи”га топшириш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2. «Пудратчи»нинг ҳуқуқлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилиши лозим бўлган ишлар бўйича «Буюртмачи»дан маълумотлар, топшириқлар юзасидан тушунтиришлар олиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилаётган ишлар бўйича «Буюртмачи» вакиллари билан маслаҳатлашиш, улар билан фикр алмашиш; <span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилган иш учун олдиндан аванс хақ тўланишини ва ишни бажариб топширгандан сўнг тўла ҳажмда ҳисоб китоб қилинишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажариб берилган ишни қабул қилиб олиш асоссиз равишда рад этилиши натижасида етказилган зарар қопланишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3. «Буюртмачи»нинг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»га бажарилиши лозим бўлган ишлар юзасидан топшириқ ва вазифаларни аниқ ва асослантирилган ҳолда тақдим этиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»нинг сўровига асосан бажарилиши лозим бўлган ишлар бўйича «Пудратчи»га маълумотлар, топшириқлар юзасидан тушунтиришлар бериш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»нинг сўровига асосан бажарилаётган ишлар бўйича фикр мулоҳазалар билдириш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи” томонидан бажарилган ишларни қабул қилиб олиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилган ишлар учун ўз вақтида хақ тўлаш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4. «Буюртмачи»нинг ҳуқуқлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ишларнинг бориши, топшириқларнинг бажарилиши бўйича «Буюртмачи»дан маълумотлар ва тушунтиришлар олиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»нинг фаолиятига аралашмаган ҳолда ишларнинг бориши билан танишиб бориш; <span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи»дан бажарилган ишлар давлат стандартлари ва бошқа меъёрий хужжатлар асосида бажарилишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Пудратчи» томонидан бажарилган ишларда аниқланган камчиликларни бепул бартараф этилиши ёки камчиликлар бошқа шахс томонидан тўғриланиши харажатларини қопланишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ўзи томонидан «Пудратчи»га берилган материаллар ва бошқа ашёлар қайтарилишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачининг шартномада кўрсатилганидан бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">IV. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1 «Пудратчи» ишни бажариш муддатини бузганлиги учун «Буюртмачи»га кечиктирилган ҳар бир кун учун мажбурият бажарилмаган қисмининг 0,5 фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси бажарилмаган ишлар баҳосининг 50 фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни ишларни бажармаслик ёки хизматларни кўрсатмаслик оқибатида етказилган зарарни қоплашдан озод этмайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 38px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2. <span class=\"leading\"></span>«Буюртмачи» бажарилган ишлар хақини ўз вақтида тўламаган тақдирда «Пудратчи»га ўтказиб юборилган ҳар бир кун учун кечиктирилган тўлов суммасининг 0,4 фоизи миқдорида, аммо кечиктирилган тўлов суммасининг 50 фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">V. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1 Ушбу шартнома ёки унга боғлик масалалар юзасидан келиб чикадиган барча низолар тарафларнинг ўзаро келишуви билан ҳал қилинади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2 Низоларни тарафларнинг келишуви билан ҳал қилиб бўлмаган тақдирда Ўзбекистон <span class=\"leading\"></span>Республикасининг амалдаги қонунчилик ҳужжатларига асосан иқтисодий судида ҳал қилинади.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">VI. БОШКА ШАРТЛАР</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1 Ушбу шартномага киритиладиган барча ўзгаришлар ва қўшимчалар ёзма равишда расмийлаштирилиб, тарафлар томонидан имзолангандан кейин ҳақиқий ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2 Ушбу шартнома бир хил юридик кучга эга бўлган икки нусхада тузилган бўлиб тарафлар имзоларидан сўнг хақиқий деб ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 36px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.3 <span class=\"leading\"></span>Бажарилган ишларнинг кафолат муддати томонларнинг ўзаро келишувига асосан ишлар бажариб бўлинганидан </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилган ишлар бўйича бериладиган кафолат муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кун этиб белгиланди.</span></p>\n<p>&nbsp;</p>\n<p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">VII. ЕНГИБ БЎЛМАЙДИГАН КУЧ (ФОРС МАЖОР) ҲОЛАТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.1 Ушбу шартнома бўйича мажбуриятларни тўлиқ ёки қисман бажарилмаслиги табиат ҳодисалари ва бошқа енгиб бўлмайдиган куч ҳолатлари натижасида келиб чиқса ва бу ҳолатлар шартнома шартларини бажарилишига бевосита таъсир этса томонларнинг жавобгарликдан озод этилиши қонунчилик ҳужжатларида белгиланган тартибда кўриб чиқилади.</span></p>\n<p>&nbsp;</p>\n<p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">VIII. ШАРТНОМАНИ ЎЗГАРТИРИШ, БЕКОР ҚИЛИШ ВА НИЗОЛАРНИ ХАЛ ҚИЛИШ ТАРТИБИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">8.1. Мазкур шартнома белгиланган шаклда томонларнинг ўзаро келишувига мувофиқ ўзгартирилиши ва бекор қилиниши мумкин.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">8.2. Мазкур шартнома бўйича юзага келиши мумкун бўлган низо ва келишмовчиликлар ўзаро мухокама йўллари билан хал этилади. Агарда ўзаро муҳокама йўли билан ҳал этиш имкони бўлмаса қонунчилик ҳужжатларида белгиланган тартибда Иқтисодий суди орқали ҳал этилади.</span></p>\n<p>&nbsp;</p>\n<p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">IX. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">10.1. Шартнома томонлар имзоланган кундан кучга киради ва </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддати тугайдиган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> га қадар амал қилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">10.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг <span class=\"leading\"></span>кучли ҳисобланади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">XI. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ПУДРАТЧИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">»</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">БУЮРТМАЧИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">»</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 1=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг манзили </span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 1=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг манзили </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 2=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 2=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 3=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 3=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 4=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг МФО рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 4=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг МФО рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 5=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг ОКЭД рақами </span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 5=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг ОКЭД рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 6=\"\">\n<p class=\"a9\" style=\" text-align: left;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span></span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Пудратчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 6=\"\">\n<p style=\"text-align: left; margin-bottom: 0pt;\"><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Буюртмачи ташкилотнинг раҳбари Ф.И.О.си </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 282.41551246537px;\" 7=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 253.96121883657px;\" 7=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1168",
+  "title": "Илмий текшириш, тажриба конструкторлик ва технологик ишлар пудрати",
+  "retrieved": "2026-10-14",
+  "id": "1168",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Пудратчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Пудратчи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Пудратчи ташкилотнинг раҳбари Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Пудратчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Пудратчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Пудратчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Пудратчи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Пудратчи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Буюртмачи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "16",
+      "label": "Буюртмачи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Буюртмачи ташкилотнинг раҳбари Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Буюртмачи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Буюртмачи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Буюртмачи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Буюртмачи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Буюртмачи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Қуйидаги пудрат турларидан бири ёзилади: 1. илмий текшириш 2.тажриба-конструкторлик 3. технологик ишлар пудрати",
+      "id": "24",
+      "label": "Бажариладиган маиший пудрат ишининг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Бажариладиган ишлар баҳоси (нархи)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Бажариладиган ишлар учун тўланадиган сумманинг неча фоизи олдиндан тўланади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Олдиндан тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Пудратчи томонидан ишлар бажариб бўлинганидан сўнг тўланадиган сумма миқдори (рақам ва сўз билан ёзилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан нақд пул тўлаш, пул кўчириш ёки бошқа усул",
+      "id": "29",
+      "label": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "«Пудратчи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "«Пудратчи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Буюртмачининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Бажарилган ишлар бўйича бериладиган кафолат муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

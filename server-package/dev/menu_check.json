@@ -1,0 +1,119 @@
+{
+  "date": "2026-10-14",
+  "main_menu_columns": 2,
+  "document_categories": 6,
+  "checked_nodes": 72,
+  "menus": {
+    "user": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "🔎 Qidiruv",
+            "callback_data": "search"
+          },
+          {
+            "text": "📂 Hujjatlar",
+            "callback_data": "documents"
+          }
+        ],
+        [
+          {
+            "text": "🏢 Firmalarim",
+            "callback_data": "companies"
+          },
+          {
+            "text": "👤 Profil",
+            "callback_data": "profile"
+          }
+        ]
+      ]
+    },
+    "owner": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "🔎 Qidiruv",
+            "callback_data": "search"
+          },
+          {
+            "text": "📂 Hujjatlar",
+            "callback_data": "documents"
+          }
+        ],
+        [
+          {
+            "text": "🏢 Firmalarim",
+            "callback_data": "companies"
+          },
+          {
+            "text": "👤 Profil",
+            "callback_data": "profile"
+          }
+        ],
+        [
+          {
+            "text": "🛠 Admin paneli",
+            "callback_data": "admin"
+          },
+          {
+            "text": "👑 Owner paneli",
+            "callback_data": "owner"
+          }
+        ]
+      ]
+    }
+  },
+  "documents_menu": {
+    "inline_keyboard": [
+      [
+        {
+          "text": "📄 Shartnomalar",
+          "callback_data": "section:contracts"
+        },
+        {
+          "text": "📝 Arizalar",
+          "callback_data": "section:applications"
+        }
+      ],
+      [
+        {
+          "text": "👥 Shaxsiy tarkib",
+          "callback_data": "section:personnel"
+        },
+        {
+          "text": "✍️ Notarial hujjatlar",
+          "callback_data": "section:notarial"
+        }
+      ],
+      [
+        {
+          "text": "⚖️ Sud hujjatlari",
+          "callback_data": "section:court"
+        },
+        {
+          "text": "🏢 Korporativ hujjatlar",
+          "callback_data": "section:corporate"
+        }
+      ],
+      [
+        {
+          "text": "🏠 Asosiy menyu",
+          "callback_data": "home"
+        }
+      ]
+    ]
+  },
+  "profile_optional": true,
+  "privileged_callbacks_guarded": true,
+  "admin_capabilities": [
+    "aggregate statistics",
+    "document catalog status"
+  ],
+  "owner_capabilities": [
+    "administrator add and confirmed remove"
+  ],
+  "full_suite_tests_passed": 72,
+  "account_tests_passed": 6,
+  "owner_configured": true,
+  "live_user_menu_test": "not_run"
+}

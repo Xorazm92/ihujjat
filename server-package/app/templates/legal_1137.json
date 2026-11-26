@@ -1,0 +1,1133 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "РИЕЛТОРЛИК ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 208.5540166205px;\" 0=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 208.5540166205px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома рақами</span><span style=\"color: #000000;\">-сон</span></p>\n</td>\n<td style=\" width: 211.14681440443px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 14.733333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома тузилган жой</span><span style=\"color: #000000;\"> </span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}} номидан {{7}}га асосан харакат қилувчи {{8}} (бундан кейин матнда “Буюртмачи” деб юритилади) бир томондан, {{15}} (бундан кейин матнда “Ижрочи” деб юритилади) номидан «Риэлторнинг малака сертификати» асосида иш юритадиган {{16}} иккинчи томондан (хар иккаласи биргаликда кейинги матнда “Тарафлар” деб юритилади) оммавий шартнома шартлари ҳамда ўзаро тенглик ва ихтиёрийлик тамойиллари асосида қуйидагилар тўғрисида ушбу шартномани туздилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Мазкур шартномага мувофик “Ижрочи” “Буюртмачи”га унга тегишли бўлган {{23}}да жойлашган {{24}}нинг:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "майдони {{25}} кв.м;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "амалда фойдаланилаётган ер участкасининг майдони {{26}} кв.м;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "умумий майдони {{27}} кв.м.;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "фойдаланиш майдони {{28}} кв.м,",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "қаватлар сони {{29}} ва хоналар сони {{30}}дан иборат бўлган бинони (кейинги матнда “Мулк” деб юритилади) (иловада кўрсатилган шартларда) сотиш бўйича қуйидаги риэлторлик хизматларини кўрсатиш мажбуриятини олади, “Буюртмачи” эса кўрсатилган хизматлар учун шартномада кўрсатилган миқдор, тартиб ва муддатларда хақ тўлайди:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "буюртмачини риэлторлик фаолиятини тартибга солувчи барча норматив-ҳукуқий хужжатлар билан таништириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "кўчмас мулк объектини бегоналаштириш бўйича битимларни содир эташ қоидалари ва хусусиятлари бўйича тушунтиришлар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартномаларни тузиш тартиби бўйича маълумотлар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мулк хукукини давлат рўйхатидан ўтказиш бўйича тушунтиришлар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "зарур хужжатлар тўпламини гайёрлаш бўйича хизматларнинг қиймати бўйича тушунтиришлар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "буюртмачи номидан ва манфаатларида кўчмас мулк объектининг рекламасини ташкил килиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Мазкур шартнома назарда тутилган масалалар бўйича тушунтиришлар ва маълумотлар бериш “Ижрочи” томонидан оғзаки равишда амалга оширилади. “Буюртмачи” томонидан ёзма равишда тушунтиришлар бериш сўралганда ёзма тушунтиришлар берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Шунингдек, мазкур шартномага кўра “Ижрочи” “Буюртмачи”га унинг сўровидан келиб чиқиб, риэлторлик хизматлари кўрсагилишига оид қонунчилик хужжатларидан нусха тайёрлаб бериш мажбуриятларини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. “Буюртмачи”нинг истакларига қараб “Ижрочи” “Буюртмачи” номидан ва манфаатларида унга тегишли бўлган кўчмас мулк объектини реклама қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Жумладан, “Буюртмачи”нинг сўровига кўра “Ижрочи” кўчмас мулк ва унинг сотилиши шартларига оид маълумотларни ўзининг интернет тармоғидаги расмий веб сайтида маълумотлар жойлаштиради. Ўзига кўчмас мулк сотиб олиш бўйича мурожаат қилган юридик ва жисмоний шахсларга “Буюртмачи”га тегишли кўчмас мулк, унинг сотилиш шартлари хақида маълумотлар беради ва қонунчилик хужжатларида таъқиқланмаган бошқа харакатларни амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. “Буюртмачи” “Ижрочи” томонидан риэлторлик хизматлари кўрсатилаётган кўчмас мулкини ўзи кўрсатган шартларга мос равишда сотиб олиш истагини билдирган шахс билан олди-сотди шартномасини тузиш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи” мазкур мажбуриятни бажармаган ёки лозим даражада бажармаган такдирда шартнома тузишдан бош тортиши натижасида келиб чиқадиган окибатлар учун жавобгар бўлади. Шунингдек, бунинг натижасида “Ижрочи” кўрган хақиқий зарар ва бой берилган фойдасини қоплаб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. “Буюртмачи”нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”дан мазкур шартнома асосида тегишли хизматларни ўз вактида ва лозим даражада кўрсатилишини талаб килиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”га оғзаки ва ёзма мурожаатлар қилиш хамда уларга тегишли жавоблар олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи” шартнома бўйича ўз мажбуриятларини бажармаган ёки лозим даражада бажармаган ҳолатларда шартномани бекор қилишни ёзма равишда талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”дан лицензия, шунингдек малака сертификати кўрсатилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”дан риэлторлик хизматлари кўрсатиш шартномаси бажарилишининг бориши ҳақида ахборот олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мазкур шартнома шартлари “Ижрочи” томонидан бажарилмаган тақдирда шартноманинг бекор қилинишини талаб этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "кўчмас мулк объектларига ва уларга бўлган ҳуқуқларга доир тузилиши мўлжалланаётган битимнинг хусусияти ҳамда ҳуқукий окибатлари тўғрисида “Ижрочи”дан ёзма шаклда ахборот олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ўз ҳуқуқлари ва қонуний манфаатлари бузилган тақдирда риэлторлик фаолияти сохасидаги ваколатли давлат органига, истеъмолчиларнинг хукукларини химоя қилувчи ташкилотларга риэлторлик ташкилотлари ва риэлторларнинг бирлашмаларига, шунингдек судга мурожаат қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. “Буюртмачи”нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”нинг сўровига кўра мазкур шартнома асосида хизмат кўрсатиш учун лозим бўладиган маълумотлар ва ҳужжатларни такдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”нинг хисоб рақамига шартнома асосида кўрсатилган хизмат ҳақини ўз вақтида тўланишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартнома бўйича ўзига кўрсатилтан хизматларни қабул қилиш, кўрсатилган хизматлар қабул қилинганлиги билан боғлиқ тегишли ҳужжатларни имзолаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартномага мувофиқ хизмат кўрсатилиши натижасида ўзига маълум бўлган “Ижрочи”нинг тижорат сирини ёки бошқа сир сақланадиган маълумотларни ошкор қилмаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”нинг риэлторлик хизматлари ҳақини тузилган риэлторлик хизматлари кўрсатиш шартномаси шартларига мувофик ўз вақтида тўлаши.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Буюртмачи қонунчилик ҳужжатларида назарда тутилган бошқа ҳуқуқлардан фойдаланади ва қонунчилик хужжатларида назарда тутилган бошқа мажбуриятларни бажаради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.“Ижрочи”нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”дан шартнома бўйича тегишли хизмат хақининг ўз вақтнда ва тўлиқ тўланншннн талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”дан унга кўрсатилган хизматларнинг ўз вақтида қабул қилинишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мазкур шартнома асосида хизмат кўрсатиш учун “Буюртмачи”дан тегишли маълумот ва ҳужжатларни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "риэлторлик хизматлари кўрсатиш шартномаси шартлари буюртмачи томонидан бажарилмаган тақдирда шартноманннт бекор қилинишини талаб этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "давлат органлари ва бошка ташкилотлардан риэлторлик фаолиятини амалга ошириш учун зарур ахборотни белгиланган тартибда олиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{33}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи” қонунчилик ҳужжатларига мувофиқ бошка ҳуқуқларга хам эга бўлиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4.“Ижрочининг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мазкур шартнома асосида тегишли хизматларни ўз вақтида ва лозим даражада кўрсатиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”нинг сўровларига тегишлича жавоблар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "мазкур шартномани бекор килиш бўйича “Буюртмачи”нинг ёзма мурожаатини беш кунлик муддатда кўриб чиқиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”нннг талабига биноан лицензияни ва малака сертификатинн кўрсатиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ўз фуқаролик жавобгарлигини суғурта қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”га риэлторлик хизматларинн фақат риэлторлик хизматлари кўрсатиш шартномаси асосида кўрсатиши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "риэлторлик хизматларини кўрсатиш чоғида “Буюртмачи”нинг манфаатларини ифодалаши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "риэлторлик хизматлари кўрсатиш давомида олинган махфий ахборотни ошкор этмаслик (қонунчилик ҳужжатларида назарда тутилган ҳоллар бундан мустасно);",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”дан олинган ҳужжатларнинг бут сақланишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи”нинг ёзма мурожаатларига ёзма шаклда жавоб бериш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{34}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Ижрочи”нннг зиммасида қонун ҳужжатларига мувофиқ бошқа мажбуриятлар ҳам бўлиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3.ЎЗАРО ҲИСОБ-КИТОБЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. “Буюртмачи” мазкур шартнома бўйича унга кўрсатиладиган риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан {{35}} фоиз комиссион йиғим тўланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Тўлов “Ижрочи”нинг банк хисоб рақамига пул ўтказиш ёки банк кассаси орқали пул тўлаш йўли билан амалга оширилади. Тўланган пул маблағлари хизматларни топшириш-қабул қилиш далолатномаси имзолангандан кейин айтарилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Тўловлар хизматларни топшириш-қабул килиш далолатномаси имзоланган кундан бошлаб, беш кун ичида тўлиқ амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. “Ижрочи” томонидан “Буюртмачи”га хизматлар кўрсатиш мазкур шартнома имзоланган кундан бошлаб амалга оширилади ва {{36}} давомида кўрсатилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Шартнома мажбуриятлари бажарилмаганда ёки лозим даражада бажарилмаганда тарафлар амалдаги қонунчилик хужжатларига ва мазкур шартномага мувофиқ жавобгар бўлади. Форс-мажор ҳолатларида тарафлар жавобгарликдан озод қилинадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Шартнома бўйича барча мажбуриятлар тўлиқ бажарилганлигини тасдиқловчи ҳужжат бўлиб буюртмачи ва ижрочи томонидан имзоланган икки тарафлама далолатнома хисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Риелторлик хизматини кўрсатиш шартномаси икки тарафлама далолатнома имзолангандан ва шартномада назарда тутилган барча тўловлар амалга оширилгандан кейин тўлиқ бажарилган ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. ШАРТНОМАНННГ БОШҚА ШАРТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Шартнома имзоланган кундан бошлаб кучга киради ва тарафлар барча мажбуриятларини тўлиқ бажаргунига қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Шартнома тарафларнинг ўзаро ёзма келишувига асосан ёки шартнома ёхуд амалдаги қонунчилик ҳужжатларида белгиланган мажбуриятлар бажарилмаган тақдирда иккинчи тарафни ёзма равишда огоҳлантирган ҳолда бир томонлама бекор қилиниши мумкин. Шартнома “Буюртмачи”нинг ташаббуси билан бекор қилинган ҳолатларда у “Ижрочи”га мазкур шартнома бўйича хизматлар кўрсатиш учун қилган сарф-харажатларининг ҳақиқий қийматини тўлаб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Шартномага қўшимча ва (ёки) ўзгартириш киритиш тарафларнииг ўзаро келишувига асосан ёзма равишда амалга оширилади. Мазкур шартномага қўшимча ва (ёки) ўзгартиришлар киритиш “Ижрочи” томонидан шартномага мувофиқ белгиланган хизматларни бажариш муддати тугашига камида бир кун қолгунга қадар амалга оширилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.4. Шартномага тарафларнинг қонуний ҳуқук ва манфаатларини камситадиган, хизматларни бажариб бўлмайдиган холатга олиб келадиган, хизматлар истеьмолчиларининг тенг хукуқлилигини чеклаб қўядиган ёки “Буюртмачи”га савдода иштирок этиши учун бошқа истеьмолчиларга нисбатан устун мавқе берадиган, \"Ижрочи”га кўрсатиб бўлган хизмат турини шартномадан чиқарилишига сабаб бўладигаи, келгусида шартномани хақиқий эмас деб топилишига асос бўладиган хамда қонунчилик ҳужжатлари талабларига хилоф ўзгартириш ва кўшимчаларни киритиш мумкин эмас.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.5. Шартнома ва унинг ижроси юзасидан тузиладиган ҳужжатлар давлат тилида юритилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.6. “Ижрочи” Ўзбекистон Республикаси Давлат рақобат қўмитасининг томонидан {{37}}даги {{38}}-сон билан қайд этилган лицензияга ва {{39}} томонидан {{40}} куни берилган фуқаролик жавобгарлиги тўғрисидаги {{41}}-сонли суғурта полисига эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.7. Шартнома бўйича келиб чиқадиган барча низо ва келишмовчиликларни тарафлар ўзаро музокаралар орқали хал қиладилар. Низо ва қелишмовчиликлар бу йўл билан ҳал бўлмаган тақдирда улар Ўзбекистон Республикасининт амалдаги қонунчилик ҳужжатлари асосида суд орқали ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.8. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ижрочи:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил:</span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилотнинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 1=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 2=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк : </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 3=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 4=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 5=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 173.98337950139px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг лавозими ва Ф.И.Ш.и</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-style: italic;\">М.Ў.</span></p>\n</td>\n<td style=\"border: 0; width: 106.50415512465px;\" 6=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">______</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td style=\"border: 0; width: 194.39335180055px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ижрочи: </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг лавозими ва Ф.И.Ш.и</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-style: italic;\">М.Ў.</span></p>\n</td>\n<td style=\"border: 0; width: 89.817174515235px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">_____</span></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Буюртмачи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ижрочи:"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил:{{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк : {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк коди: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон рақами: {{13}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон рақами: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Буюртмачи: {{8}}\n\nМ.Ў."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "______\n(имзо)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ижрочи: {{16}} \n\n М.Ў."
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "_____\n(имзо)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилотнинг тўлиқ номи"
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Буюртмачига шартнома тузиш ҳуқуқини берувчи ҳужжат"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг лавозими ва Ф.И.Ш.и"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачи ташкилотнинг манзили"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг ҳисоб рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Буюртмачининг пул операцияларини амалга оширувчи банк номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг СТИР рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачининг телефон рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Ижрочи ташкилотнинг тўлиқ номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Ижрочининг лавозими ва Ф.И.Ш.и"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Ижрочининг манзили"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Ижрочининг ҳисоб рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Ижрочининг пул операцияларини амалга оширувчи банк номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Ижрочининг СТИР рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Ижрочининг телефон рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Мулк жойлашган ҳудуднинг тўлиқ номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Мулкнинг тури (Мисол учун, ер участкаси, кўп қаватли уй ва ҳоказо)"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Ер участкасининг майдони ҳажми"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Амалда фойдаланилаётган ер участкасининг майдони"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Умумий майдони"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Фойдаланиш майдони"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Қаватлар сони"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Хоналар сони"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "“Буюртмачи”нинг бошқа ҳуқуқлари"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "“Буюртмачи”нинг бошқа мажбуриятлари"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "“Ижрочи”нинг бошқа ҳуқуқлари"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "“Ижрочи”нинг бошқа мажбуриятлари"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан тўланадиган комиссион йиғим фоизининг миқдори"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Риэлторлик хизмати кўрсатиш давомийлигининг муддати"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Риэлторлик фаолияти лицензияси берилган вақт"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Риэлторлик фаолиятини лицензиясининг рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Суғурта полиси берган такшлотнинг номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Суғурта полиси берилган вақт"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Суғурта полиси рақами"
+    }
+  ],
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилотнинг тўлиқ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Буюртмачига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг лавозими ва Ф.И.Ш.и",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Буюртмачининг пул операцияларини амалга оширувчи банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Ижрочи ташкилотнинг тўлиқ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Ижрочининг лавозими ва Ф.И.Ш.и",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Ижрочининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Ижрочининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Ижрочининг пул операцияларини амалга оширувчи банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Ижрочининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Ижрочининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Мулк жойлашган ҳудуднинг тўлиқ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Мулкнинг тури (Мисол учун, ер участкаси, кўп қаватли уй ва ҳоказо)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Ер участкасининг майдони ҳажми",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Амалда фойдаланилаётган ер участкасининг майдони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Умумий майдони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Фойдаланиш майдони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Қаватлар сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Хоналар сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "“Буюртмачи”нинг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "“Буюртмачи”нинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "“Ижрочи”нинг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "“Ижрочи”нинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан тўланадиган комиссион йиғим фоизининг миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Риэлторлик хизмати кўрсатиш давомийлигининг муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Риэлторлик фаолияти лицензияси берилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Риэлторлик фаолиятини лицензиясининг рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Суғурта полиси берган такшлотнинг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Суғурта полиси берилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Суғурта полиси рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ],
+  "full_text": "РИЕЛТОРЛИК ШАРТНОМАСИ\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}} \n\n\n\n \n{{6}} номидан {{7}}га асосан харакат қилувчи {{8}} (бундан кейин матнда “Буюртмачи” деб юритилади) бир томондан, {{15}} (бундан кейин матнда “Ижрочи” деб юритилади) номидан «Риэлторнинг малака сертификати» асосида иш юритадиган {{16}} иккинчи томондан (хар иккаласи биргаликда кейинги матнда “Тарафлар” деб юритилади) оммавий шартнома шартлари ҳамда ўзаро тенглик ва ихтиёрийлик тамойиллари асосида қуйидагилар тўғрисида ушбу шартномани туздилар.\n \n1. ШАРТНОМА ПРЕДМЕТИ\n1.1. Мазкур шартномага мувофик “Ижрочи” “Буюртмачи”га унга тегишли бўлган {{23}}да жойлашган {{24}}нинг:\nмайдони {{25}} кв.м;\nамалда фойдаланилаётган ер участкасининг майдони {{26}} кв.м;\nумумий майдони {{27}} кв.м.;\nфойдаланиш майдони {{28}} кв.м, \nқаватлар сони {{29}} ва хоналар сони {{30}}дан иборат бўлган бинони (кейинги матнда “Мулк” деб юритилади) (иловада кўрсатилган шартларда) сотиш бўйича қуйидаги риэлторлик хизматларини кўрсатиш мажбуриятини олади, “Буюртмачи” эса кўрсатилган хизматлар учун шартномада кўрсатилган миқдор, тартиб ва муддатларда хақ тўлайди:\nбуюртмачини риэлторлик фаолиятини тартибга солувчи барча норматив-ҳукуқий хужжатлар билан таништириш;\nкўчмас мулк объектини бегоналаштириш бўйича битимларни содир эташ қоидалари ва хусусиятлари бўйича тушунтиришлар бериш;\nшартномаларни тузиш тартиби бўйича маълумотлар бериш;\nмулк хукукини давлат рўйхатидан ўтказиш бўйича тушунтиришлар бериш;\nзарур хужжатлар тўпламини гайёрлаш бўйича хизматларнинг қиймати бўйича тушунтиришлар бериш;\nбуюртмачи номидан ва манфаатларида кўчмас мулк объектининг рекламасини ташкил килиш.\nМазкур шартнома назарда тутилган масалалар бўйича тушунтиришлар ва маълумотлар бериш “Ижрочи” томонидан оғзаки равишда амалга оширилади. “Буюртмачи” томонидан ёзма равишда тушунтиришлар бериш сўралганда ёзма тушунтиришлар берилади.\nШунингдек, мазкур шартномага кўра “Ижрочи” “Буюртмачи”га унинг сўровидан келиб чиқиб, риэлторлик хизматлари кўрсагилишига оид қонунчилик хужжатларидан нусха тайёрлаб бериш мажбуриятларини олади.\n1.2. “Буюртмачи”нинг истакларига қараб “Ижрочи” “Буюртмачи” номидан ва манфаатларида унга тегишли бўлган кўчмас мулк объектини реклама қилади.\nЖумладан, “Буюртмачи”нинг сўровига кўра “Ижрочи” кўчмас мулк ва унинг сотилиши шартларига оид маълумотларни ўзининг интернет тармоғидаги расмий веб сайтида маълумотлар жойлаштиради. Ўзига кўчмас мулк сотиб олиш бўйича мурожаат қилган юридик ва жисмоний шахсларга “Буюртмачи”га тегишли кўчмас мулк, унинг сотилиш шартлари хақида маълумотлар беради ва қонунчилик хужжатларида таъқиқланмаган бошқа харакатларни амалга оширади.\n1.3. “Буюртмачи” “Ижрочи” томонидан риэлторлик хизматлари кўрсатилаётган кўчмас мулкини ўзи кўрсатган шартларга мос равишда сотиб олиш истагини билдирган шахс билан олди-сотди шартномасини тузиш мажбуриятини олади.\n“Буюртмачи” мазкур мажбуриятни бажармаган ёки лозим даражада бажармаган такдирда шартнома тузишдан бош тортиши натижасида келиб чиқадиган окибатлар учун жавобгар бўлади. Шунингдек, бунинг натижасида “Ижрочи” кўрган хақиқий зарар ва бой берилган фойдасини қоплаб беради.\n\n2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n2.1. “Буюртмачи”нинг ҳуқуқлари:\n“Ижрочи”дан мазкур шартнома асосида тегишли хизматларни ўз вактида ва лозим даражада кўрсатилишини талаб килиш;\n“Ижрочи”га оғзаки ва ёзма мурожаатлар қилиш хамда уларга тегишли жавоблар олиш;\n“Ижрочи” шартнома бўйича ўз мажбуриятларини бажармаган ёки лозим даражада бажармаган ҳолатларда шартномани бекор қилишни ёзма равишда талаб қилиш;\n“Ижрочи”дан лицензия, шунингдек малака сертификати кўрсатилишини талаб қилиш;\n“Ижрочи”дан риэлторлик хизматлари кўрсатиш шартномаси бажарилишининг бориши ҳақида ахборот олиш; \nмазкур шартнома шартлари “Ижрочи” томонидан бажарилмаган тақдирда шартноманинг бекор қилинишини талаб этиш;\nкўчмас мулк объектларига ва уларга бўлган ҳуқуқларга доир тузилиши мўлжалланаётган битимнинг хусусияти ҳамда ҳуқукий окибатлари тўғрисида “Ижрочи”дан ёзма шаклда ахборот олиш;\nўз ҳуқуқлари ва қонуний манфаатлари бузилган тақдирда риэлторлик фаолияти сохасидаги ваколатли давлат органига, истеъмолчиларнинг хукукларини химоя қилувчи ташкилотларга риэлторлик ташкилотлари ва риэлторларнинг бирлашмаларига, шунингдек судга мурожаат қилиш.\n{{31}}\n2.2. “Буюртмачи”нинг мажбуриятлари:\n“Ижрочи”нинг сўровига кўра мазкур шартнома асосида хизмат кўрсатиш учун лозим бўладиган маълумотлар ва ҳужжатларни такдим этиш;\n“Ижрочи”нинг хисоб рақамига шартнома асосида кўрсатилган хизмат ҳақини ўз вақтида тўланишини таъминлаш;\nшартнома бўйича ўзига кўрсатилтан хизматларни қабул қилиш, кўрсатилган хизматлар қабул қилинганлиги билан боғлиқ тегишли ҳужжатларни имзолаш;\nшартномага мувофиқ хизмат кўрсатилиши натижасида ўзига маълум бўлган “Ижрочи”нинг тижорат сирини ёки бошқа сир сақланадиган маълумотларни ошкор қилмаслик;\n“Ижрочи”нинг риэлторлик хизматлари ҳақини тузилган риэлторлик хизматлари кўрсатиш шартномаси шартларига мувофик ўз вақтида тўлаши.\n{{32}}\nБуюртмачи қонунчилик ҳужжатларида назарда тутилган бошқа ҳуқуқлардан фойдаланади ва қонунчилик хужжатларида назарда тутилган бошқа мажбуриятларни бажаради.\n2.3.“Ижрочи”нинг ҳуқуқлари:\n“Буюртмачи”дан шартнома бўйича тегишли хизмат хақининг ўз вақтнда ва тўлиқ тўланншннн талаб қилиш;\n“Буюртмачи”дан унга кўрсатилган хизматларнинг ўз вақтида қабул қилинишини талаб қилиш;\nмазкур шартнома асосида хизмат кўрсатиш учун “Буюртмачи”дан тегишли маълумот ва ҳужжатларни талаб қилиш;\nриэлторлик хизматлари кўрсатиш шартномаси шартлари буюртмачи томонидан бажарилмаган тақдирда шартноманннт бекор қилинишини талаб этиш;\nдавлат органлари ва бошка ташкилотлардан риэлторлик фаолиятини амалга ошириш учун зарур ахборотни белгиланган тартибда олиш.\n{{33}}\n“Ижрочи” қонунчилик ҳужжатларига мувофиқ бошка ҳуқуқларга хам эга бўлиши мумкин.\n2.4.“Ижрочининг мажбуриятлари:\nмазкур шартнома асосида тегишли хизматларни ўз вақтида ва лозим даражада кўрсатиш;\n“Буюртмачи”нинг сўровларига тегишлича жавоблар бериш;\nмазкур шартномани бекор килиш бўйича “Буюртмачи”нинг ёзма мурожаатини беш кунлик муддатда кўриб чиқиш;\n“Буюртмачи”нннг талабига биноан лицензияни ва малака сертификатинн кўрсатиш;\nўз фуқаролик жавобгарлигини суғурта қилиш;\n“Буюртмачи”га риэлторлик хизматларинн фақат риэлторлик хизматлари кўрсатиш шартномаси асосида кўрсатиши;\nриэлторлик хизматларини кўрсатиш чоғида “Буюртмачи”нинг манфаатларини ифодалаши;\nриэлторлик хизматлари кўрсатиш давомида олинган махфий ахборотни ошкор этмаслик (қонунчилик ҳужжатларида назарда тутилган ҳоллар бундан мустасно);\n“Буюртмачи”дан олинган ҳужжатларнинг бут сақланишини таъминлаш;\n“Буюртмачи”нинг ёзма мурожаатларига ёзма шаклда жавоб бериш.\n{{34}}\n“Ижрочи”нннг зиммасида қонун ҳужжатларига мувофиқ бошқа мажбуриятлар ҳам бўлиши мумкин.\n\n3.ЎЗАРО ҲИСОБ-КИТОБЛАР\n3.1. “Буюртмачи” мазкур шартнома бўйича унга кўрсатиладиган риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан {{35}} фоиз комиссион йиғим тўланади.\n3.2. Тўлов “Ижрочи”нинг банк хисоб рақамига пул ўтказиш ёки банк кассаси орқали пул тўлаш йўли билан амалга оширилади. Тўланган пул маблағлари хизматларни топшириш-қабул қилиш далолатномаси имзолангандан кейин айтарилмайди.\n3.3. Тўловлар хизматларни топшириш-қабул килиш далолатномаси имзоланган кундан бошлаб, беш кун ичида тўлиқ амалга оширилади.\n3.4. “Ижрочи” томонидан “Буюртмачи”га хизматлар кўрсатиш мазкур шартнома имзоланган кундан бошлаб амалга оширилади ва {{36}} давомида кўрсатилади.\n\n4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ\n4.1. Шартнома мажбуриятлари бажарилмаганда ёки лозим даражада бажарилмаганда тарафлар амалдаги қонунчилик хужжатларига ва мазкур шартномага мувофиқ жавобгар бўлади. Форс-мажор ҳолатларида тарафлар жавобгарликдан озод қилинадилар.\n4.2. Шартнома бўйича барча мажбуриятлар тўлиқ бажарилганлигини тасдиқловчи ҳужжат бўлиб буюртмачи ва ижрочи томонидан имзоланган икки тарафлама далолатнома хисобланади.\nРиелторлик хизматини кўрсатиш шартномаси икки тарафлама далолатнома имзолангандан ва шартномада назарда тутилган барча тўловлар амалга оширилгандан кейин тўлиқ бажарилган ҳисобланади.\n\n5. ШАРТНОМАНННГ БОШҚА ШАРТЛАРИ\n5.1. Шартнома имзоланган кундан бошлаб кучга киради ва тарафлар барча мажбуриятларини тўлиқ бажаргунига қадар амал қилади.\n5.2. Шартнома тарафларнинг ўзаро ёзма келишувига асосан ёки шартнома ёхуд амалдаги қонунчилик ҳужжатларида белгиланган мажбуриятлар бажарилмаган тақдирда иккинчи тарафни ёзма равишда огоҳлантирган ҳолда бир томонлама бекор қилиниши мумкин. Шартнома “Буюртмачи”нинг ташаббуси билан бекор қилинган ҳолатларда у “Ижрочи”га мазкур шартнома бўйича хизматлар кўрсатиш учун қилган сарф-харажатларининг ҳақиқий қийматини тўлаб беради.\n5.3. Шартномага қўшимча ва (ёки) ўзгартириш киритиш тарафларнииг ўзаро келишувига асосан ёзма равишда амалга оширилади. Мазкур шартномага қўшимча ва (ёки) ўзгартиришлар киритиш “Ижрочи” томонидан шартномага мувофиқ белгиланган хизматларни бажариш муддати тугашига камида бир кун қолгунга қадар амалга оширилиши мумкин.\n5.4. Шартномага тарафларнинг қонуний ҳуқук ва манфаатларини камситадиган, хизматларни бажариб бўлмайдиган холатга олиб келадиган, хизматлар истеьмолчиларининг тенг хукуқлилигини чеклаб қўядиган ёки “Буюртмачи”га савдода иштирок этиши учун бошқа истеьмолчиларга нисбатан устун мавқе берадиган, \"Ижрочи”га кўрсатиб бўлган хизмат турини шартномадан чиқарилишига сабаб бўладигаи, келгусида шартномани хақиқий эмас деб топилишига асос бўладиган хамда қонунчилик ҳужжатлари талабларига хилоф ўзгартириш ва кўшимчаларни киритиш мумкин эмас.\n5.5. Шартнома ва унинг ижроси юзасидан тузиладиган ҳужжатлар давлат тилида юритилади.\n5.6. “Ижрочи” Ўзбекистон Республикаси Давлат рақобат қўмитасининг томонидан {{37}}даги {{38}}-сон билан қайд этилган лицензияга ва {{39}} томонидан {{40}} куни берилган фуқаролик жавобгарлиги тўғрисидаги {{41}}-сонли суғурта полисига эга.\n5.7. Шартнома бўйича келиб чиқадиган барча низо ва келишмовчиликларни тарафлар ўзаро музокаралар орқали хал қиладилар. Низо ва қелишмовчиликлар бу йўл билан ҳал бўлмаган тақдирда улар Ўзбекистон Республикасининт амалдаги қонунчилик ҳужжатлари асосида суд орқали ҳал қилинади.\n5.8. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади.\n\nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ\n\n\n\n\nБуюртмачи\n\n\n\n\n\nИжрочи:\n\n\n\n\nМанзил:{{9}}\n\n\n\n\n\nМанзил: {{17}}\n\n\n\n\nҲисоб-китоб рақами: {{10}}\n\n\n\n\n\nҲисоб-китоб рақами: {{18}}\n\n\n\n\nБанк : {{11}}\n\n\n\n\n\nБанк коди: {{19}}\n\n\n\n\nСТИР: {{12}}\n\n\n\n\n\nСТИР: {{20}}\n\n\n\n\nТелефон рақами: {{13}}\n\n\n\n\n\nТелефон рақами: {{21}}\n\n\n\n\nБуюртмачи: {{8}}\n\nМ.Ў.\n\n\n\n______\n(имзо)\n\n\n\n\n\nИжрочи: {{16}} \n\n М.Ў.\n\n\n\n_____\n(имзо)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 44px}</style><style>.html-preview{padding-right: 76px}</style><p style=\"margin-bottom: 0pt;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-weight: bold;\">РИЕЛТОРЛИК ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 208.5540166205px;\" 0=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 208.5540166205px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома рақами</span><span style=\"color: #000000;\">-сон</span></p>\n</td>\n<td style=\" width: 211.14681440443px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 14.733333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; color: #000000;\">Шартнома тузилган жой</span><span style=\"color: #000000;\"> </span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span class=\"structures structure-6\" style=\"\">Буюртмачи ташкилотнинг тўлиқ номи</span> номидан <span class=\"structures structure-7\" style=\"\">Буюртмачига шартнома тузиш ҳуқуқини берувчи ҳужжат</span>га асосан харакат қилувчи <span class=\"structures structure-8\" style=\"\">Буюртмачининг лавозими ва Ф.И.Ш.и</span> (бундан кейин матнда “Буюртмачи” деб юритилади) бир томондан, <span class=\"structures structure-15\" style=\"\">Ижрочи ташкилотнинг тўлиқ номи</span> (бундан кейин матнда “Ижрочи” деб юритилади) номидан «Риэлторнинг малака сертификати» асосида иш юритадиган <span class=\"structures structure-16\" style=\"\">Ижрочининг лавозими ва Ф.И.Ш.и</span> иккинчи томондан (хар иккаласи биргаликда кейинги матнда “Тарафлар” деб юритилади) оммавий шартнома шартлари ҳамда ўзаро тенглик ва ихтиёрийлик тамойиллари асосида қуйидагилар тўғрисида ушбу шартномани туздилар.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-weight: bold;\">1. ШАРТНОМА ПРЕДМЕТИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">1.1. Мазкур шартномага мувофик “Ижрочи” “Буюртмачи”га унга тегишли бўлган <span class=\"structures structure-23\" style=\"\">Мулк жойлашган ҳудуднинг тўлиқ номи</span>да жойлашган <span class=\"structures structure-24\" style=\"\">Мулкнинг тури (Мисол учун, ер участкаси, кўп қаватли уй ва ҳоказо)</span>нинг:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">майдони <span class=\"structures structure-25\" style=\"\">Ер участкасининг майдони ҳажми</span> кв.м;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">амалда фойдаланилаётган ер участкасининг майдони <span class=\"structures structure-26\" style=\"\">Амалда фойдаланилаётган ер участкасининг майдони</span> кв.м;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">умумий майдони <span class=\"structures structure-27\" style=\"\">Умумий майдони</span> кв.м.;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">фойдаланиш майдони <span class=\"structures structure-28\" style=\"\">Фойдаланиш майдони</span> кв.м, </p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">қаватлар сони <span class=\"structures structure-29\" style=\"\">Қаватлар сони</span> ва хоналар сони <span class=\"structures structure-30\" style=\"\">Хоналар сони</span>дан иборат бўлган бинони (кейинги матнда “Мулк” деб юритилади) (иловада кўрсатилган шартларда) сотиш бўйича қуйидаги риэлторлик хизматларини кўрсатиш мажбуриятини олади, “Буюртмачи” эса кўрсатилган хизматлар учун шартномада кўрсатилган миқдор, тартиб ва муддатларда хақ тўлайди:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">буюртмачини риэлторлик фаолиятини тартибга солувчи барча норматив-ҳукуқий хужжатлар билан таништириш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">кўчмас мулк объектини бегоналаштириш бўйича битимларни содир эташ қоидалари ва хусусиятлари бўйича тушунтиришлар бериш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">шартномаларни тузиш тартиби бўйича маълумотлар бериш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">мулк хукукини давлат рўйхатидан ўтказиш бўйича тушунтиришлар бериш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">зарур хужжатлар тўпламини гайёрлаш бўйича хизматларнинг қиймати бўйича тушунтиришлар бериш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">буюртмачи номидан ва манфаатларида кўчмас мулк объектининг рекламасини ташкил килиш.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">Мазкур шартнома назарда тутилган масалалар бўйича тушунтиришлар ва маълумотлар бериш “Ижрочи” томонидан оғзаки равишда амалга оширилади. “Буюртмачи” томонидан ёзма равишда тушунтиришлар бериш сўралганда ёзма тушунтиришлар берилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">Шунингдек, мазкур шартномага кўра “Ижрочи” “Буюртмачи”га унинг сўровидан келиб чиқиб, риэлторлик хизматлари кўрсагилишига оид қонунчилик хужжатларидан нусха тайёрлаб бериш мажбуриятларини олади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">1.2. “Буюртмачи”нинг истакларига қараб “Ижрочи” “Буюртмачи” номидан ва манфаатларида унга тегишли бўлган кўчмас мулк объектини реклама қилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">Жумладан, “Буюртмачи”нинг сўровига кўра “Ижрочи” кўчмас мулк ва унинг сотилиши шартларига оид маълумотларни ўзининг интернет тармоғидаги расмий веб сайтида маълумотлар жойлаштиради. Ўзига кўчмас мулк сотиб олиш бўйича мурожаат қилган юридик ва жисмоний шахсларга “Буюртмачи”га тегишли кўчмас мулк, унинг сотилиш шартлари хақида маълумотлар беради ва қонунчилик хужжатларида таъқиқланмаган бошқа харакатларни амалга оширади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">1.3. “Буюртмачи” “Ижрочи” томонидан риэлторлик хизматлари кўрсатилаётган кўчмас мулкини ўзи кўрсатган шартларга мос равишда сотиб олиш истагини билдирган шахс билан олди-сотди шартномасини тузиш мажбуриятини олади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи” мазкур мажбуриятни бажармаган ёки лозим даражада бажармаган такдирда шартнома тузишдан бош тортиши натижасида келиб чиқадиган окибатлар учун жавобгар бўлади. Шунингдек, бунинг натижасида “Ижрочи” кўрган хақиқий зарар ва бой берилган фойдасини қоплаб беради.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">2.1. “Буюртмачи”нинг ҳуқуқлари:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”дан мазкур шартнома асосида тегишли хизматларни ўз вактида ва лозим даражада кўрсатилишини талаб килиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”га оғзаки ва ёзма мурожаатлар қилиш хамда уларга тегишли жавоблар олиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи” шартнома бўйича ўз мажбуриятларини бажармаган ёки лозим даражада бажармаган ҳолатларда шартномани бекор қилишни ёзма равишда талаб қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”дан лицензия, шунингдек малака сертификати кўрсатилишини талаб қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”дан риэлторлик хизматлари кўрсатиш шартномаси бажарилишининг бориши ҳақида ахборот олиш; </p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">мазкур шартнома шартлари “Ижрочи” томонидан бажарилмаган тақдирда шартноманинг бекор қилинишини талаб этиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">кўчмас мулк объектларига ва уларга бўлган ҳуқуқларга доир тузилиши мўлжалланаётган битимнинг хусусияти ҳамда ҳуқукий окибатлари тўғрисида “Ижрочи”дан ёзма шаклда ахборот олиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">ўз ҳуқуқлари ва қонуний манфаатлари бузилган тақдирда риэлторлик фаолияти сохасидаги ваколатли давлат органига, истеъмолчиларнинг хукукларини химоя қилувчи ташкилотларга риэлторлик ташкилотлари ва риэлторларнинг бирлашмаларига, шунингдек судга мурожаат қилиш.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span class=\"structures structure-31\" style=\"\">“Буюртмачи”нинг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">2.2. “Буюртмачи”нинг мажбуриятлари:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”нинг сўровига кўра мазкур шартнома асосида хизмат кўрсатиш учун лозим бўладиган маълумотлар ва ҳужжатларни такдим этиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”нинг хисоб рақамига шартнома асосида кўрсатилган хизмат ҳақини ўз вақтида тўланишини таъминлаш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">шартнома бўйича ўзига кўрсатилтан хизматларни қабул қилиш, кўрсатилган хизматлар қабул қилинганлиги билан боғлиқ тегишли ҳужжатларни имзолаш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">шартномага мувофиқ хизмат кўрсатилиши натижасида ўзига маълум бўлган “Ижрочи”нинг тижорат сирини ёки бошқа сир сақланадиган маълумотларни ошкор қилмаслик;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”нинг риэлторлик хизматлари ҳақини тузилган риэлторлик хизматлари кўрсатиш шартномаси шартларига мувофик ўз вақтида тўлаши.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span class=\"structures structure-32\" style=\"\">“Буюртмачи”нинг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">Буюртмачи қонунчилик ҳужжатларида назарда тутилган бошқа ҳуқуқлардан фойдаланади ва қонунчилик хужжатларида назарда тутилган бошқа мажбуриятларни бажаради.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">2.3.<span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span>“Ижрочи”нинг ҳуқуқлари:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”дан шартнома бўйича тегишли хизмат хақининг ўз вақтнда ва тўлиқ тўланншннн талаб қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”дан унга кўрсатилган хизматларнинг ўз вақтида қабул қилинишини талаб қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">мазкур шартнома асосида хизмат кўрсатиш учун “Буюртмачи”дан тегишли маълумот ва ҳужжатларни талаб қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">риэлторлик хизматлари кўрсатиш шартномаси шартлари буюртмачи томонидан бажарилмаган тақдирда шартноманннт бекор қилинишини талаб этиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">давлат органлари ва бошка ташкилотлардан риэлторлик фаолиятини амалга ошириш учун зарур ахборотни белгиланган тартибда олиш.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span class=\"structures structure-33\" style=\"\">“Ижрочи”нинг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи” қонунчилик ҳужжатларига мувофиқ бошка ҳуқуқларга хам эга бўлиши мумкин.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">2.4.<span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span>“Ижрочининг мажбуриятлари:</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">мазкур шартнома асосида тегишли хизматларни ўз вақтида ва лозим даражада кўрсатиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”нинг сўровларига тегишлича жавоблар бериш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">мазкур шартномани бекор килиш бўйича “Буюртмачи”нинг ёзма мурожаатини беш кунлик муддатда кўриб чиқиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”нннг талабига биноан лицензияни ва малака сертификатинн кўрсатиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">ўз фуқаролик жавобгарлигини суғурта қилиш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”га риэлторлик хизматларинн фақат риэлторлик хизматлари кўрсатиш шартномаси асосида кўрсатиши;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">риэлторлик хизматларини кўрсатиш чоғида “Буюртмачи”нинг манфаатларини ифодалаши;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">риэлторлик хизматлари кўрсатиш давомида олинган махфий ахборотни ошкор этмаслик (қонунчилик ҳужжатларида назарда тутилган ҳоллар бундан мустасно);</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”дан олинган ҳужжатларнинг бут сақланишини таъминлаш;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Буюртмачи”нинг ёзма мурожаатларига ёзма шаклда жавоб бериш.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span class=\"structures structure-34\" style=\"\">“Ижрочи”нинг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">“Ижрочи”нннг зиммасида қонун ҳужжатларига мувофиқ бошқа мажбуриятлар ҳам бўлиши мумкин.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">3.</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЎЗАРО ҲИСОБ-КИТОБЛАР</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">3.1. “Буюртмачи” мазкур шартнома бўйича унга кўрсатиладиган риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан <span class=\"structures structure-35\" style=\"\">Риэлторлик хизматлари учун “Ижрочи”га мулк сотилиш қийматидан тўланадиган комиссион йиғим фоизининг миқдори</span> фоиз комиссион йиғим тўланади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">3.2. Тўлов “Ижрочи”нинг банк хисоб рақамига пул ўтказиш ёки банк кассаси орқали пул тўлаш йўли билан амалга оширилади. Тўланган пул маблағлари хизматларни топшириш-қабул қилиш далолатномаси имзолангандан кейин айтарилмайди.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">3.3. Тўловлар хизматларни топшириш-қабул килиш далолатномаси имзоланган кундан бошлаб, беш кун ичида тўлиқ амалга оширилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">3.4. “Ижрочи” томонидан “Буюртмачи”га хизматлар кўрсатиш мазкур шартнома имзоланган кундан бошлаб амалга оширилади ва <span class=\"structures structure-36\" style=\"\">Риэлторлик хизмати кўрсатиш давомийлигининг муддати</span> давомида кўрсатилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">4.1. Шартнома мажбуриятлари бажарилмаганда ёки лозим даражада бажарилмаганда тарафлар амалдаги қонунчилик хужжатларига ва мазкур шартномага мувофиқ жавобгар бўлади. Форс-мажор ҳолатларида тарафлар жавобгарликдан озод қилинадилар.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">4.2. Шартнома бўйича барча мажбуриятлар тўлиқ бажарилганлигини тасдиқловчи ҳужжат бўлиб буюртмачи ва ижрочи томонидан имзоланган икки тарафлама далолатнома хисобланади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">Риелторлик хизматини кўрсатиш шартномаси икки тарафлама далолатнома имзолангандан ва шартномада назарда тутилган барча тўловлар амалга оширилгандан кейин тўлиқ бажарилган ҳисобланади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 47.266666666667px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">5. ШАРТНОМАНННГ БОШҚА ШАРТЛАРИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.1. Шартнома имзоланган кундан бошлаб кучга киради ва тарафлар барча мажбуриятларини тўлиқ бажаргунига қадар амал қилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.2. Шартнома тарафларнинг ўзаро ёзма келишувига асосан ёки шартнома ёхуд амалдаги қонунчилик ҳужжатларида белгиланган мажбуриятлар бажарилмаган тақдирда иккинчи тарафни ёзма равишда огоҳлантирган ҳолда бир томонлама бекор қилиниши мумкин. Шартнома “Буюртмачи”нинг ташаббуси билан бекор қилинган ҳолатларда у “Ижрочи”га мазкур шартнома бўйича хизматлар кўрсатиш учун қилган сарф-харажатларининг ҳақиқий қийматини тўлаб беради.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.3. Шартномага қўшимча ва (ёки) ўзгартириш киритиш тарафларнииг ўзаро келишувига асосан ёзма равишда амалга оширилади. Мазкур шартномага қўшимча ва (ёки) ўзгартиришлар киритиш “Ижрочи” томонидан шартномага мувофиқ белгиланган хизматларни бажариш муддати тугашига камида бир кун қолгунга қадар амалга оширилиши мумкин.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.4. Шартномага тарафларнинг қонуний ҳуқук ва манфаатларини камситадиган, хизматларни бажариб бўлмайдиган холатга олиб келадиган, хизматлар истеьмолчиларининг тенг хукуқлилигини чеклаб қўядиган ёки “Буюртмачи”га савдода иштирок этиши учун бошқа истеьмолчиларга нисбатан устун мавқе берадиган, \"Ижрочи”га кўрсатиб бўлган хизмат турини шартномадан чиқарилишига сабаб бўладигаи, келгусида шартномани хақиқий эмас деб топилишига асос бўладиган хамда қонунчилик ҳужжатлари талабларига хилоф ўзгартириш ва кўшимчаларни киритиш мумкин эмас.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.5. Шартнома ва унинг ижроси юзасидан тузиладиган ҳужжатлар давлат тилида юритилади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.6. “Ижрочи” Ўзбекистон Республикаси Давлат рақобат қўмитасининг томонидан <span class=\"structures structure-37\" style=\"\">Риэлторлик фаолияти лицензияси берилган вақт</span>даги <span class=\"structures structure-38\" style=\"\">Риэлторлик фаолиятини лицензиясининг рақами</span>-сон билан қайд этилган лицензияга ва <span class=\"structures structure-39\" style=\"\"> Суғурта полиси берган такшлотнинг номи</span> томонидан <span class=\"structures structure-40\" style=\"\">Суғурта полиси берилган вақт</span> куни берилган фуқаролик жавобгарлиги тўғрисидаги <span class=\"structures structure-41\" style=\"\">Суғурта полиси рақами</span>-сонли суғурта полисига эга.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.7. Шартнома бўйича келиб чиқадиган барча низо ва келишмовчиликларни тарафлар ўзаро музокаралар орқали хал қиладилар. Низо ва қелишмовчиликлар бу йўл билан ҳал бўлмаган тақдирда улар Ўзбекистон Республикасининт амалдаги қонунчилик ҳужжатлари асосида суд орқали ҳал қилинади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 47.266666666667px;\">5.8. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади.</p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; color: #000000; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ижрочи:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил:</span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилотнинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 1=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 2=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк : </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 3=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 4=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 280.48753462604px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 5=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 284.21052631579px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 173.98337950139px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг лавозими ва Ф.И.Ш.и</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-style: italic;\">М.Ў.</span></p>\n</td>\n<td style=\"border: 0; width: 106.50415512465px;\" 6=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">______</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 56.576177285319px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td style=\"border: 0; width: 194.39335180055px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ижрочи: </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижрочининг лавозими ва Ф.И.Ш.и</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-style: italic;\">М.Ў.</span></p>\n</td>\n<td style=\"border: 0; width: 89.817174515235px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">_____</span></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1137",
+  "title": "Риелторлик шартномаси",
+  "id": "1137",
+  "retrieved": "2026-10-14"
+}

@@ -1,0 +1,7 @@
+iHujjat’ga xush kelibsiz!
+
+Maxfiylik siyosati va Foydalanish shartlari yangilandi (versiya {{version}}). Davom etishdan oldin ularni o‘qing.
+
+Xizmat Telegram bot va veb-sayt orqali ishlaydi, ma’lumotlar bitta bazada, zaxiralarda va Telegram’da saqlanadi. Saytda faqat kirish uchun zarur cookie ishlatiladi; IP-manzil suiiste’moldan himoya uchun qisqa muddat ishlatiladi. Serverdagi hujjatlar {{retention_days}} kun saqlanadi; Telegram kanalidagi nusxalar qo‘lda boshqariladi.
+
+Tasdiqlash — shu maqsadlarda zarur ma’lumotlaringizga ishlov berishga rozilik va xizmat shartlarini qabul qilishdir.

@@ -1,0 +1,143 @@
+[
+  {
+    "id": "299",
+    "title": "Эр-хотиннинг умумий мол-мулкидаги улушга бўлган мулк ҳуқуқи тўғрисидаги гувоҳнома бериш ҳақидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/299",
+    "questions": 17,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "4",
+      "25"
+    ],
+    "recovered_source_fields": [
+      "23",
+      "24"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38113,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "294",
+    "title": "Меросхўрнинг мерос улушидан воз кечиш ҳақидаги аризаси (умумий мулкдорлар вафот этган тақдирда)",
+    "source": "https://yurxizmat.uz/uz/document/294",
+    "questions": 19,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "27"
+    ],
+    "recovered_source_fields": [
+      "25",
+      "26"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38343,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "292",
+    "title": "Меросхўрнинг мерос улушидан воз кечиш ҳақидаги аризаси",
+    "source": "https://yurxizmat.uz/uz/document/292",
+    "questions": 17,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "27"
+    ],
+    "recovered_source_fields": [
+      "25",
+      "26"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38013,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "257",
+    "title": "Мерос мол-мулкни қабул қилиш тўғрисидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/257",
+    "questions": 17,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 37954,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "238",
+    "title": "Илгари берилган меросга бўлган ҳуқуқ тўғрисидаги гувоҳномага қўшимча равишда гувоҳнома бериш ҳақидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/238",
+    "questions": 21,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "31",
+      "32"
+    ],
+    "recovered_source_fields": [
+      "5",
+      "6"
+    ],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38261,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "70",
+    "title": "Васиятнома бўйича меросга бўлган ҳуқуқ тўғрисидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/70",
+    "questions": 24,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38089,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "60",
+    "title": "14 ёшдан 18 ёшгача бўлган меросхўрнинг мерос мол-мулкини қабул қилиш тўғрисидаги ариза",
+    "source": "https://yurxizmat.uz/uz/document/60",
+    "questions": 28,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38446,
+    "visual_check_report": "visual_check.json"
+  }
+]

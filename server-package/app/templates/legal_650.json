@@ -1,0 +1,865 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "СОТИБ ОЛИШ ҲУҚУҚИ БИЛАН ИЖАРА ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n<p style=\"text-align: center;\"></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}},кейинги ўринларда \"Ижарага берувчи\" деб юритилади, {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}},кейинги ўринларда \"Ижарачи\" деб юритиладиган, {{16}} асосида иш юритувчи {{17}} иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1. Шартномага мувофиқ Ижарага берувчи қуйидаги мол-мулкларни шартнома шартларига асосан топширади, Ижарачи эса шартнома шартларидан келиб чиққан ҳолда уларни қабу қилиб олади ва ва фойдаланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Мол-мулкнинг номланиши: {{24}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Миқдори: {{25}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Қиймати: {{26}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ижара муддати: {{27}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бир ойлик ижара ҳақи миқдори: {{28}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бир ойлик амортизация миқдори: {{29}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2. Мазкур мол-мулкдан ижарачи қуйидаги мақсадларда фойдаланади: {{30}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3. Мол-мулк мазкур шартнома имзоланган пайтдан бошлаб топширилган ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4. Ижарачи шартномага илова қилинган ҳисоб-китоб бўйича ҳар ойда {{31}} сўм миқдорида ижара тўловларини ўз вақтида тўлаб бориш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5. Ижара тўловлари ҳар ойлик ижара тўловини кейинги ойнинг {{32}}-санасидан кечиктирмай ижарага берувчига {{33}} орқали тўлов амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6. Ижарачи тўловларни муддатидан кечиктирган ҳолда, кечиктирилган тўлов сумманинг {{34}} фоизи миқдорида жарима тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7. Ижара ҳақи миқдори тарафларнинг келишуви билан ўзгартирилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Тарафлардан бирининг талаби билан ижара ҳақининг миқдори муддатидан олдин қуйидаги ҳолларда қайта кўриб чиқилиши мумкин: {{35}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8. Ижарачи ўз ҳисобидан сотиб олган асосий воситаларга амортизация ажратмалари ҳисобланмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9. Ижарага берувчи нормал фойдаланиш имкониятини берадиган ҳолдаги мулкни ижарачига топшириши лозим. Ижарага берувчи мулкни топширишдан бош тортган тақдирда, ижарачига мулк қийматининг {{36}} фоизи миқдорида жарима тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "10. Ижарачининг мажбуриятлари: - ижарага берилган мулкдан унинг белгиланиши бўйича фойдаланиш; - мулкни тўла ва соз ҳолатда сақлаш; - ўз ҳисобидан ва ўз вақтида мулкни жорий ва капитал таъмирлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "11. Шартнома шартларини ўзгартириш ёки бекор қилишга тарафларнинг келишуви билан йўл қўйилади. Тарафлардан бири шартнома шартларини бузган тақдирда, иккинчи тарафнинг талаби билан суд қарорига мувофиқ шартнома ўзгартирилиши ёки бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "12. Ижарага олинган мулк фақат ижарага берувчининг ёзма розилиги бўлган тақдирдагина қайта ижарага берилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "13. Шартнома бўйича мажбуриятларини бажармаганлик ёки лозим даражада бажармаганлик, шартномани бир тарафлама ўзгартирганлик ёки бекор қилганлик учун айбдор тараф амалдаги қонун ҳужжатларига мувофиқ, етказилган зарарни ва бой берилган фойдани иккинчи тарафга тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "14. Мазкур шартнома билан белгиланмаган тарафларнинг ўзаро муносабатлари амалдаги қонун ҳужжатлари билан тартибда солинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "15 Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар юзасидан {{37}}га мурожаат қилинади. {{37}} судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "16. Шартноманинг амал қилиш муддати {{38}} йил деб белгиланади ва {{39}}дан {{40}}гача амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "17. Мулк қуйидаги ҳолларда ижарачининг мулкчилигига ўтади: - Ижарачи тўла амортизация муддатига топширилган мулкнинг қийматидан белгиланган ижара ҳақини Ижарага берувчига тўлиқ тўлаб бўлган бўлса; - шартнома бўйича амортизация муддати тугамасдан туриб ижара муддати тугаган мулкнинг қолдиқ қийматидан тўловлар ижарага берувчига тўлиқ тўланган бўлса. Бу ҳолда, ижара ҳақи таркибига амортизация ажратмалари тўлиқ хажмда киритилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "18. Шартнома уч нусхада тузилган бўлиб, биринчи нусхаси {{41}} нотариал идорасида, иккинчи ва учинчи нусхалари тарафларда сақланади.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 480.6648199446px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 65.551246537396px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ИЖАРАГА БЕРУВЧИ:</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ИЖАРАГА ОЛУВЧИ:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг телефон рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 157.56232686981px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот масъул шахси лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 153.04155124654px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n<td style=\"border: 0; width: 171.52354570637px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи маъсул шахсининг лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 139.14681440443px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 157.56232686981px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 153.04155124654px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 171.52354570637px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 139.14681440443px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "ИЖАРАГА БЕРУВЧИ:"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "ИЖАРАГА ОЛУВЧИ:"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{13}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк {{9}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{10}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{12}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "_______________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{17}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "_______________"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Ижарага берувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "7",
+      "label": "Ижарага берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Ижарага берувчи ташкилот масъул шахси лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Ижарага берувчининг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Ижарага берувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага берувчининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Ижарага берувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Ижарага олувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "16",
+      "label": "Ижарага олувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Ижарага олувчи маъсул шахсининг лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Ижарага олувчининг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Ижарага олувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Ижарага олувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Ижарага олувчи ташкилотнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Ижарага олувчининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Ижарага берилаётган мол-мулкнинг номланиши",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Ижарага берилаётган мол-мулкнинг миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Ижарага берилаётган мол-мулкнинг қиймати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Мол-мулкни ижарага бериш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Бир ойлик ижара ҳақи миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Бир ойлик амортизация миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Ижарага олувчи ижарага олинган мулкдан фойдаланиш мақсадлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Ижарага олувчи ижарага олинган мулк учун ҳар ой тўлайдиган тўлов миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Ушбу бандда ҳар ойлик ижара ҳақи кейинги ойнинг қайси санасига қадар тўланиши лозимлиги кўрсатилади",
+      "id": "32",
+      "label": "Ҳар ойлик ижара тўловларини амалга ошириш вақти",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "пул кўчириш, нақд пул, электрон тўлов орқали бўлиши мумкин",
+      "id": "33",
+      "label": "Ижара тўловларини тўлаш усули",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Ижарачи тўловларни кечиктирган тақдирда бир кунда тўланадиган пеня миқдори (фоизи)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Ижара тўлови миқдорини қайта кўриб чиқишга сабаб бўладиган асослари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Ижарага берувчи келишилган мулкни ижарага беришни рад этганда тўлайдиган жарима миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "мазкур бандга ҳудудий тегишлилиги бўйича иқтисодий ёки фуқаролик суди номи ёки тарафларнинг келишувига асосан танланган ҳакамлик судининг номи ёзилади",
+      "id": "37",
+      "label": "Тарафлар ўртасида келиб чиқадиган низолар юзасидан мурожаат қилинадиган суд номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Шартноманинг амал қилиш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Шартноманинг амал қилиш муддатининг бошланиш вақти",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Шартноманинг амал қилиш муддатининг тугаш вақти",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Шартноманинг бир нусхасини сақловчи нотариал идора номи ва манзили",
+      "options": []
+    }
+  ],
+  "full_text": "СОТИБ ОЛИШ ҲУҚУҚИ БИЛАН ИЖАРА ШАРТНОМАСИ\n\n\n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n\n \n{{6}},кейинги ўринларда \"Ижарага берувчи\" деб юритилади, {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}},кейинги ўринларда \"Ижарачи\" деб юритиладиган, {{16}} асосида иш юритувчи {{17}} иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар.\n1. Шартномага мувофиқ Ижарага берувчи қуйидаги мол-мулкларни шартнома шартларига асосан топширади, Ижарачи эса шартнома шартларидан келиб чиққан ҳолда уларни қабу қилиб олади ва ва фойдаланади. \nМол-мулкнинг номланиши: {{24}}\nМиқдори: {{25}}\nҚиймати: {{26}}\nИжара муддати: {{27}}\nБир ойлик ижара ҳақи миқдори: {{28}}\nБир ойлик амортизация миқдори: {{29}}\n2. Мазкур мол-мулкдан ижарачи қуйидаги мақсадларда фойдаланади: {{30}}\n3. Мол-мулк мазкур шартнома имзоланган пайтдан бошлаб топширилган ҳисобланади.\n4. Ижарачи шартномага илова қилинган ҳисоб-китоб бўйича ҳар ойда {{31}} сўм миқдорида ижара тўловларини ўз вақтида тўлаб бориш мажбуриятини олади. \n5. Ижара тўловлари ҳар ойлик ижара тўловини кейинги ойнинг {{32}}-санасидан кечиктирмай ижарага берувчига {{33}} орқали тўлов амалга оширилади. \n6. Ижарачи тўловларни муддатидан кечиктирган ҳолда, кечиктирилган тўлов сумманинг {{34}} фоизи миқдорида жарима тўлайди. \n7. Ижара ҳақи миқдори тарафларнинг келишуви билан ўзгартирилиши мумкин. \nТарафлардан бирининг талаби билан ижара ҳақининг миқдори муддатидан олдин қуйидаги ҳолларда қайта кўриб чиқилиши мумкин: {{35}}\n 8. Ижарачи ўз ҳисобидан сотиб олган асосий воситаларга амортизация ажратмалари ҳисобланмайди. \n9. Ижарага берувчи нормал фойдаланиш имкониятини берадиган ҳолдаги мулкни ижарачига топшириши лозим. Ижарага берувчи мулкни топширишдан бош тортган тақдирда, ижарачига мулк қийматининг {{36}} фоизи миқдорида жарима тўлайди. \n10. Ижарачининг мажбуриятлари: - ижарага берилган мулкдан унинг белгиланиши бўйича фойдаланиш; - мулкни тўла ва соз ҳолатда сақлаш; - ўз ҳисобидан ва ўз вақтида мулкни жорий ва капитал таъмирлаш. \n11. Шартнома шартларини ўзгартириш ёки бекор қилишга тарафларнинг келишуви билан йўл қўйилади. Тарафлардан бири шартнома шартларини бузган тақдирда, иккинчи тарафнинг талаби билан суд қарорига мувофиқ шартнома ўзгартирилиши ёки бекор қилиниши мумкин. \n12. Ижарага олинган мулк фақат ижарага берувчининг ёзма розилиги бўлган тақдирдагина қайта ижарага берилиши мумкин. \n13. Шартнома бўйича мажбуриятларини бажармаганлик ёки лозим даражада бажармаганлик, шартномани бир тарафлама ўзгартирганлик ёки бекор қилганлик учун айбдор тараф амалдаги қонун ҳужжатларига мувофиқ, етказилган зарарни ва бой берилган фойдани иккинчи тарафга тўлайди.\n14. Мазкур шартнома билан белгиланмаган тарафларнинг ўзаро муносабатлари амалдаги қонун ҳужжатлари билан тартибда солинади. \n15 Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар юзасидан {{37}}га мурожаат қилинади. {{37}} судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. \n16. Шартноманинг амал қилиш муддати {{38}} йил деб белгиланади ва {{39}}дан {{40}}гача амал қилади. \n17. Мулк қуйидаги ҳолларда ижарачининг мулкчилигига ўтади: - Ижарачи тўла амортизация муддатига топширилган мулкнинг қийматидан белгиланган ижара ҳақини Ижарага берувчига тўлиқ тўлаб бўлган бўлса; - шартнома бўйича амортизация муддати тугамасдан туриб ижара муддати тугаган мулкнинг қолдиқ қийматидан тўловлар ижарага берувчига тўлиқ тўланган бўлса. Бу ҳолда, ижара ҳақи таркибига амортизация ажратмалари тўлиқ хажмда киритилади. \n18. Шартнома уч нусхада тузилган бўлиб, биринчи нусхаси {{41}} нотариал идорасида, иккинчи ва учинчи нусхалари тарафларда сақланади.\n\n\n\n\n\n\n\nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ\n\n\n\n\n\n\n\n\n\n\nИЖАРАГА БЕРУВЧИ:\n\n\nИЖАРАГА ОЛУВЧИ:\n\n\n\n\n Манзил: {{13}}\n\n\nМанзил: {{22}}\n\n\n\n\nБанк {{9}}\n\n\nБанк {{18}}\n\n\n\n\nҲ/Р: {{10}}\n\n\nҲ/Р: {{19}}\n\n\n\n\nСТИР: {{11}}\n\n\nСТИР: {{20}}\n\n\n\n\nТелефон: {{12}}\n\n\nТелефон: {{21}}\n\n\n\n\n{{8}}\n\n\n_______________\n\n\n{{17}}\n\n\n_______________\n\n\n\n\n\n\n\n(Имзо)\n\n\n\n\n\n(Имзо)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СОТИБ ОЛИШ ҲУҚУҚИ БИЛАН ИЖАРА ШАРТНОМАСИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n<p style=\"text-align: center;\"></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот номи, ташкилий ҳуқуқий шакли </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span>кейинги ўринларда \"Ижарага берувчи\" деб юритилади, </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот масъул шахси лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span>кейинги ўринларда \"Ижарачи\" деб юритиладиган, </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи маъсул шахсининг лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1. Шартномага мувофиқ Ижарага берувчи қуйидаги мол-мулкларни шартнома шартларига асосан топширади, Ижарачи <span class=\"leading\"></span>эса шартнома шартларидан келиб чиққан ҳолда уларни қабу қилиб олади ва ва фойдаланади. </span></p>\n<p style=\"margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мол-мулкнинг номланиши: </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган мол-мулкнинг номланиши</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Миқдори: </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган мол-мулкнинг миқдори</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Қиймати: </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган мол-мулкнинг қиймати</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара муддати: </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мол-мулкни ижарага бериш муддати</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бир ойлик ижара ҳақи миқдори: </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бир ойлик ижара ҳақи миқдори</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бир ойлик амортизация миқдори: </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бир ойлик амортизация миқдори</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2. Мазкур мол-мулкдан ижарачи қуйидаги мақсадларда фойдаланади: </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ижарага олинган мулкдан фойдаланиш мақсадлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3. Мол-мулк мазкур шартнома имзоланган пайтдан бошлаб топширилган ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4. Ижарачи шартномага илова қилинган ҳисоб-китоб бўйича ҳар ойда </span><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ижарага олинган мулк учун ҳар ой тўлайдиган тўлов миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм миқдорида ижара тўловларини ўз вақтида тўлаб бориш мажбуриятини олади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5. Ижара тўловлари ҳар ойлик ижара тўловини кейинги ойнинг </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳар ойлик ижара тўловларини амалга ошириш вақти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-санасидан кечиктирмай ижарага берувчига </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара тўловларини тўлаш усули </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> орқали тўлов амалга оширилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6. Ижарачи тўловларни муддатидан кечиктирган ҳолда, кечиктирилган тўлов сумманинг </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарачи тўловларни кечиктирган тақдирда бир кунда тўланадиган пеня миқдори (фоизи)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> фоизи миқдорида жарима тўлайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7. Ижара ҳақи миқдори тарафларнинг келишуви билан ўзгартирилиши мумкин. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлардан бирининг талаби билан ижара ҳақининг миқдори муддатидан олдин қуйидаги ҳолларда қайта кўриб чиқилиши мумкин: </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара тўлови миқдорини қайта кўриб чиқишга сабаб бўладиган асослари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> 8. Ижарачи ўз ҳисобидан сотиб олган асосий воситаларга амортизация ажратмалари ҳисобланмайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">9. Ижарага берувчи нормал фойдаланиш имкониятини берадиган ҳолдаги мулкни ижарачига топшириши лозим. Ижарага берувчи мулкни топширишдан бош тортган тақдирда, ижарачига мулк қийматининг </span><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи келишилган мулкни ижарага беришни рад этганда тўлайдиган жарима миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> фоизи миқдорида жарима тўлайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">10. Ижарачининг мажбуриятлари: - ижарага берилган мулкдан унинг белгиланиши бўйича фойдаланиш; - мулкни тўла ва соз ҳолатда сақлаш; - ўз ҳисобидан ва ўз вақтида мулкни жорий ва капитал таъмирлаш. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">11. Шартнома шартларини ўзгартириш ёки бекор қилишга тарафларнинг келишуви билан йўл қўйилади. Тарафлардан бири шартнома шартларини бузган тақдирда, иккинчи тарафнинг талаби билан суд қарорига мувофиқ шартнома ўзгартирилиши ёки бекор қилиниши мумкин. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">12. Ижарага олинган мулк фақат ижарага берувчининг ёзма розилиги бўлган тақдирдагина қайта ижарага берилиши мумкин. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">13. Шартнома бўйича мажбуриятларини бажармаганлик ёки лозим даражада бажармаганлик, шартномани бир тарафлама ўзгартирганлик ёки бекор қилганлик учун айбдор тараф амалдаги қонун ҳужжатларига мувофиқ, етказилган зарарни ва бой берилган фойдани иккинчи тарафга тўлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">14. Мазкур шартнома билан белгиланмаган тарафларнинг ўзаро муносабатлари амалдаги қонун ҳужжатлари билан тартибда солинади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">15 Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар юзасидан </span><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида келиб чиқадиган низолар юзасидан мурожаат қилинадиган суд номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">га мурожаат қилинади. </span><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида келиб чиқадиган низолар юзасидан мурожаат қилинадиган суд номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">16. Шартноманинг амал қилиш муддати </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йил деб белгиланади ва </span><span class=\"structures structure-39\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддатининг бошланиш вақти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">дан </span><span class=\"structures structure-40\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> Шартноманинг амал қилиш муддатининг тугаш вақти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">гача амал қилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">17. Мулк қуйидаги ҳолларда ижарачининг мулкчилигига ўтади: - Ижарачи тўла амортизация муддатига топширилган мулкнинг қийматидан белгиланган ижара ҳақини Ижарага берувчига тўлиқ тўлаб бўлган бўлса; - шартнома бўйича амортизация муддати тугамасдан туриб ижара муддати тугаган мулкнинг қолдиқ қийматидан тўловлар ижарага берувчига тўлиқ тўланган бўлса. Бу ҳолда, ижара ҳақи таркибига амортизация ажратмалари тўлиқ хажмда киритилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">18. Шартнома уч нусхада тузилган бўлиб, биринчи нусхаси </span><span class=\"structures structure-41\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг бир нусхасини сақловчи нотариал идора номи ва манзили</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> нотариал идорасида, иккинчи ва учинчи нусхалари тарафларда сақланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 480.6648199446px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 65.551246537396px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ИЖАРАГА БЕРУВЧИ:</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ИЖАРАГА ОЛУВЧИ:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг телефон рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 157.56232686981px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот масъул шахси лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 153.04155124654px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n<td style=\"border: 0; width: 171.52354570637px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи маъсул шахсининг лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 139.14681440443px;\" 6=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 157.56232686981px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 153.04155124654px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 171.52354570637px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 139.14681440443px;\" 7=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p class=\"a7\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/650",
+  "title": "Сотиб олиш ҳуқуқи билан ижара шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "650",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Ижарага берувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "7",
+      "label": "Ижарага берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Ижарага берувчи ташкилот масъул шахси лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Ижарага берувчининг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Ижарага берувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага берувчининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Ижарага берувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Ижарага олувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "16",
+      "label": "Ижарага олувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Ижарага олувчи маъсул шахсининг лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Ижарага олувчининг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Ижарага олувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Ижарага олувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Ижарага олувчи ташкилотнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Ижарага олувчининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Ижарага берилаётган мол-мулкнинг номланиши",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Ижарага берилаётган мол-мулкнинг миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Ижарага берилаётган мол-мулкнинг қиймати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Мол-мулкни ижарага бериш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Бир ойлик ижара ҳақи миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Бир ойлик амортизация миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Ижарага олувчи ижарага олинган мулкдан фойдаланиш мақсадлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Ижарага олувчи ижарага олинган мулк учун ҳар ой тўлайдиган тўлов миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Ушбу бандда ҳар ойлик ижара ҳақи кейинги ойнинг қайси санасига қадар тўланиши лозимлиги кўрсатилади",
+      "id": "32",
+      "label": "Ҳар ойлик ижара тўловларини амалга ошириш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "пул кўчириш, нақд пул, электрон тўлов орқали бўлиши мумкин",
+      "id": "33",
+      "label": "Ижара тўловларини тўлаш усули",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Ижарачи тўловларни кечиктирган тақдирда бир кунда тўланадиган пеня миқдори (фоизи)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Ижара тўлови миқдорини қайта кўриб чиқишга сабаб бўладиган асослари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Ижарага берувчи келишилган мулкни ижарага беришни рад этганда тўлайдиган жарима миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "мазкур бандга ҳудудий тегишлилиги бўйича иқтисодий ёки фуқаролик суди номи ёки тарафларнинг келишувига асосан танланган ҳакамлик судининг номи ёзилади",
+      "id": "37",
+      "label": "Тарафлар ўртасида келиб чиқадиган низолар юзасидан мурожаат қилинадиган суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Шартноманинг амал қилиш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Шартноманинг амал қилиш муддатининг бошланиш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Шартноманинг амал қилиш муддатининг тугаш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Шартноманинг бир нусхасини сақловчи нотариал идора номи ва манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

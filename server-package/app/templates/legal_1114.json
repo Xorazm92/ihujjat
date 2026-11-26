@@ -1,0 +1,789 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "КУРЬЕРЛИК ХИЗМАТИНИ КЎРСАТИШ ТЎҒРИСИДА",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт </span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-сон</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: right;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Шартнома икки тарафлама бўлиб биринчи томондан {{6}}нинг раҳбар {{7}} келгусида «Буюртмачи» деб юритилувчи, иккинчи томонидан {{15}} раҳбари {{16}} келгусида «Курьерлик хизмати» деб юритилади ва қуйидагилар ҳақида ушбу шартнома тузилди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА МАЗМУНИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. «Буюртмачи» хат хабарларни «Курьерлик хизмат»га топширади, «Курьерлик хизмати» ўзига «Буюртмачи» томонидан топширган хат хабарларни {{24}} ҳудудига қуйидаги шартларга асосан етказиб бериш мажбуриятларини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.1. «Буюртмачи»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.1. Хар куни шанба ва якшанбадан ташқари соат 09-00 дан 17-00 гача хат хабар олиш учун келган курьерга хат хабарларни топширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.2. Белгиланган ҳудуд бўйича шаҳар, туманларга етказиб бериш учун хат хабарларни рўйхатга асосан «Курьерлик хизмати»га тақдим этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.3. Хат хабарлар конвертларида иккита манзил кўрсатилган бўлса «Курьерлик хизмати» хатларни иккинчи манзилга етказиб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.4. Хар ойнинг 25-санасигача бажарилган ишлар юзасидан «Курьерлик хизмати» тузган далолатномаларни имзолайди ва ҳисоб китоб қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.5. Хатларда жўнатувчи ва олувчиларнинг манзиллари тўлиқ ва аниқ кўрсатилиши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. «Курьерлик хизмати»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.1. Буюртмачи жойлашган манзилга келиб «Буюртмачи»дан {{24}}га етказиб бериш учун хат хабарларни қабул қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.2. Хатларда манзиллар ноаниқ кўрсатилган бўлса «Буюртмачи»га қайтарилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.3. «Буюртмачи»дан олган хатларни шакл.119 ёки шакл.22 хабарномалар орқали шаҳар ва туманларга юборилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.4. «Буюртмачи»дан қабул қилиб олинган хатларни белгиланган ҳудудда 3 (уч) иш кунида, қолган шаҳар ва туманларга 5 (беш) иш кунида олувчилар манзилларига етказиб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.5. «Буюртмачи»га 10 (ўн) иш куни ичида етказиб берилган хатларни шакл.119 топширганлик ҳақидаги хабарномани қайтаради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.6. Хар ойнинг 25-санасигача «Буюртмачи» «Курьерлик хизматига» топширган рўйхат асосидаги хатларга «Курьерлик хизмати» бажарган ишлари бўйича далолатнома тузиб «Буюртмачи»га тақдим этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.7. Бирор ҳолатга кўра «Буюртмачи» хатлари олувчига етказиб берилмаса бу тўғрисида тасдиқловчи ҳужжат тақдим этади (шакл-20 маълумотномаси).",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. ХИЗМАТГА ҲАҚ ТЎЛАШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Хар бир етказиб берилган хат учун «Буюртмачи», «Курьерлик хизмати»га иловада тасдиқланган маҳаллий таъриф асосида {{25}} сўмдан хизмат ҳақи тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. «Буюртмачи» ўз ташаббусига кўра «Курьерлик хизмати» га келгусида кўрсатилган хизматлари учун олдиндан {{26}} % миқдорда маблағ ўтказиб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. «Курьерлик хизмати» олдиндан тўланган маблағ ҳисобига шартнома шартлари бўйича ўз мажбуриятларини бажаради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. Агар топширилган хатларда «Буюртмачи»нинг айби билан манзил ноаниқ кўрсатилган бўлса, «Буюртмачи» Курьерлик хизматига 100% хизмат ҳақини тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.5. Хизмат ҳақи нархномасига ўзгартириш киритилганда «Курьерлик хизмати» бу ҳақида «Буюртмачи»га {{27}} кун олдин хабар беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.6. Шартноманинг умумий суммаси {{28}} сўмни ташкил қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.7. «Курьерлик хизмати» «Буюртмачи»га ўн иш куни ичида етказиб берилган хатларнинг хабарномаларини қайтармаса ёки ушбу хабарномалар тўлиқ тўлдирилмаган холда (яъни хабарноманинг орқа тарафида хат хабарни олган шахснинг исми, фамилияси ва шарифи кўрсатилмаса) қайтарилса бу ҳақда томонлар ўртасида далолатнома тузилади ва мазкур хабарномалар бўйича хизмат ҳаққидан 0,5% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% ошмаслиги керак.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.8. «Курьерлик хизмати» бажарган ишларига хизмат ҳақи «Буюртмачи» томонидан ўз вақтида тўлов амалга оширилмаса хар бир кечиктирилган кун учун «Буюртмачи» «Курьерлик хизмати»га тўланмаган сумманинг 0,4% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% дан ортиқ бўлмаслиги керак.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ТОМОНЛАР ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. «Буюртмачи» бажарган ишлар учун «Курьерлик хизмати»га хизмат ҳақини ўз вақтида тўламаган тақдирда хар бир кечиктирилган кун учун 0,5 фоизи миқдорида жарима тўлайди, лекин тўланадиган сумма мажбуриятнинг бажарилмаган қисмининг 50% ошмаслик керак.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. НИЗОЛАРНИНГ ҲАЛ ЭТИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Тарафлар ўртасида келиб чиқадиган низо, келишмовчилик ва бошқа масалалар томонларнинг ўзаро келишувига асосан ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Томонлар ўзаро келишувга эришмаган ҳолларда низолар Иқтисодий суд орқали ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. ФОРС-МАЖОР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Томонлар ушбу шартномада кўрсатиб ўтилган шартларни назорат қила олмаган тақдирда, мажбуриятларни қисман ёки умуман бажара олмаганда (ҳарбий ҳаракатлар, ёнғин чиқиши, сув тошқини, ер қимирлаши ва бошқа ҳолатларда) агар ушбу ҳолатлар таъсири бўлса жавобгарликдан озод қилинади. Бундай ҳолатларда шартноманинг амал қилиш муддати юқорида кўрсатиб ўтилган ҳолатлар тугагунга қадар узайтирилади ва ўз кучида қолади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. ҚЎШИМЧА ШАРТЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Бирорта томон ўз ҳуқуқ ва мажбуриятларини бошқа томонга ёзма равишда келишилмаган холда беришга ҳақи йўқ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. Шартномага киритиладиган хар қандай ўзгартириш ва қўшимчалар томонлар ёзма равишда тақдим этганда ва имзоланганида амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.3. Барча маълумотлар, ҳужжатлар ва йўриқномалар давлат тилида олиб борилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.1. Ушбу шартнома имзоланган кундан бошлаб кучга киради ва {{29}}гача амал қилади. Агар шартнома муддати тугагунга қадар бир ой муддат қолгунча томонларнинг бирортаси ёзма равишда унинг тўхтатилиши тўғрисида хабар бермаса, шартнома келгуси йилга амал қилиш муддати узайтирилган деб ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.2. Ушбу шартнома томонларнинг ўзаро келишувларига асосан ёки бир томоннинг шартномалари бузилганлиги тўғрисида огоҳлантиришига кўра бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.3. Шартнома тарафлар томонидан имзоланиб, ғазначилик бошқармаси (бўлими)да белгиланган тартибда рўйхатдан ўтказилганидан сўнг қонуний кучга киради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.4. Ушбу шартнома икки-нусхада тузилган ва бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "9. ТОМОНЛАРНИНГ МАНЗИЛИ ВА ҲИСОБ РАҚАМЛАРИ:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">«Буюртмачи»</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">«Курьерлик хизмати»</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Юридик манзил</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Юридик манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳисоб-китоб рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк номи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p style=\"text-indent: 3.0666666666667px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк номи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк коди: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Пул операцияларини амалга оширувчи банкнинг коди</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк коди </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Пул операцияларини амалга оширувчи банкнинг коди</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Алоқа телефон:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг алоқа рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Алоқа телефон</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг алоқа рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 164.34349030471px;\" 7=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилот раҳбари лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 146.26038781163px;\" 7=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)___</span></p>\n</td>\n<td style=\"border: 0; width: 159.29085872576px;\" 7=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Курьерлик хизмати</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг раҳбари лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 151.37950138504px;\" 7=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)_______</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 8=\"\">\n<p></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">М.Ў.</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 8=\"\">\n<p></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">М.Ў.</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "«Буюртмачи»"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "«Курьерлик хизмати»"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Юридик манзил:{{8}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Юридик манзил: {{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами:{{9}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк номи: {{10}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк номи {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк коди: {{11}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк коди {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Алоқа телефон: {{13}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Алоқа телефон {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Буюртмачи: {{7}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(имзо)___"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Курьерлик хизмати:{{16}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(имзо)_______"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "М.Ў."
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "М.Ў."
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Буюртмачи ташкилот раҳбари лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг пул операцияларини амалга оширувчи банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Пул операцияларини амалга оширувчи банкнинг коди",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачининг алоқа рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Курьерлик хизматини амалга оширувчи ташкилот номи ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Курьерлик хизмати ташкилотининг раҳбари лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Курьерлик хизмати ташкилотининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Курьерлик хизмати ташкилотининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Курьернинг пул операцияларини амалга оширувчи банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Пул операцияларини амалга оширувчи банкнинг коди",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Курьернинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Курьернинг алоқа рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Курьерлик хизмат амалга оширилувчи ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Буюртмачи томонидан курьерлик хизматига етказиб берилган ҳар бир хат учун амалга ошириладиган тўлов нархи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Буюртмачи томонидан курьерлик хизматига тўланадиган олдиндан тўлов нархи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Хизмат ҳақи нархномасига ўзгартириш киритилиши тўғрисида куръерлик хизмати буюртмачига неча кун олдин хабар бериши лозим",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Шартноманинг умумий суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "КУРЬЕРЛИК ХИЗМАТИНИ КЎРСАТИШ ТЎҒРИСИДА\nШАРТНОМА\n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n\nШартнома икки тарафлама бўлиб биринчи томондан {{6}}нинг раҳбар {{7}} келгусида «Буюртмачи» деб юритилувчи, иккинчи томонидан {{15}} раҳбари {{16}} келгусида «Курьерлик хизмати» деб юритилади ва қуйидагилар ҳақида ушбу шартнома тузилди.\n\n1. ШАРТНОМА МАЗМУНИ\n\n1.1. «Буюртмачи» хат хабарларни «Курьерлик хизмат»га топширади, «Курьерлик хизмати» ўзига «Буюртмачи» томонидан топширган хат хабарларни {{24}} ҳудудига қуйидаги шартларга асосан етказиб бериш мажбуриятларини олади.\n\n2. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ\n\n2.1. «Буюртмачи»нинг мажбуриятлари:\n2.1.1. Хар куни шанба ва якшанбадан ташқари соат 09-00 дан 17-00 гача хат хабар олиш учун келган курьерга хат хабарларни топширади.\n2.1.2. Белгиланган ҳудуд бўйича шаҳар, туманларга етказиб бериш учун хат хабарларни рўйхатга асосан «Курьерлик хизмати»га тақдим этади.\n2.1.3. Хат хабарлар конвертларида иккита манзил кўрсатилган бўлса «Курьерлик хизмати» хатларни иккинчи манзилга етказиб беради.\n2.1.4. Хар ойнинг 25-санасигача бажарилган ишлар юзасидан «Курьерлик хизмати» тузган далолатномаларни имзолайди ва ҳисоб китоб қилади.\n2.1.5. Хатларда жўнатувчи ва олувчиларнинг манзиллари тўлиқ ва аниқ кўрсатилиши шарт.\n2.2. «Курьерлик хизмати»нинг мажбуриятлари:\n2.2.1. Буюртмачи жойлашган манзилга келиб «Буюртмачи»дан {{24}}га етказиб бериш учун хат хабарларни қабул қилади.\n2.2.2. Хатларда манзиллар ноаниқ кўрсатилган бўлса «Буюртмачи»га қайтарилади.\n2.2.3. «Буюртмачи»дан олган хатларни шакл.119 ёки шакл.22 хабарномалар орқали шаҳар ва туманларга юборилади.\n2.2.4. «Буюртмачи»дан қабул қилиб олинган хатларни белгиланган ҳудудда 3 (уч) иш кунида, қолган шаҳар ва туманларга 5 (беш) иш кунида олувчилар манзилларига етказиб беради.\n2.2.5. «Буюртмачи»га 10 (ўн) иш куни ичида етказиб берилган хатларни шакл.119 топширганлик ҳақидаги хабарномани қайтаради.\n2.2.6. Хар ойнинг 25-санасигача «Буюртмачи» «Курьерлик хизматига» топширган рўйхат асосидаги хатларга «Курьерлик хизмати» бажарган ишлари бўйича далолатнома тузиб «Буюртмачи»га тақдим этади.\n2.2.7. Бирор ҳолатга кўра «Буюртмачи» хатлари олувчига етказиб берилмаса бу тўғрисида тасдиқловчи ҳужжат тақдим этади (шакл-20 маълумотномаси).\n\n3. ХИЗМАТГА ҲАҚ ТЎЛАШ ТАРТИБИ\n\n3.1. Хар бир етказиб берилган хат учун «Буюртмачи», «Курьерлик хизмати»га иловада тасдиқланган маҳаллий таъриф асосида {{25}} сўмдан хизмат ҳақи тўлайди.\n3.2. «Буюртмачи» ўз ташаббусига кўра «Курьерлик хизмати» га келгусида кўрсатилган хизматлари учун олдиндан {{26}} % миқдорда маблағ ўтказиб беради.\n3.3. «Курьерлик хизмати» олдиндан тўланган маблағ ҳисобига шартнома шартлари бўйича ўз мажбуриятларини бажаради.\n3.4. Агар топширилган хатларда «Буюртмачи»нинг айби билан манзил ноаниқ кўрсатилган бўлса, «Буюртмачи» Курьерлик хизматига 100% хизмат ҳақини тўлайди.\n3.5. Хизмат ҳақи нархномасига ўзгартириш киритилганда «Курьерлик хизмати» бу ҳақида «Буюртмачи»га {{27}} кун олдин хабар беради.\n3.6. Шартноманинг умумий суммаси {{28}} сўмни ташкил қилади.\n3.7. «Курьерлик хизмати» «Буюртмачи»га ўн иш куни ичида етказиб берилган хатларнинг хабарномаларини қайтармаса ёки ушбу хабарномалар тўлиқ тўлдирилмаган холда (яъни хабарноманинг орқа тарафида хат хабарни олган шахснинг исми, фамилияси ва шарифи кўрсатилмаса) қайтарилса бу ҳақда томонлар ўртасида далолатнома тузилади ва мазкур хабарномалар бўйича хизмат ҳаққидан 0,5% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% ошмаслиги керак.\n3.8. «Курьерлик хизмати» бажарган ишларига хизмат ҳақи «Буюртмачи» томонидан ўз вақтида тўлов амалга оширилмаса хар бир кечиктирилган кун учун «Буюртмачи» «Курьерлик хизмати»га тўланмаган сумманинг 0,4% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% дан ортиқ бўлмаслиги керак.\n\n4. ТОМОНЛАР ЖАВОБГАРЛИГИ\n\n4.1. «Буюртмачи» бажарган ишлар учун «Курьерлик хизмати»га хизмат ҳақини ўз вақтида тўламаган тақдирда хар бир кечиктирилган кун учун 0,5 фоизи миқдорида жарима тўлайди, лекин тўланадиган сумма мажбуриятнинг бажарилмаган қисмининг 50% ошмаслик керак.\n\n5. НИЗОЛАРНИНГ ҲАЛ ЭТИШ ТАРТИБИ\n\n5.1. Тарафлар ўртасида келиб чиқадиган низо, келишмовчилик ва бошқа масалалар томонларнинг ўзаро келишувига асосан ҳал этилади.\n5.2. Томонлар ўзаро келишувга эришмаган ҳолларда низолар Иқтисодий суд орқали ҳал этилади.\n\n6. ФОРС-МАЖОР\n\n6.1. Томонлар ушбу шартномада кўрсатиб ўтилган шартларни назорат қила олмаган тақдирда, мажбуриятларни қисман ёки умуман бажара олмаганда (ҳарбий ҳаракатлар, ёнғин чиқиши, сув тошқини, ер қимирлаши ва бошқа ҳолатларда) агар ушбу ҳолатлар таъсири бўлса жавобгарликдан озод қилинади. Бундай ҳолатларда шартноманинг амал қилиш муддати юқорида кўрсатиб ўтилган ҳолатлар тугагунга қадар узайтирилади ва ўз кучида қолади.\n\n7. ҚЎШИМЧА ШАРТЛАР\n\n7.1. Бирорта томон ўз ҳуқуқ ва мажбуриятларини бошқа томонга ёзма равишда келишилмаган холда беришга ҳақи йўқ.\n7.2. Шартномага киритиладиган хар қандай ўзгартириш ва қўшимчалар томонлар ёзма равишда тақдим этганда ва имзоланганида амалга оширилади.\n7.3. Барча маълумотлар, ҳужжатлар ва йўриқномалар давлат тилида олиб борилади.\n\n8. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ\n\n8.1. Ушбу шартнома имзоланган кундан бошлаб кучга киради ва {{29}}гача амал қилади. Агар шартнома муддати тугагунга қадар бир ой муддат қолгунча томонларнинг бирортаси ёзма равишда унинг тўхтатилиши тўғрисида хабар бермаса, шартнома келгуси йилга амал қилиш муддати узайтирилган деб ҳисобланади.\n8.2. Ушбу шартнома томонларнинг ўзаро келишувларига асосан ёки бир томоннинг шартномалари бузилганлиги тўғрисида огоҳлантиришига кўра бекор қилиниши мумкин.\n8.3. Шартнома тарафлар томонидан имзоланиб, ғазначилик бошқармаси (бўлими)да белгиланган тартибда рўйхатдан ўтказилганидан сўнг қонуний кучга киради.\n8.4. Ушбу шартнома икки-нусхада тузилган ва бир хил юридик кучга эга.\n\n9. ТОМОНЛАРНИНГ МАНЗИЛИ ВА ҲИСОБ РАҚАМЛАРИ:\n\n\n\n\n«Буюртмачи»\n\n\n«Курьерлик хизмати»\n\n\n\n\nЮридик манзил:{{8}}\n\n\nЮридик манзил: {{17}}\n\n\n\n\nҲисоб-китоб рақами:{{9}}\n\n\nҲисоб-китоб рақами: {{18}}\n\n\n\n\nБанк номи: {{10}}\n\n\nБанк номи {{19}}\n\n\n\n\nБанк коди: {{11}}\n\n\nБанк коди {{20}}\n\n\n\n\nСТИР: {{12}}\n\n\nСТИР: {{21}}\n\n\n\n\nАлоқа телефон: {{13}}\n\n\nАлоқа телефон {{22}}\n\n\n\n\nБуюртмачи: {{7}}\n\n\n\n(имзо)___\n\n\nКурьерлик хизмати:{{16}}\n\n\n\n(имзо)_______\n\n\n\n\n\n\nМ.Ў.\n\n\n\n\nМ.Ў.",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">КУРЬЕРЛИК ХИЗМАТИНИ КЎРСАТИШ ТЎҒРИСИДА</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт </span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-сон</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: right;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"margin-bottom: 0pt;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома икки тарафлама бўлиб биринчи томондан </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">нинг раҳбар </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилот раҳбари лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> келгусида «Буюртмачи» деб юритилувчи, иккинчи томонидан </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизматини амалга оширувчи ташкилот номи ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> раҳбари </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг раҳбари лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> келгусида «Курьерлик хизмати» деб юритилади ва қуйидагилар ҳақида ушбу шартнома тузилди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">1. ШАРТНОМА МАЗМУНИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1.1. «Буюртмачи» хат хабарларни «Курьерлик хизмат»га топширади, «Курьерлик хизмати» ўзига «Буюртмачи» томонидан топширган хат хабарларни </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмат амалга оширилувчи ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ҳудудига қуйидаги шартларга асосан етказиб бериш мажбуриятларини олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">2. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">2.1. «Буюртмачи»нинг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1.1. Хар куни шанба ва якшанбадан ташқари соат 09-00 дан 17-00 гача хат хабар олиш учун келган курьерга хат хабарларни топширади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1.2. Белгиланган ҳудуд бўйича шаҳар, туманларга етказиб бериш учун хат хабарларни рўйхатга асосан «Курьерлик хизмати»га тақдим этади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1.3. Хат хабарлар конвертларида иккита манзил кўрсатилган бўлса «Курьерлик хизмати» хатларни иккинчи манзилга етказиб беради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1.4. Хар ойнинг 25-санасигача бажарилган ишлар юзасидан «Курьерлик хизмати» тузган далолатномаларни имзолайди ва ҳисоб китоб қилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1.5. Хатларда жўнатувчи ва олувчиларнинг манзиллари тўлиқ ва аниқ кўрсатилиши шарт.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2. «Курьерлик хизмати»нинг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.1. Буюртмачи жойлашган манзилга келиб «Буюртмачи»дан </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмат амалга оширилувчи ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">га етказиб бериш учун хат хабарларни қабул қилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.2. Хатларда манзиллар ноаниқ кўрсатилган бўлса «Буюртмачи»га қайтарилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.3. «Буюртмачи»дан олган хатларни шакл.119 ёки шакл.22 хабарномалар орқали шаҳар ва туманларга юборилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.4. «Буюртмачи»дан қабул қилиб олинган хатларни белгиланган ҳудудда 3 (уч) иш кунида, қолган шаҳар ва туманларга 5 (беш) иш кунида олувчилар манзилларига етказиб беради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.5. «Буюртмачи»га 10 (ўн) иш куни ичида етказиб берилган хатларни шакл.119 топширганлик ҳақидаги хабарномани қайтаради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.6. Хар ойнинг 25-санасигача «Буюртмачи» «Курьерлик хизматига» топширган рўйхат асосидаги хатларга «Курьерлик хизмати» бажарган ишлари бўйича далолатнома тузиб «Буюртмачи»га тақдим этади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2.7. Бирор ҳолатга кўра «Буюртмачи» хатлари олувчига етказиб берилмаса бу тўғрисида тасдиқловчи ҳужжат тақдим этади (шакл-20 маълумотномаси).</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">3. ХИЗМАТГА ҲАҚ ТЎЛАШ ТАРТИБИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.1. Хар бир етказиб берилган хат учун «Буюртмачи», «Курьерлик хизмати»га иловада тасдиқланган маҳаллий таъриф асосида </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи томонидан курьерлик хизматига етказиб берилган ҳар бир хат учун амалга ошириладиган тўлов нархи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> сўмдан хизмат ҳақи тўлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.2. «Буюртмачи» ўз ташаббусига кўра «Курьерлик хизмати» га келгусида кўрсатилган хизматлари учун олдиндан </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи томонидан курьерлик хизматига тўланадиган олдиндан тўлов нархи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> % миқдорда маблағ ўтказиб беради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.3. «Курьерлик хизмати» олдиндан тўланган маблағ ҳисобига шартнома шартлари бўйича ўз мажбуриятларини бажаради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.4. Агар топширилган хатларда «Буюртмачи»нинг айби билан манзил ноаниқ кўрсатилган бўлса, «Буюртмачи» Курьерлик хизматига 100% хизмат ҳақини тўлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.5. Хизмат ҳақи нархномасига ўзгартириш киритилганда «Курьерлик хизмати» бу ҳақида «Буюртмачи»га </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Хизмат ҳақи нархномасига ўзгартириш киритилиши тўғрисида куръерлик хизмати буюртмачига неча кун олдин хабар бериши лозим </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> кун олдин хабар беради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.6. Шартноманинг умумий суммаси </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартноманинг умумий суммаси </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> сўмни ташкил қилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.7. «Курьерлик хизмати» «Буюртмачи»га ўн иш куни ичида етказиб берилган хатларнинг хабарномаларини қайтармаса ёки ушбу хабарномалар тўлиқ тўлдирилмаган холда (яъни хабарноманинг орқа тарафида хат хабарни олган шахснинг исми, фамилияси ва шарифи кўрсатилмаса) қайтарилса бу ҳақда томонлар ўртасида далолатнома тузилади ва мазкур хабарномалар бўйича хизмат ҳаққидан 0,5% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% ошмаслиги керак.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.8. «Курьерлик хизмати» бажарган ишларига хизмат ҳақи «Буюртмачи» томонидан ўз вақтида тўлов амалга оширилмаса хар бир кечиктирилган кун учун «Буюртмачи» «Курьерлик хизмати»га тўланмаган сумманинг 0,4% миқдорида жарима тўлайди, лекин умумий тўлов суммасининг 50% дан ортиқ бўлмаслиги керак.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">4. ТОМОНЛАР ЖАВОБГАРЛИГИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">4.1. «Буюртмачи» бажарган ишлар учун «Курьерлик хизмати»га хизмат ҳақини ўз вақтида тўламаган тақдирда хар бир кечиктирилган кун учун 0,5 фоизи миқдорида жарима тўлайди, лекин тўланадиган сумма мажбуриятнинг бажарилмаган қисмининг 50% ошмаслик керак.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">5. НИЗОЛАРНИНГ ҲАЛ ЭТИШ ТАРТИБИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.1. Тарафлар ўртасида келиб чиқадиган низо, келишмовчилик ва бошқа масалалар томонларнинг ўзаро келишувига асосан ҳал этилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.2. Томонлар ўзаро келишувга эришмаган ҳолларда низолар Иқтисодий суд орқали ҳал этилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">6. ФОРС-МАЖОР</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.1. Томонлар ушбу шартномада кўрсатиб ўтилган шартларни назорат қила олмаган тақдирда, мажбуриятларни қисман ёки умуман бажара олмаганда (ҳарбий ҳаракатлар, ёнғин чиқиши, сув тошқини, ер қимирлаши ва бошқа ҳолатларда) агар ушбу ҳолатлар таъсири бўлса жавобгарликдан озод қилинади. Бундай ҳолатларда шартноманинг амал қилиш муддати юқорида кўрсатиб ўтилган ҳолатлар тугагунга қадар узайтирилади ва ўз кучида қолади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">7. ҚЎШИМЧА ШАРТЛАР</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.1. Бирорта томон ўз ҳуқуқ ва мажбуриятларини бошқа томонга ёзма равишда келишилмаган холда беришга ҳақи йўқ.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.2. Шартномага киритиладиган хар қандай ўзгартириш ва қўшимчалар томонлар ёзма равишда тақдим этганда ва имзоланганида амалга оширилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.3. Барча маълумотлар, ҳужжатлар ва йўриқномалар давлат тилида олиб борилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">8. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.1. Ушбу шартнома имзоланган кундан бошлаб кучга киради ва </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартноманинг амал қилиш муддати тугайдиган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">гача амал қилади. Агар шартнома муддати тугагунга қадар бир ой муддат қолгунча томонларнинг бирортаси ёзма равишда унинг тўхтатилиши тўғрисида хабар бермаса, шартнома келгуси йилга амал қилиш муддати узайтирилган деб ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.2. Ушбу шартнома томонларнинг ўзаро келишувларига асосан ёки бир томоннинг шартномалари бузилганлиги тўғрисида огоҳлантиришига кўра бекор қилиниши мумкин.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.3. Шартнома тарафлар томонидан имзоланиб, ғазначилик бошқармаси (бўлими)да белгиланган тартибда рўйхатдан ўтказилганидан сўнг қонуний кучга киради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.4. Ушбу шартнома икки-нусхада тузилган ва бир хил юридик кучга эга.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.4px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">9. ТОМОНЛАРНИНГ МАНЗИЛИ ВА ҲИСОБ РАҚАМЛАРИ:</span></p>\n<p style=\"margin-bottom: 0pt;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">«Буюртмачи»</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">«Курьерлик хизмати»</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Юридик манзил</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Юридик манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳисоб-китоб рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк номи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p style=\"text-indent: 3.0666666666667px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк номи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг пул операцияларини амалга оширувчи банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк коди: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Пул операцияларини амалга оширувчи банкнинг коди</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк коди </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Пул операцияларини амалга оширувчи банкнинг коди</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Алоқа телефон:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачининг алоқа рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 6=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Алоқа телефон</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьернинг алоқа рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 164.34349030471px;\" 7=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Буюртмачи:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Буюртмачи ташкилот раҳбари лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 146.26038781163px;\" 7=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)___</span></p>\n</td>\n<td style=\"border: 0; width: 159.29085872576px;\" 7=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Курьерлик хизмати</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Курьерлик хизмати ташкилотининг раҳбари лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 151.37950138504px;\" 7=\"\">\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(имзо)_______</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.60387811634px;\" 8=\"\">\n<p></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">М.Ў.</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 8=\"\">\n<p></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">М.Ў.</span></p>\n</td>\n</tr>\n</tbody></table>\n<p></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1114",
+  "title": "Курерлик етказиб бериш шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1114",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Буюртмачи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Буюртмачи ташкилот раҳбари лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Буюртмачининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Буюртмачининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Буюртмачининг пул операцияларини амалга оширувчи банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Пул операцияларини амалга оширувчи банкнинг коди",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Буюртмачининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачининг алоқа рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Курьерлик хизматини амалга оширувчи ташкилот номи ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Курьерлик хизмати ташкилотининг раҳбари лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Курьерлик хизмати ташкилотининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Курьерлик хизмати ташкилотининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Курьернинг пул операцияларини амалга оширувчи банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Пул операцияларини амалга оширувчи банкнинг коди",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Курьернинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Курьернинг алоқа рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Курьерлик хизмат амалга оширилувчи ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Буюртмачи томонидан курьерлик хизматига етказиб берилган ҳар бир хат учун амалга ошириладиган тўлов нархи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Буюртмачи томонидан курьерлик хизматига тўланадиган олдиндан тўлов нархи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Хизмат ҳақи нархномасига ўзгартириш киритилиши тўғрисида куръерлик хизмати буюртмачига неча кун олдин хабар бериши лозим",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Шартноманинг умумий суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

@@ -1,0 +1,1002 @@
+{
+  "blocks": [
+    {
+      "bold": false,
+      "center": true,
+      "text": "Шартнома",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{7}}  №{{8}} {{9}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бизлар ким, бир томондан {{11}} корхонаси раҳбари {{12}},кейинчалик «Иш бажарувчи» деб номланади ва иккинчи томондан {{13}} {{14}} келгусида “Буюртмачи” деб номланади ҳамда “Иш бажарувчи” тақдим этган тўлов хужжатларига асосан белгиланган тўлов кетма-кетлигига риоя қилган ҳолда бюджетдан маблағ олувчининг харажатлар сметасида кўзда тутилган маблағ доирасида белгиланган тартибда ғазна хисоб-рақамидан тўловларни амалга оширувчи {{15}} Молия бошқармаси ғазна ижроси бўлими “Тўловни амалга оширувчи” деб номланади учинчи томон хисобланиб, ўртада ушбу шартномани қуйидаги мазмунда туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "I. Шартнома мазмуни",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. “Иш бажарувчи” ўзида тайёрланган маҳсулотни “Буюртмачи”га ҳақини тўлагандан сўнг етказиб беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. “Буюртмачи” эса ўз навбатида маҳсулотни амалдаги қоидалар бўйича “Иш бажарувчи” дан қабул қилиб олади ва керакли ҳужжатларни “Тўловни амалга оширувчи”га тақдим қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "II. Шартноманинг умумий қиймати ва хисоб-китоб қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. “Иш бажарувчи” умумий қиймати {{17}} бўлган қуйидаги миқдордаги кислород маҳсулоти билан йил давомида таъминлаб боришни ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": true,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Етказиб бериладиган маҳсулот номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Ўлчов бирлиги (метр куб)</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Нархи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Суммаси</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Йиллик пул миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Изох</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Етказиб бериладиган маҳсулот номи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ўлчов бирлиги (метр куб)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Миқдори"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Нархи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Суммаси"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Йиллик пул миқдори"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Изох"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. “Тўловни амалга оширувчи” “Иш бажарувчи” томонидан тақдим этилган кислород маҳсулоти учун қонунда белгиланган тартибдаги тўловни амалга ошириш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "III. Томонларнинг хуқуқлари ва мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. “Иш бажарувчи” нинг хуқуқ ва мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Кислород етказиб беришни “Буюртмачи” билан келишилган ҳолда амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Маҳсулот етказиб беришни шартномада белгиланган тартибда ва муддатда амалга оширишни ўз зиммасига олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Буюртмачи” нинг хуқуқ ва мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Иш бажарувчи”га олинадиган маҳсулот учун аввалдан {{18}}%миқдорида аванс тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Олинган маҳсулотнинг қолган пулини бир ойлик муддат ичида тўлаб бериш кафолатини беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Маҳсулотни ўз вақтида қабул қилиб олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Кислород маҳсулотини махсус жиҳозланган транспорт воситаларида ташиш ва хавфсизлик техникаси қонун-қоидаларини тўла таъминлашни ўз зиммасига олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IV. Томонларнинг жавобгарлиги",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Томонлар ушбу шартнома билан ўзларига юклатилган мажбуриятларни бажармасалар ёки бажаришни кечиктирсалар, ҳар бир кун учун шартномани умумий қийматининг {{19}} фоизи миқдорида пеня (боқимандалик) хамда мажбуриятларини бажармаганликлари учун {{20}} %миқдорида жарима тўлайди, лекин пенянинг миқдори шартномани умумий қийматининг {{21}} фоизидан ортиб кетмаслиги шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Мазкур шартнома имзолашга тайёрлаш жараёнида Ўзбекистон Республикаси «Хўжалик юритувчи субъектлар фаолиятининг шартномавий хуқуқий базаси тўғрисида»ги қонун талабларига риоя қилиши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Неустойка (жарима, пеня) тўлаганлигидан қатъи назар, шартнома мажбуриятларини бузган тараф иккинчи тарафга ана шу зарар оқибатида ўзи етказган зарар қисмини ҳам қоплайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Етказилган зарарларга шартнома мажбуриятлари бажарилмаганлиги ёки лозим даражада бажарилмаганлиги, мол-мулк йўқолиши ёки шикастланиши муносабати билан тараф қилган ёки қилиши лозим бўлган харажатлар, шунингдек агар иккинчи тараф шартнома мажбуриятларини бажарганида тараф олиши мумкин бўлган, лекин ололмай қолган даромадлар киради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "V. Форс-мажор холатлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Шартнома муддати давомида форс-мажор ҳолатлари, яъни фавқулодда вазият холатлари, табиий офатлар, жамоа тартибсизликлари ва хоказолар юз берган ҳолатларда шартнома бўйича ўз мажбуриятларини соқит қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Юзага келган форс-мажор холатлари бўйича томонлар бир-бирларини зудлик билан хабардор қилишлари шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VI. Низоларни хал қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлик юзага келган барча келишмовчиликлар тарафлар ўртасида музокара йўли билан хал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Агар келишмовчиликларни музокара йўли билан хал қилиб бўлмаса, улар қонун хужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VII. Шартномага қўшимча ва ўзгартиришлар киритиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Ушбу шартномага киритилган барча қўшимча ва ўзгартиришлар факат иккала томондан ёзма равишда имзо қўйилгандан кейингина юридик кучга эга бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. Шартномани тарафлар ўзаро келишувига асосан Ўзбекистон Республикаси \"Фуқаролик Кодекси\" ва амалдаги қонун хужжатлари меъёрларига биноан келтирилган зарарни тўлаган холда муддатидан илгари бекор қилиш мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VIII. Қўшимча шартлар",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{22}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IХ. Томонларнинг реквизитлари:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">“Иш бажарувчи”</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">“Буюртмачи”</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 1=\"\">\n<p style=\"text-align: left;\"><span class=\"structures structure-24\" style=\"\">Иш бажарувчининг номи ва шакли</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 1=\"\">\n<p style=\"text-align: left;\"><span class=\"structures structure-33\" style=\"\">Буюртмачининг номи</span><span class=\"structures structure-33\" style=\"font-style: italic;\"> </span><span class=\"structures structure-33\" style=\"\">ва</span><span class=\"structures structure-33\" style=\"font-style: italic;\"> </span><span class=\"structures structure-33\" style=\"\">шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 2=\"\">\n<p style=\"text-align: left;\">Х/р: <span class=\"structures structure-25\" style=\"\">Иш бажарувчининг ҳисобрақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 2=\"\">\n<p style=\"text-align: left;\">Х/р:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-34\" style=\"\">Буюртмачининг ҳисобрақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 3=\"\">\n<p style=\"text-align: left;\">Банк <span class=\"structures structure-26\" style=\"\">Иш бажарувчининг банк номи</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 3=\"\">\n<p style=\"text-align: left;\">Банк: <span class=\"structures structure-35\" style=\"\">Буюртмачининг банк номи</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 4=\"\">\n<p style=\"text-align: left;\">МФО:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-27\" style=\"\">Иш бажарувчининг банк МФО рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 4=\"\">\n<p style=\"text-align: left;\">МФО:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-36\" style=\"\">Буюртмачининг банк МФО рақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 5=\"\">\n<p style=\"text-align: left;\">ИНН:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-28\" style=\"\">Иш бажарувчининг СТИР рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 5=\"\">\n<p style=\"text-align: left;\">ИНН:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-37\" style=\"\">Буюртмачининг СТИР рақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 6=\"\">\n<p style=\"text-align: left;\">ОКОНХ:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-29\" style=\"\">Иш бажарувчининг <span class=\"leading\"></span>ОКОНХ рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 6=\"\">\n<p style=\"text-align: left;\">ОКОНХ:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-38\" style=\"\">Буюртмачининг <span class=\"leading\"></span>ОКОНХ рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 7=\"\">\n<p style=\"text-align: left;\">Манзил:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-30\" style=\"\">Иш бажарувчининг юридик манзили</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 7=\"\">\n<p style=\"text-align: left;\">Манзил:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-39\" style=\"\">Буюртмачининг юридик манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 8=\"\">\n<p style=\"text-align: left;\">Рахбар:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-31\" style=\"\">Иш бажарувчи раҳбарининг Ф.И.О.</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 8=\"\">\n<p style=\"text-align: left;\">Рахбар:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-40\" style=\"\">Буюртмачи раҳбарининг Ф.И.О.</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "“Иш бажарувчи”"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "“Буюртмачи”"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{24}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{33}}{{33}}{{33}}{{33}}{{33}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Х/р: {{25}},"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Х/р: {{34}},"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк {{26}},"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк: {{35}},"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{27}},"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{36}},"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ИНН: {{28}},"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ИНН: {{37}},"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКОНХ: {{29}},"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКОНХ: {{38}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{30}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{39}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Рахбар: {{31}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Рахбар: {{40}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Бюджетдан маблағ олувчиларнинг шартномаларини рўйхатдан ўтказиш ва харажатлари тўловини назорат қилиш бўлими”",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{41}}",
+      "type": "paragraph"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Шартнома тузилган ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Иш бажарувчи корхонанинг номи ва шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Иш бажарувчи корхона раҳбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачи корхонанинг номи ва шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Буюртмачи корхона раҳбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Молия ғазна бўлими ҳудуди",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Шартнома умумий қиймати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Аввалдан тўланидиган аванс фоизи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Пеня фоизи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Мажбуриятларни бажармаганлик учун жарима миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Пеня максимал фоизи (миқдори, шартнома суммасидан)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(агар мавжуд бўлса кўрсатилади)",
+      "id": "22",
+      "label": "Қўшимча шартлар",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Иш бажарувчининг номи ва шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Иш бажарувчининг ҳисобрақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Иш бажарувчининг банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Иш бажарувчининг банк МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Иш бажарувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Иш бажарувчининг  ОКОНХ рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Иш бажарувчининг юридик манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Иш бажарувчи раҳбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Буюртмачининг номи ва шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Буюртмачининг ҳисобрақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Буюртмачининг банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Буюртмачининг банк МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Буюртмачининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Буюртмачининг  ОКОНХ рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Буюртмачининг юридик манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Буюртмачи раҳбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Шарномани рўйхатга олувчи бўлимнинг реквизитлари",
+      "options": []
+    }
+  ],
+  "full_text": "Шартнома \n \n{{7}}  №{{8}} {{9}}\n \nБизлар ким, бир томондан {{11}} корхонаси раҳбари {{12}},кейинчалик «Иш бажарувчи» деб номланади ва иккинчи томондан {{13}} {{14}} келгусида “Буюртмачи” деб номланади ҳамда “Иш бажарувчи” тақдим этган тўлов хужжатларига асосан белгиланган тўлов кетма-кетлигига риоя қилган ҳолда бюджетдан маблағ олувчининг харажатлар сметасида кўзда тутилган маблағ доирасида белгиланган тартибда ғазна хисоб-рақамидан тўловларни амалга оширувчи {{15}} Молия бошқармаси ғазна ижроси бўлими “Тўловни амалга оширувчи” деб номланади учинчи томон хисобланиб, ўртада ушбу шартномани қуйидаги мазмунда туздилар:\nI. Шартнома мазмуни\n1.1. “Иш бажарувчи” ўзида тайёрланган маҳсулотни “Буюртмачи”га ҳақини тўлагандан сўнг етказиб беради.\n1.2. “Буюртмачи” эса ўз навбатида маҳсулотни амалдаги қоидалар бўйича “Иш бажарувчи” дан қабул қилиб олади ва керакли ҳужжатларни “Тўловни амалга оширувчи”га тақдим қилади.\nII. Шартноманинг умумий қиймати ва хисоб-китоб қилиш тартиби\n2.1. “Иш бажарувчи” умумий қиймати {{17}} бўлган қуйидаги миқдордаги кислород маҳсулоти билан йил давомида таъминлаб боришни ўз зиммасига олади:\n\n\n\n№\n\n\nЕтказиб бериладиган маҳсулот номи\n\n\nЎлчов бирлиги (метр куб)\n\n\nМиқдори\n\n\nНархи\n\n\nСуммаси\n\n\nЙиллик пул миқдори\n\n\nИзох\n\n\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n \n\n\n\n2.2. “Тўловни амалга оширувчи” “Иш бажарувчи” томонидан тақдим этилган кислород маҳсулоти учун қонунда белгиланган тартибдаги тўловни амалга ошириш мажбуриятини олади.\nIII. Томонларнинг хуқуқлари ва мажбуриятлари\n3.1. “Иш бажарувчи” нинг хуқуқ ва мажбуриятлари:\n\nКислород етказиб беришни “Буюртмачи” билан келишилган ҳолда амалга оширади.\n\nМаҳсулот етказиб беришни шартномада белгиланган тартибда ва муддатда амалга оширишни ўз зиммасига олади.\n\n“Буюртмачи” нинг хуқуқ ва мажбуриятлари:\n\n“Иш бажарувчи”га олинадиган маҳсулот учун аввалдан {{18}}%миқдорида аванс тўлайди.\n\nОлинган маҳсулотнинг қолган пулини бир ойлик муддат ичида тўлаб бериш кафолатини беради.\n\nМаҳсулотни ўз вақтида қабул қилиб олади.\n\nКислород маҳсулотини махсус жиҳозланган транспорт воситаларида ташиш ва хавфсизлик техникаси қонун-қоидаларини тўла таъминлашни ўз зиммасига олади.\nIV. Томонларнинг жавобгарлиги\n4.1. Томонлар ушбу шартнома билан ўзларига юклатилган мажбуриятларни бажармасалар ёки бажаришни кечиктирсалар, ҳар бир кун учун шартномани умумий қийматининг {{19}} фоизи миқдорида пеня (боқимандалик) хамда мажбуриятларини бажармаганликлари учун {{20}} %миқдорида жарима тўлайди, лекин пенянинг миқдори шартномани умумий қийматининг {{21}} фоизидан ортиб кетмаслиги шарт.\n4.2. Мазкур шартнома имзолашга тайёрлаш жараёнида Ўзбекистон Республикаси «Хўжалик юритувчи субъектлар фаолиятининг шартномавий хуқуқий базаси тўғрисида»ги қонун талабларига риоя қилиши шарт.\n4.3. Неустойка (жарима, пеня) тўлаганлигидан қатъи назар, шартнома мажбуриятларини бузган тараф иккинчи тарафга ана шу зарар оқибатида ўзи етказган зарар қисмини ҳам қоплайди.\nЕтказилган зарарларга шартнома мажбуриятлари бажарилмаганлиги ёки лозим даражада бажарилмаганлиги, мол-мулк йўқолиши ёки шикастланиши муносабати билан тараф қилган ёки қилиши лозим бўлган харажатлар, шунингдек агар иккинчи тараф шартнома мажбуриятларини бажарганида тараф олиши мумкин бўлган, лекин ололмай қолган даромадлар киради.\nV. Форс-мажор холатлари\n5.1. Шартнома муддати давомида форс-мажор ҳолатлари, яъни фавқулодда вазият холатлари, табиий офатлар, жамоа тартибсизликлари ва хоказолар юз берган ҳолатларда шартнома бўйича ўз мажбуриятларини соқит қилинади.\n5.2. Юзага келган форс-мажор холатлари бўйича томонлар бир-бирларини зудлик билан хабардор қилишлари шарт.\nVI. Низоларни хал қилиш тартиби\n6.1. Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлик юзага келган барча келишмовчиликлар тарафлар ўртасида музокара йўли билан хал қилинади.\n6.2. Агар келишмовчиликларни музокара йўли билан хал қилиб бўлмаса, улар қонун хужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.\nVII. Шартномага қўшимча ва ўзгартиришлар киритиш тартиби\n7.1. Ушбу шартномага киритилган барча қўшимча ва ўзгартиришлар факат иккала томондан ёзма равишда имзо қўйилгандан кейингина юридик кучга эга бўлади.\n7.2. Шартномани тарафлар ўзаро келишувига асосан Ўзбекистон Республикаси \"Фуқаролик Кодекси\" ва амалдаги қонун хужжатлари меъёрларига биноан келтирилган зарарни тўлаган холда муддатидан илгари бекор қилиш мумкин.\nVIII. Қўшимча шартлар\n{{22}}\nIХ. Томонларнинг реквизитлари:\n\n\n\n\n“Иш бажарувчи”\n\n\n“Буюртмачи”\n\n\n\n\n{{24}}\n\n\n{{33}}{{33}}{{33}}{{33}}{{33}}\n\n\n\n\nХ/р: {{25}},\n\n\nХ/р: {{34}},\n\n\n\n\nБанк {{26}},\n\n\nБанк: {{35}},\n\n\n\n\nМФО: {{27}},\n\n\nМФО: {{36}},\n\n\n\n\nИНН: {{28}},\n\n\nИНН: {{37}},\n\n\n\n\nОКОНХ: {{29}},\n\n\nОКОНХ: {{38}}\n\n\n\n\nМанзил: {{30}}\n\n\nМанзил: {{39}}\n\n\n\n\nРахбар: {{31}}\n\n\nРахбар: {{40}}\n\n\n\n \n“Бюджетдан маблағ олувчиларнинг шартномаларини рўйхатдан ўтказиш ва харажатлари тўловини назорат қилиш бўлими”\n \n{{41}}",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 57px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p class=\"customClass1\" style=\" text-align: center;\">Шартнома </p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span class=\"structures structure-7\" style=\"\">Шартнома тузилган сана</span> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span>№<span class=\"structures structure-8\" style=\"\"> Шартнома рақами</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"structures structure-9\" style=\"\">Шартнома тузилган ҳудуд</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Бизлар ким, бир томондан <span class=\"structures structure-11\" style=\"\">Иш бажарувчи корхонанинг номи ва шакли</span> корхонаси раҳбари <span class=\"structures structure-12\" style=\"\">Иш бажарувчи корхона раҳбарининг Ф.И.О</span>,<span class=\"leading\"></span>кейинчалик «Иш бажарувчи» деб номланади ва иккинчи томондан <span class=\"structures structure-13\" style=\"\">Буюртмачи корхонанинг номи ва шакли</span> <span class=\"structures structure-14\" style=\"\">Буюртмачи корхона раҳбарининг Ф.И.О.</span> келгусида “Буюртмачи” деб номланади ҳамда “Иш бажарувчи” тақдим этган тўлов хужжатларига асосан белгиланган тўлов кетма-кетлигига риоя қилган ҳолда бюджетдан маблағ олувчининг харажатлар сметасида кўзда тутилган маблағ доирасида белгиланган тартибда ғазна хисоб-рақамидан тўловларни амалга оширувчи <span class=\"structures structure-15\" style=\"\">Молия ғазна бўлими ҳудуди</span> Молия бошқармаси ғазна ижроси бўлими “Тўловни амалга оширувчи” деб номланади учинчи томон хисобланиб, ўртада ушбу шартномани қуйидаги мазмунда туздилар:</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">I.&nbsp;Шартнома мазмуни</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">1.1.&nbsp;“Иш бажарувчи” ўзида тайёрланган маҳсулотни “Буюртмачи”га ҳақини тўлагандан сўнг етказиб беради.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">1.2.&nbsp;“Буюртмачи” эса ўз навбатида маҳсулотни амалдаги қоидалар бўйича “Иш бажарувчи” дан қабул қилиб олади ва керакли ҳужжатларни “Тўловни амалга оширувчи”га тақдим қилади.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">II.&nbsp;Шартноманинг умумий қиймати ва хисоб-китоб қилиш тартиби</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">2.1.&nbsp;“Иш бажарувчи” умумий қиймати <span class=\"structures structure-17\" style=\"\">Шартнома умумий қиймати</span> бўлган қуйидаги миқдордаги кислород маҳсулоти билан йил давомида таъминлаб боришни ўз зиммасига олади:</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Етказиб бериладиган маҳсулот номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Ўлчов бирлиги (метр куб)</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Нархи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Суммаси</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Йиллик пул миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Изох</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 35.83379501385px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 115.94459833795px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.512465373961px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.578947368421px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">2.2.&nbsp;“Тўловни амалга оширувчи” “Иш бажарувчи” томонидан тақдим этилган кислород маҳсулоти учун қонунда белгиланган тартибдаги тўловни амалга ошириш мажбуриятини олади.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">III. Томонларнинг хуқуқлари ва мажбуриятлари</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">3.1.&nbsp;“Иш бажарувчи” нинг хуқуқ ва мажбуриятлари:</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Кислород етказиб беришни “Буюртмачи” билан келишилган ҳолда амалга оширади.</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Маҳсулот етказиб беришни шартномада белгиланган тартибда ва муддатда амалга оширишни ўз зиммасига олади.</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">“Буюртмачи” нинг хуқуқ ва мажбуриятлари:</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">“Иш бажарувчи”га олинадиган маҳсулот учун аввалдан <span class=\"structures structure-18\" style=\"\">Аввалдан тўланидиган аванс фоизи</span>%<span class=\"leading\"></span>миқдорида аванс тўлайди.</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Олинган маҳсулотнинг қолган пулини бир ойлик муддат ичида тўлаб бериш кафолатини беради.</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Маҳсулотни ўз вақтида қабул қилиб олади.</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Кислород маҳсулотини махсус жиҳозланган транспорт воситаларида ташиш ва хавфсизлик техникаси қонун-қоидаларини тўла таъминлашни ўз зиммасига олади.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">IV. Томонларнинг жавобгарлиги</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">4.1.&nbsp;Томонлар ушбу шартнома билан ўзларига юклатилган мажбуриятларни бажармасалар ёки бажаришни кечиктирсалар, ҳар бир кун учун шартномани умумий қийматининг <span class=\"structures structure-19\" style=\"\">Пеня фоизи</span> фоизи миқдорида пеня (боқимандалик) хамда мажбуриятларини бажармаганликлари учун <span class=\"structures structure-20\" style=\"\">Мажбуриятларни бажармаганлик учун жарима миқдори</span> %<span class=\"leading\"></span>миқдорида жарима тўлайди, лекин пенянинг миқдори шартномани умумий қийматининг <span class=\"structures structure-21\" style=\"\">Пеня максимал фоизи (миқдори, шартнома суммасидан)</span> <span class=\"leading\"></span>фоизидан ортиб кетмаслиги шарт.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">4.2.&nbsp;Мазкур шартнома имзолашга тайёрлаш жараёнида Ўзбекистон Республикаси «Хўжалик юритувчи субъектлар фаолиятининг шартномавий хуқуқий базаси тўғрисида»ги қонун талабларига риоя қилиши шарт.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">4.3. Неустойка (жарима, пеня) тўлаганлигидан қатъи назар, шартнома мажбуриятларини бузган тараф иккинчи тарафга ана шу зарар оқибатида ўзи етказган зарар қисмини ҳам қоплайди.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">Етказилган зарарларга шартнома мажбуриятлари бажарилмаганлиги ёки лозим даражада бажарилмаганлиги, мол-мулк йўқолиши ёки шикастланиши муносабати билан тараф қилган ёки қилиши лозим бўлган харажатлар, шунингдек агар иккинчи тараф шартнома мажбуриятларини бажарганида тараф олиши мумкин бўлган, лекин ололмай қолган даромадлар киради.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">V. Форс-мажор холатлари</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">5.1.&nbsp;Шартнома муддати давомида форс-мажор ҳолатлари, яъни фавқулодда вазият холатлари, табиий офатлар, жамоа тартибсизликлари ва хоказолар юз берган ҳолатларда шартнома бўйича ўз мажбуриятларини соқит қилинади.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">5.2.&nbsp;Юзага келган форс-мажор холатлари бўйича томонлар бир-бирларини зудлик билан хабардор қилишлари шарт.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">VI. Низоларни хал қилиш тартиби</span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">6.1.&nbsp;Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлик юзага келган барча келишмовчиликлар тарафлар ўртасида музокара йўли билан хал қилинади.</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">6.2.&nbsp;Агар келишмовчиликларни музокара йўли билан хал қилиб бўлмаса, улар қонун хужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">VII. Шартномага қўшимча ва ўзгартиришлар киритиш тартиби</span></p>\n<p style=\"text-align: justify; text-indent: 56.733333333333px;\">7.1.&nbsp;Ушбу шартномага киритилган барча қўшимча ва ўзгартиришлар факат иккала томондан ёзма равишда имзо қўйилгандан кейингина юридик кучга эга бўлади.</p>\n<p style=\"text-align: justify; text-indent: 56.733333333333px;\">7.2.&nbsp;Шартномани тарафлар ўзаро келишувига асосан Ўзбекистон Республикаси \"Фуқаролик Кодекси\" ва амалдаги қонун хужжатлари меъёрларига биноан келтирилган зарарни тўлаган холда муддатидан илгари бекор қилиш мумкин.</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">VIII. Қўшимча шартлар</span></p>\n<p><span class=\"structures structure-22\" style=\"\">Қўшимча шартлар</span></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">IХ. Томонларнинг реквизитлари:</span></p>\n<p style=\"text-align: center;\"></p>\n<table>\n<tbody><tr>\n<td style=\" width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">“Иш бажарувчи”</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">“Буюртмачи”</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 1=\"\">\n<p style=\"text-align: left;\"><span class=\"structures structure-24\" style=\"\">Иш бажарувчининг номи ва шакли</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 1=\"\">\n<p style=\"text-align: left;\"><span class=\"structures structure-33\" style=\"\">Буюртмачининг номи</span><span class=\"structures structure-33\" style=\"font-style: italic;\"> </span><span class=\"structures structure-33\" style=\"\">ва</span><span class=\"structures structure-33\" style=\"font-style: italic;\"> </span><span class=\"structures structure-33\" style=\"\">шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 2=\"\">\n<p style=\"text-align: left;\">Х/р: <span class=\"structures structure-25\" style=\"\">Иш бажарувчининг ҳисобрақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 2=\"\">\n<p style=\"text-align: left;\">Х/р:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-34\" style=\"\">Буюртмачининг ҳисобрақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 3=\"\">\n<p style=\"text-align: left;\">Банк <span class=\"structures structure-26\" style=\"\">Иш бажарувчининг банк номи</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 3=\"\">\n<p style=\"text-align: left;\">Банк: <span class=\"structures structure-35\" style=\"\">Буюртмачининг банк номи</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 4=\"\">\n<p style=\"text-align: left;\">МФО:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-27\" style=\"\">Иш бажарувчининг банк МФО рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 4=\"\">\n<p style=\"text-align: left;\">МФО:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-36\" style=\"\">Буюртмачининг банк МФО рақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 5=\"\">\n<p style=\"text-align: left;\">ИНН:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-28\" style=\"\">Иш бажарувчининг СТИР рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 5=\"\">\n<p style=\"text-align: left;\">ИНН:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-37\" style=\"\">Буюртмачининг СТИР рақами</span>,</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 6=\"\">\n<p style=\"text-align: left;\">ОКОНХ:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-29\" style=\"\">Иш бажарувчининг <span class=\"leading\"></span>ОКОНХ рақами</span>,</p>\n</td>\n<td style=\" width: 318.1163434903px;\" 6=\"\">\n<p style=\"text-align: left;\">ОКОНХ:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-38\" style=\"\">Буюртмачининг <span class=\"leading\"></span>ОКОНХ рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 7=\"\">\n<p style=\"text-align: left;\">Манзил:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-30\" style=\"\">Иш бажарувчининг юридик манзили</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 7=\"\">\n<p style=\"text-align: left;\">Манзил:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-39\" style=\"\">Буюртмачининг юридик манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 318.1163434903px;\" 8=\"\">\n<p style=\"text-align: left;\">Рахбар:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-31\" style=\"\">Иш бажарувчи раҳбарининг Ф.И.О.</span></p>\n</td>\n<td style=\" width: 318.1163434903px;\" 8=\"\">\n<p style=\"text-align: left;\">Рахбар:<span style=\"color: #ff0000;\"> </span><span class=\"structures structure-40\" style=\"\">Буюртмачи раҳбарининг Ф.И.О.</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p><span style=\"font-weight: bold;\">“Бюджетдан маблағ олувчиларнинг шартномаларини рўйхатдан ўтказиш ва <span class=\"leading\"></span>харажатлари тўловини назорат қилиш бўлими”</span></p>\n<p>&nbsp;</p>\n<p><span class=\"structures structure-41\" style=\"\">Шарномани рўйхатга олувчи бўлимнинг реквизитлари</span></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/15",
+  "title": "Маҳсулот етказиб бериш, ишларни бажариш шартномаси (Бюджет ташкилотлари учун)",
+  "retrieved": "2026-10-14",
+  "id": "15",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Шартнома тузилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Иш бажарувчи корхонанинг номи ва шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Иш бажарувчи корхона раҳбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Буюртмачи корхонанинг номи ва шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Буюртмачи корхона раҳбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Молия ғазна бўлими ҳудуди",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Шартнома умумий қиймати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Аввалдан тўланидиган аванс фоизи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Пеня фоизи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Мажбуриятларни бажармаганлик учун жарима миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Пеня максимал фоизи (миқдори, шартнома суммасидан)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(агар мавжуд бўлса кўрсатилади)",
+      "id": "22",
+      "label": "Қўшимча шартлар",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Иш бажарувчининг номи ва шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Иш бажарувчининг ҳисобрақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Иш бажарувчининг банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Иш бажарувчининг банк МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Иш бажарувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Иш бажарувчининг  ОКОНХ рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Иш бажарувчининг юридик манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Иш бажарувчи раҳбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Буюртмачининг номи ва шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Буюртмачининг ҳисобрақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Буюртмачининг банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Буюртмачининг банк МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Буюртмачининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Буюртмачининг  ОКОНХ рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Буюртмачининг юридик манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Буюртмачи раҳбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Шарномани рўйхатга олувчи бўлимнинг реквизитлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

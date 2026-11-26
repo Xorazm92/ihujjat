@@ -1,0 +1,1069 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "КАФИЛЛИК ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "(Жисмоний шахсларнинг кредит шартномаси юзасидан)",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"margin-bottom: 0pt; text-indent: 1.8px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 2.0666666666667px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "{{6}} банки (кейинги ўринларда – «Банк») ўз вакили – {{7}} асосида иш олиб борувчи {{8}} бир томондан ва бундан буён матнда «Кафил»деб юритилувчи фуқаро {{15}} рўйхатдан ўтган манзили: {{16}},иккинчи томондан, ҳамда бундан буён матнда «Қарздор» деб юритилувчи фуқаро {{24}} рўйхатдан ўтган манзили: {{25}} истиқомат қилувчи учинчи томондан қуйидагилар ҳақида ушбу шартномани имзоладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Шартнома мазмуни",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1 Ушбу шартномага мувофиқ Кафил, Кредитор ва Карздор ўртасида тузилган истеъмол кредити шартномаси бўйича қарздорнинг барча мажбуриятлари, яъни хозирда мавжуд бўлган ва кейинчалик келажакда вужудга келиши мумкин бўлган мажбуриятларининг бажарилиши юзасидан кредитор олдида тўлиқ жавоб бериш мажбуриятини ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. Кафиллик билан таъминланган мажбурият",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.1. Ушбу шартнома бўйича кафиллик билан таъминланган мажбуриятлар асоси бўлиб, Кредитор ва Карздор ўртасида {{33}} санасида қуйидаги шартлар асосида тузилган {{34}} -сонли кредити шартномаси хисобланади;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2 Кредит суммаси: {{35}} сўм.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3 Кредитдан фойдаланиш муддати: {{36}} ой муддатга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4 Кредит бўйича асосий қарзни кайтариш муддати ушбу шартноманинг иловаси ва ажралмас қисми бўлган қайтариш жадвали асосида.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5 Кредит суммасининг сўнги қайтариш санаси: {{37}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6 Кредит бўйича фоиз ставкаси: йиллик {{38}} фоиз.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "2.7 Кафиллик суммаси {{39}} сўм.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.7 Кредитнинг мақсади ва объекти: кредит картага.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.8 Кафил Кредитор олдида Қарздор билан баравар ҳажмда, солидар тартибда жавоб беради, шу жумладан кредит ва унга хисобланган фоизларни тўлайди, қарзни ундириб олиш буйича суд чиқимларини ва қарздор томонидан мажбуриятлар бажарилмаганлиги ёки лозим даражада бажарилмаганлиги туфайли Кредитор кўрган бошқа зарарларни тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. Кафилнинг мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1 Кафиллик билан таъминланган мажбуриятлар қарздор томонидан бажарилмаганда ёки лозим даражада бажарилмаганда, Кредиторнинг талабига асосан Кафил кредит тўловларни, кредит буйича хисобланган фоизларни ва бошқа тўловларни Кредит шартномасидаги қарздорнинг мажбуриятлари билан белгиланган муддат ва миқдорда тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2 Кредиторнинг талабига кўра Кафил узининг иш жойи (асосий ёки ўриндошлик асосидаги)дан ойлик иш ҳақлари тўғрисидаги маълумотномани тақдим этишади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3 Иш жойи ёки яшаш жойи ўзгарганда, Кафил бу хақда 10 кунлик муддат ичида Кредиторга хабар бериши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{40}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. Кредиторнинг мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1 Кафил қарздорнинг кредитор олдидаги мажбуриятларини бажарганда, Кредитор қарздорга бўлган талабларини тасдиқловчи хамма хужжатларини хамда ушбу талабларни таъминлайдиган хуқуқни кафилга топшириш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{41}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. Шартномани бажариш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1 Карздор кредит шартномаси буйича олган ўз мажбуриятларини бажармаган такдирда, Кафил Кредиторга фоизларни тўлаш хамда асосий қарзни кайтариш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2 Кредит шартномаси бўйича қарздорнинг мажбуриятларини бажарган Кафилга Кредиторнинг ушбу мажбурият бўйича хуқуқлари Кафил Кредиторнинг талабларини қанча хажмда қаноатлантирган бўлса, шунча хажмда ўтади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. Шартнома бўйича жавобгарлик",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1 Тарафлар мазкур шартнома бўйича ўз зиммаларига олган мажбуриятлари бўйича амалдаги қонун хужжатлари талаблари доирасида жавобгардирлар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2 Кафил кайтариш муддати келган тўловларни амалга ошириш тўғрисида ёзма ёки оғзаки равишда огохлантирилгач, белгиланган муддат давомида ўз мажбуриятларини бажармаса, тўлов кечиктирилган хар бир кун учун кечиктирилган суммасининг шартномада белгиланган фоизнинг 1.2 баравари миқдорида Кредиторга пеня тулайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Банк хуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3 Қарздор ва унга кафил бўлаётган жисмоний шахсларнинг даромад манбаларига нисбатан шубҳа уйғонганида ёки кредитни кайтарилишда муаммога дуч келганида банк ходимларини қарздор ва унга кафил бўлган жисмоний шахсларнинг иш жойларига бориб уларнинг иш жойидан тасдиқланган ҳолда маълумотнома олади ва белгиланган муддатларда мониторинг ўтказади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.4 Агар карздор мажбуриятини бажармаса, банк кафилдан ушбу қарздорни мажбуриятларини тўлик қоплаб беришни талаб килишга хақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.5 Агар кафил қарздорни мажбуриятларини қоплаб бермаган тақдирда банк кафилдан ушбу мажбуриятларни қонунчиликда белгиланган тартибда ундириб олишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. Бошка шартлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1 Мазкур шартномага қўшимча ва ўзгартиришлар киритиш тарафларнинг розилиги аcосида қўшимча Келишув битими тузиш йўли билан амалга оширилади. Шу билан Кафил Кредит шартномаси шартларига ўзгартириш ва кўшимчалар киритишга олдиндан ўз розилигини беради ва қарздорнинг Кредит шартномасига киритиладиган мазкур ўзгартириш ва қўшимчалар юзасидан вужудга келадиган мажбуриятлари бўйича тўлиқ жавоб бериш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2 Мазкур шартномада кўрсатиб ўтилмаган холатларда, тарафлар Ўзбекистон Республикасининг амалдаги фуқаролик қонунчилигига асосланади (риоя килади)лар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.3 Мазкур шартнома тарафлар имзолаганидан сўнг кучга киради ва тарафлар мажбуриятларини тўлик бажаргунга қадар амал килади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.4 Ушбу шартнома бир хил юридик кучга эга бўлган уч нусхада тузилиб томонларининг хар бирига бир нусхадан берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. Форс-мажор ҳолатлар",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.1. Агарда енгиб бўлмас куч билан боғлиқ вазиятлар (форс-мажор), масалан: сув тошқини, ёнғин, зилзила, эпидемия, ҳарбий можаролар, томонлар тарафидан мазкур шартнома шартларини бажаришига таъсир кўрсатувчи ҳукумат ёки маҳаллий давлат ҳокимияти органлари томонидан қабул қилинган фармойиш, буйруқ ёки бошқа мажбурий қарорлар, ҳукуматнинг норматив-ҳуқуқий ҳужжатлар ва бошқалар юзага келиш ҳоллари бевосита ёки билвосита намоён бўлган тақдирда, шартнома шартларини бажариш ушбу ҳолат тугаш муддатигача узайтирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.2. Форс-мажор ҳолати мавжуд бўлган томон уч кун ичида бошқа томонларни форс-мажор ҳолатининг бошланиш ва тугаш муддатларини кўрсатган ҳолда ёзма равишда огоҳлантириши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "9. Низоларни ҳал этиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "9.1. Томонлар мазкур шартномани бажариш вақтида юзага келган келишмовчилик ёки низоларни музокара йўли билан ҳал этадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.2. Шартнома юзасидан низолар музокаралар йўли билан ҳал этилмаса, улар Ўзбекистон Республикаси қонунчилигига асосан суд тартибида ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.3. Мазкур шартномада кўзда тутилмаган, у билан боғлиқ бўлган барча муносабатлар Ўзбекистон Республикаси амалдаги қонунчилиги билан тартибга солинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.4. Ўзаро келишув имконияти бўлмаганда, ҳуқуқи бузилган тараф юборган талабнома ёки огоҳлантириш хатига иккинчи тараф мазкур ҳужжатларда кўрсатилган муддат ичида жавоб бериши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.5. Талабнома ёки огоҳлантириш хати тарафга шахсан топширилиши, электрон почта манзилига ёки почта алоқа хизмати орқали юборилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.6. Мазкур шартнома томонлар имзолаган кунлан бошлаб {{42}}га қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "10. Томонларнинг манзиллари, имзолари",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Кафил</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарздор</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредит берувчи банкнинг номи, ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Кафил бўлувчи шахснинг Ф.И.О.си </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Қарздор шахснинг Ф.И.О.си </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг яшаш (рўхатдан ўтган) манзили </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг яшаш (рўхатдан ўтган) манзили </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафил бўлувчи шахснинг туғилган йили</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда туғилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздор шахснинг туғилган йили</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда туғилган</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Паспорт серия: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг паспорт серияси ва рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Паспорт серия: </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг паспорт серияси ва рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 5=\"\">\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">МФО</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг МФО рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилга паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда берилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорга паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда берилган</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-size: 14pt;\">Банкнинг алоқа рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилга паспорт берилган ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ИИБ томонидан берилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорга паспорт берилган ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ИИБ томонидан берилган </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 7=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг СТИР рақами </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 7=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 8=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-size: 14pt;\">Кафилнинг алоқа учун рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 8=\"\">\n<p class=\"a4\" style=\" text-align: justify; margin-bottom: 0pt;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-31\" style=\"font-size: 14pt;\">Қарздорнинг алоқа учун рақами</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 102.58171745152px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span class=\"structures structure-8\" style=\"font-size: 14pt;\">Банкнинг раҳбари лавозими ва Ф.И.О.си</span><span style=\"font-size: 14pt;\"> <span class=\"leading\"></span></span></p>\n</td>\n<td style=\"border: 0; width: 105.70637119114px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-size: 14pt;\">____________</span></p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span class=\"structures structure-15\" style=\"font-size: 14pt;\"> Кафил бўлувчи шахснинг Ф.И.О.си </span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt;\">___________</span></p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-24\" style=\"font-size: 14pt;\"> Қарздор шахснинг Ф.И.О.си </span><span style=\"font-size: 14pt;\">___________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 102.58171745152px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 105.70637119114px;\" 10=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-size: 14pt; font-style: italic;\">М.Ў</span></p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Кафил"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Қарздор"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{6}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{15}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{24}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{9}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{16}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{25}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{10}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{17}} йилда туғилган"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{26}} йилда туғилган"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Паспорт серия: {{18}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Паспорт серия: {{27}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "МФО:{{12}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{19}} йилда берилган"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{28}} йилда берилган"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{13}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{20}} ИИБ томонидан берилган"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "{{29}} ИИБ томонидан берилган"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{30}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{22}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{31}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "____________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{15}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "___________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{24}}___________"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "М.Ў"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Кредит берувчи банкнинг номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Банк вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг раҳбари лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Банкнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Банкнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Банкнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Банкнинг алоқа рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Кафил бўлувчи шахснинг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Кафилнинг яшаш (рўхатдан ўтган) манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Кафил бўлувчи шахснинг туғилган йили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Кафилнинг паспорт серияси ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Кафилга паспорт берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Кафилга паспорт берилган ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Кафилнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Кафилнинг алоқа учун рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Қарздор шахснинг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Қарздорнинг яшаш (рўхатдан ўтган) манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Қарздор шахснинг туғилган йили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Қарздорнинг паспорт серияси ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Қарздорга паспорт берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Қарздорга паспорт берилган ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Қарздорнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Қарздорнинг алоқа учун рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Кредитор ва қарздор ўртасида тузилган шартноманинг санаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Кредит шартномасининг рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Кредитор ва қарздор ўртасида тузилган кредит шартнома суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Мазкур бандга кредит неча ойга берилганлиги кўрсатилади",
+      "id": "36",
+      "label": "Қарздорнинг кредитдан фойдаланиш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Қарздор томонидан кредит суммасини қайтаришнинг сўнгги санаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Кредит бўйича йиллик фоиз ставкаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Каффиллик суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Кафилнинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Кредиторнинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "42",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "КАФИЛЛИК ШАРТНОМАСИ\n(Жисмоний шахсларнинг кредит шартномаси юзасидан)\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \n{{6}} банки (кейинги ўринларда – «Банк») ўз вакили – {{7}} асосида иш олиб борувчи {{8}} бир томондан ва бундан буён матнда «Кафил»деб юритилувчи фуқаро {{15}} рўйхатдан ўтган манзили: {{16}},иккинчи томондан, ҳамда бундан буён матнда «Қарздор» деб юритилувчи фуқаро {{24}} рўйхатдан ўтган манзили: {{25}} истиқомат қилувчи учинчи томондан қуйидагилар ҳақида ушбу шартномани имзоладилар.\n \n\nШартнома мазмуни\n \n1.1 Ушбу шартномага мувофиқ Кафил, Кредитор ва Карздор ўртасида тузилган истеъмол кредити шартномаси бўйича қарздорнинг барча мажбуриятлари, яъни хозирда мавжуд бўлган ва кейинчалик келажакда вужудга келиши мумкин бўлган мажбуриятларининг бажарилиши юзасидан кредитор олдида тўлиқ жавоб бериш мажбуриятини ўз зиммасига олади:\n \n2. Кафиллик билан таъминланган мажбурият\n \n2.1. Ушбу шартнома бўйича кафиллик билан таъминланган мажбуриятлар асоси бўлиб, Кредитор ва Карздор ўртасида {{33}} санасида қуйидаги шартлар асосида тузилган {{34}} -сонли кредити шартномаси хисобланади;\n2.2 Кредит суммаси: {{35}} сўм.\n2.3 Кредитдан фойдаланиш муддати: {{36}} ой муддатга.\n2.4 Кредит бўйича асосий қарзни кайтариш муддати ушбу шартноманинг иловаси ва ажралмас қисми бўлган қайтариш жадвали асосида.\n2.5 Кредит суммасининг сўнги қайтариш санаси: {{37}}\n2.6 Кредит бўйича фоиз ставкаси: йиллик {{38}} фоиз.\n2.7 Кафиллик суммаси {{39}} сўм.\n2.7 Кредитнинг мақсади ва объекти: кредит картага.\n2.8 Кафил Кредитор олдида Қарздор билан баравар ҳажмда, солидар тартибда жавоб беради, шу жумладан кредит ва унга хисобланган фоизларни тўлайди, қарзни ундириб олиш буйича суд чиқимларини ва қарздор томонидан мажбуриятлар бажарилмаганлиги ёки лозим даражада бажарилмаганлиги туфайли Кредитор кўрган бошқа зарарларни тўлайди.\n \n3. Кафилнинг мажбуриятлари\n \n3.1 Кафиллик билан таъминланган мажбуриятлар қарздор томонидан бажарилмаганда ёки лозим даражада бажарилмаганда, Кредиторнинг талабига асосан Кафил кредит тўловларни, кредит буйича хисобланган фоизларни ва бошқа тўловларни Кредит шартномасидаги қарздорнинг мажбуриятлари билан белгиланган муддат ва миқдорда тўлаш мажбуриятини олади.\n3.2 Кредиторнинг талабига кўра Кафил узининг иш жойи (асосий ёки ўриндошлик асосидаги)дан ойлик иш ҳақлари тўғрисидаги маълумотномани тақдим этишади.\n3.3 Иш жойи ёки яшаш жойи ўзгарганда, Кафил бу хақда 10 кунлик муддат ичида Кредиторга хабар бериши лозим.\n{{40}}\n \n4. Кредиторнинг мажбуриятлари\n \n4.1 Кафил қарздорнинг кредитор олдидаги мажбуриятларини бажарганда, Кредитор қарздорга бўлган талабларини тасдиқловчи хамма хужжатларини хамда ушбу талабларни таъминлайдиган хуқуқни кафилга топшириш мажбуриятини олади.\n{{41}}\n \n5. Шартномани бажариш тартиби\n \n5.1 Карздор кредит шартномаси буйича олган ўз мажбуриятларини бажармаган такдирда, Кафил Кредиторга фоизларни тўлаш хамда асосий қарзни кайтариш мажбуриятини олади.\n5.2 Кредит шартномаси бўйича қарздорнинг мажбуриятларини бажарган Кафилга Кредиторнинг ушбу мажбурият бўйича хуқуқлари Кафил Кредиторнинг талабларини қанча хажмда қаноатлантирган бўлса, шунча хажмда ўтади.\n \n6. Шартнома бўйича жавобгарлик\n \n6.1 Тарафлар мазкур шартнома бўйича ўз зиммаларига олган мажбуриятлари бўйича амалдаги қонун хужжатлари талаблари доирасида жавобгардирлар.\n6.2 Кафил кайтариш муддати келган тўловларни амалга ошириш тўғрисида ёзма ёки оғзаки равишда огохлантирилгач, белгиланган муддат давомида ўз мажбуриятларини бажармаса, тўлов кечиктирилган хар бир кун учун кечиктирилган суммасининг шартномада белгиланган фоизнинг 1.2 баравари миқдорида Кредиторга пеня тулайди. \nБанк хуқуқлари:\n6.3 Қарздор ва унга кафил бўлаётган жисмоний шахсларнинг даромад манбаларига нисбатан шубҳа уйғонганида ёки кредитни кайтарилишда муаммога дуч келганида банк ходимларини қарздор ва унга кафил бўлган жисмоний шахсларнинг иш жойларига бориб уларнинг иш жойидан тасдиқланган ҳолда маълумотнома олади ва белгиланган муддатларда мониторинг ўтказади.\n6.4 Агар карздор мажбуриятини бажармаса, банк кафилдан ушбу қарздорни мажбуриятларини тўлик қоплаб беришни талаб килишга хақли.\n6.5 Агар кафил қарздорни мажбуриятларини қоплаб бермаган тақдирда банк кафилдан ушбу мажбуриятларни қонунчиликда белгиланган тартибда ундириб олишга ҳақли.\n7. Бошка шартлари\n \n7.1 Мазкур шартномага қўшимча ва ўзгартиришлар киритиш тарафларнинг розилиги аcосида қўшимча Келишув битими тузиш йўли билан амалга оширилади. Шу билан Кафил Кредит шартномаси шартларига ўзгартириш ва кўшимчалар киритишга олдиндан ўз розилигини беради ва қарздорнинг Кредит шартномасига киритиладиган мазкур ўзгартириш ва қўшимчалар юзасидан вужудга келадиган мажбуриятлари бўйича тўлиқ жавоб бериш мажбуриятини олади.\n7.2 Мазкур шартномада кўрсатиб ўтилмаган холатларда, тарафлар Ўзбекистон Республикасининг амалдаги фуқаролик қонунчилигига асосланади (риоя килади)лар.\n7.3 Мазкур шартнома тарафлар имзолаганидан сўнг кучга киради ва тарафлар мажбуриятларини тўлик бажаргунга қадар амал килади.\n7.4 Ушбу шартнома бир хил юридик кучга эга бўлган уч нусхада тузилиб томонларининг хар бирига бир нусхадан берилади.\n \n8. Форс-мажор ҳолатлар\n \n8.1. Агарда енгиб бўлмас куч билан боғлиқ вазиятлар (форс-мажор), масалан: сув тошқини, ёнғин, зилзила, эпидемия, ҳарбий можаролар, томонлар тарафидан мазкур шартнома шартларини бажаришига таъсир кўрсатувчи ҳукумат ёки маҳаллий давлат ҳокимияти органлари томонидан қабул қилинган фармойиш, буйруқ ёки бошқа мажбурий қарорлар, ҳукуматнинг норматив-ҳуқуқий ҳужжатлар ва бошқалар юзага келиш ҳоллари бевосита ёки билвосита намоён бўлган тақдирда, шартнома шартларини бажариш ушбу ҳолат тугаш муддатигача узайтирилади.\n8.2. Форс-мажор ҳолати мавжуд бўлган томон уч кун ичида бошқа томонларни форс-мажор ҳолатининг бошланиш ва тугаш муддатларини кўрсатган ҳолда ёзма равишда огоҳлантириши лозим.\n\n9. Низоларни ҳал этиш тартиби\n9.1. Томонлар мазкур шартномани бажариш вақтида юзага келган келишмовчилик ёки низоларни музокара йўли билан ҳал этадилар. \n9.2. Шартнома юзасидан низолар музокаралар йўли билан ҳал этилмаса, улар Ўзбекистон Республикаси қонунчилигига асосан суд тартибида ҳал этилади.\n9.3. Мазкур шартномада кўзда тутилмаган, у билан боғлиқ бўлган барча муносабатлар Ўзбекистон Республикаси амалдаги қонунчилиги билан тартибга солинади.\n9.4. Ўзаро келишув имконияти бўлмаганда, ҳуқуқи бузилган тараф юборган талабнома ёки огоҳлантириш хатига иккинчи тараф мазкур ҳужжатларда кўрсатилган муддат ичида жавоб бериши лозим.\n9.5. Талабнома ёки огоҳлантириш хати тарафга шахсан топширилиши, электрон почта манзилига ёки почта алоқа хизмати орқали юборилиши мумкин.\n9.6. Мазкур шартнома томонлар имзолаган кунлан бошлаб {{42}}га қадар амал қилади.\n \n \n10. Томонларнинг манзиллари, имзолари\n \n\n\n\nБанк\n\n\nКафил\n\n\nҚарздор\n\n\n\n\n {{6}}\n\n\n {{15}}\n\n\n{{24}}\n\n\n\n\nМанзил: {{9}}\n\n\nМанзил: {{16}}\n\n\nМанзил: {{25}}\n\n\n\n\nҲ/Р: {{10}}\n\n\n{{17}} йилда туғилган\n\n\n{{26}} йилда туғилган\n\n\n\n\nСТИР: {{11}}\n\n\nПаспорт серия: {{18}}\n\n\nПаспорт серия: {{27}}\n\n\n\n\n\nМФО:{{12}}\n\n\n{{19}} йилда берилган\n\n\n{{28}} йилда берилган\n\n\n\n\nТелефон: {{13}}\n \n\n\n{{20}} ИИБ томонидан берилган\n\n\n{{29}} ИИБ томонидан берилган \n\n\n\n\n \n\n\nСТИР: {{21}}\n\n\nСТИР: {{30}}\n\n\n\n\n \n\n\nТелефон: {{22}}\n\n\nТелефон: {{31}}\n \n\n\n\n\n{{8}} \n\n\n____________\n\n\n{{15}}\n \n\n\n___________\n\n\n{{24}}___________\n\n\n\n\n \n\n\nМ.Ў",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">КАФИЛЛИК ШАРТНОМАСИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">(Жисмоний шахсларнинг кредит шартномаси юзасидан)</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"margin-bottom: 0pt; text-indent: 1.8px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 2.0666666666667px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредит берувчи банкнинг номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> банки (кейинги ўринларда – «Банк») ўз вакили – </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> асосида иш олиб борувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг раҳбари лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> бир томондан ва бундан буён матнда «</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Кафил</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">»<span class=\"leading\"></span>деб юритилувчи фуқаро </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Кафил бўлувчи шахснинг Ф.И.О.си </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> рўйхатдан ўтган манзили: </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг яшаш (рўхатдан ўтган) манзили </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">,<span class=\"leading\"></span>иккинчи томондан, ҳамда бундан буён матнда </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">«Қарздор»</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> деб юритилувчи фуқаро </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Қарздор шахснинг Ф.И.О.си </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> рўйхатдан ўтган манзили: </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг яшаш (рўхатдан ўтган) манзили </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> истиқомат қилувчи учинчи томондан қуйидагилар ҳақида ушбу шартномани имзоладилар.</span></p>\n<p>&nbsp;</p>\n\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-size: 14pt; font-weight: bold;\">Шартнома мазмуни</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1.1 Ушбу шартномага мувофиқ Кафил, Кредитор ва Карздор ўртасида тузилган истеъмол кредити шартномаси бўйича қарздорнинг барча мажбуриятлари, яъни хозирда мавжуд бўлган ва кейинчалик келажакда вужудга келиши мумкин бўлган мажбуриятларининг бажарилиши юзасидан кредитор олдида тўлиқ жавоб бериш мажбуриятини ўз зиммасига олади:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">2. Кафиллик билан таъминланган мажбурият</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1. Ушбу шартнома бўйича кафиллик билан таъминланган мажбуриятлар асоси бўлиб, Кредитор ва Карздор ўртасида </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредитор ва қарздор ўртасида тузилган шартноманинг санаси </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">санасида қуйидаги шартлар асосида тузилган </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредит шартномасининг рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> -сонли кредити шартномаси хисобланади;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2 Кредит суммаси: </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредитор ва қарздор ўртасида тузилган кредит шартнома суммаси</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> сўм.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.3 Кредитдан фойдаланиш муддати: </span><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг кредитдан фойдаланиш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ой муддатга.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.4 Кредит бўйича асосий қарзни кайтариш муддати ушбу шартноманинг иловаси ва ажралмас қисми бўлган қайтариш жадвали асосида.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.5 Кредит суммасининг сўнги қайтариш санаси: </span><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздор томонидан кредит суммасини қайтаришнинг сўнгги санаси</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.6 Кредит бўйича фоиз ставкаси: йиллик </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредит бўйича йиллик фоиз ставкаси </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> фоиз.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.7 </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Кафиллик </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">суммаси </span><span class=\"structures structure-39\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Каффиллик суммаси</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">сўм</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.7 Кредитнинг мақсади ва объекти: кредит картага.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.8 Кафил Кредитор олдида Қарздор билан баравар ҳажмда, солидар тартибда жавоб беради, шу жумладан кредит ва унга хисобланган фоизларни тўлайди, қарзни ундириб олиш буйича суд чиқимларини ва қарздор томонидан мажбуриятлар бажарилмаганлиги ёки лозим даражада бажарилмаганлиги туфайли Кредитор кўрган бошқа зарарларни тўлайди.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">3. Кафилнинг мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.1 Кафиллик билан таъминланган мажбуриятлар қарздор томонидан бажарилмаганда ёки лозим даражада бажарилмаганда, Кредиторнинг талабига асосан Кафил кредит тўловларни, кредит буйича хисобланган фоизларни ва бошқа тўловларни Кредит шартномасидаги қарздорнинг мажбуриятлари билан белгиланган муддат ва миқдорда тўлаш мажбуриятини олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.2 Кредиторнинг талабига кўра Кафил узининг иш жойи (асосий ёки ўриндошлик асосидаги)дан ойлик иш ҳақлари тўғрисидаги маълумотномани тақдим этишади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3.3 Иш жойи ёки яшаш жойи ўзгарганда, Кафил бу хақда 10 кунлик муддат ичида Кредиторга хабар бериши лозим.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-40\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг бошқа мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">4. Кредиторнинг мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">4.1 Кафил қарздорнинг кредитор олдидаги мажбуриятларини бажарганда, Кредитор қарздорга бўлган талабларини тасдиқловчи хамма хужжатларини хамда ушбу талабларни таъминлайдиган хуқуқни кафилга топшириш мажбуриятини олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-41\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредиторнинг бошқа мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">5. Шартномани бажариш тартиби</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.1 Карздор кредит шартномаси буйича олган ўз мажбуриятларини бажармаган такдирда, Кафил Кредиторга фоизларни тўлаш хамда асосий қарзни кайтариш мажбуриятини олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.2 Кредит шартномаси бўйича қарздорнинг мажбуриятларини бажарган Кафилга Кредиторнинг ушбу мажбурият бўйича хуқуқлари Кафил Кредиторнинг талабларини қанча хажмда қаноатлантирган бўлса, шунча хажмда ўтади.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">6. Шартнома бўйича жавобгарлик</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.1 Тарафлар мазкур шартнома бўйича ўз зиммаларига олган мажбуриятлари бўйича амалдаги қонун хужжатлари талаблари доирасида жавобгардирлар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.2 Кафил кайтариш муддати келган тўловларни амалга ошириш тўғрисида ёзма ёки оғзаки равишда огохлантирилгач, белгиланган муддат давомида ўз мажбуриятларини бажармаса, тўлов кечиктирилган хар бир кун учун кечиктирилган суммасининг шартномада белгиланган фоизнинг 1.2 баравари миқдорида Кредиторга пеня тулайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк хуқуқлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.3 Қарздор ва унга кафил бўлаётган жисмоний шахсларнинг даромад манбаларига нисбатан шубҳа уйғонганида ёки кредитни кайтарилишда муаммога дуч келганида банк ходимларини қарздор ва унга кафил бўлган жисмоний шахсларнинг иш жойларига бориб уларнинг иш жойидан тасдиқланган ҳолда маълумотнома олади ва белгиланган муддатларда мониторинг ўтказади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.4 Агар карздор мажбуриятини бажармаса, банк кафилдан ушбу қарздорни мажбуриятларини тўлик қоплаб беришни талаб килишга хақли.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.5 Агар кафил қарздорни мажбуриятларини қоплаб бермаган тақдирда банк кафилдан ушбу мажбуриятларни қонунчиликда белгиланган тартибда ундириб олишга ҳақли.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">7. Бошка шартлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.1 Мазкур шартномага қўшимча ва ўзгартиришлар киритиш тарафларнинг розилиги аcосида қўшимча Келишув битими тузиш йўли билан амалга оширилади. Шу билан Кафил Кредит шартномаси шартларига ўзгартириш ва кўшимчалар киритишга олдиндан ўз розилигини беради ва қарздорнинг Кредит шартномасига киритиладиган мазкур ўзгартириш ва қўшимчалар юзасидан вужудга келадиган мажбуриятлари бўйича тўлиқ жавоб бериш мажбуриятини олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.2 Мазкур шартномада кўрсатиб ўтилмаган холатларда, тарафлар Ўзбекистон Республикасининг амалдаги фуқаролик қонунчилигига асосланади (риоя килади)лар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.3 Мазкур шартнома тарафлар имзолаганидан сўнг кучга киради ва тарафлар мажбуриятларини тўлик бажаргунга қадар амал килади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.4 Ушбу шартнома бир хил юридик кучга эга бўлган уч нусхада тузилиб томонларининг хар бирига бир нусхадан берилади.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">8. Форс-мажор ҳолатлар</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.1. Агарда енгиб бўлмас куч билан боғлиқ вазиятлар (форс-мажор), масалан: сув тошқини, ёнғин, зилзила, эпидемия, ҳарбий можаролар, томонлар тарафидан мазкур шартнома шартларини бажаришига таъсир кўрсатувчи ҳукумат ёки маҳаллий давлат ҳокимияти органлари томонидан қабул қилинган фармойиш, буйруқ ёки бошқа мажбурий қарорлар, ҳукуматнинг норматив-ҳуқуқий ҳужжатлар ва бошқалар юзага келиш ҳоллари бевосита ёки билвосита намоён бўлган тақдирда, шартнома шартларини бажариш ушбу ҳолат тугаш муддатигача узайтирилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.2. Форс-мажор ҳолати мавжуд бўлган томон уч кун ичида бошқа томонларни форс-мажор ҳолатининг бошланиш ва тугаш муддатларини кўрсатган ҳолда ёзма равишда огоҳлантириши лозим.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000; font-weight: bold;\">9. Низоларни ҳал этиш тартиби</span></p>\n<p class=\"a5\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.1.</span><span style=\"font-size: 14pt; color: #000000; font-weight: bold;\"> </span><span style=\"font-size: 14pt; color: #000000;\">Томонлар мазкур шартномани бажариш вақтида юзага келган келишмовчилик ёки низоларни музокара йўли билан ҳал этадилар. </span></p>\n<p class=\"a5\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.2. Шартнома юзасидан низолар музокаралар йўли билан ҳал этилмаса, улар Ўзбекистон Республикаси қонунчилигига асосан суд тартибида ҳал этилади.</span></p>\n<p class=\"a50\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.3. Мазкур шартномада кўзда тутилмаган, у билан боғлиқ бўлган барча муносабатлар Ўзбекистон Республикаси амалдаги қонунчилиги билан тартибга солинади.</span></p>\n<p class=\"a5\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.4. Ўзаро келишув имконияти бўлмаганда, ҳуқуқи бузилган тараф юборган талабнома ёки огоҳлантириш хатига иккинчи тараф мазкур ҳужжатларда кўрсатилган муддат ичида жавоб бериши лозим.</span></p>\n<p class=\"a5\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.5. Талабнома ёки огоҳлантириш хати тарафга шахсан топширилиши, электрон почта манзилига ёки почта алоқа хизмати орқали юборилиши мумкин.</span></p>\n<p class=\"a5\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; color: #000000;\">9.6. Мазкур шартнома томонлар имзолаган кунлан бошлаб </span><span class=\"structures structure-42\" style=\"font-size: 14pt;\">Шартноманинг амал қилиш муддати тугайдиган сана</span><span style=\"font-size: 14pt;\">га қадар амал қилади.</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">10. Томонларнинг манзиллари, имзолари</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Кафил</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарздор</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кредит берувчи банкнинг номи, ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Кафил бўлувчи шахснинг Ф.И.О.си </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Қарздор шахснинг Ф.И.О.си </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг яшаш (рўхатдан ўтган) манзили </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг яшаш (рўхатдан ўтган) манзили </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафил бўлувчи шахснинг туғилган йили</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда туғилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздор шахснинг туғилган йили</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда туғилган</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Паспорт серия: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг паспорт серияси ва рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Паспорт серия: </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг паспорт серияси ва рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 5=\"\">\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">МФО</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг МФО рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилга паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда берилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорга паспорт берилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> йилда берилган</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-size: 14pt;\">Банкнинг алоқа рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилга паспорт берилган ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ИИБ томонидан берилган</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорга паспорт берилган ҳудуд</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> ИИБ томонидан берилган </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 7=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Кафилнинг СТИР рақами </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 7=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарздорнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 208.28808864266px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 8=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-size: 14pt;\">Кафилнинг алоқа учун рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 206.49307479224px;\" 8=\"\">\n<p class=\"a4\" style=\" text-align: justify; margin-bottom: 0pt;\"><span style=\"font-size: 14pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-31\" style=\"font-size: 14pt;\">Қарздорнинг алоқа учун рақами</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 102.58171745152px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span class=\"structures structure-8\" style=\"font-size: 14pt;\">Банкнинг раҳбари лавозими ва Ф.И.О.си</span><span style=\"font-size: 14pt;\"> <span class=\"leading\"></span></span></p>\n</td>\n<td style=\"border: 0; width: 105.70637119114px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-size: 14pt;\">____________</span></p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span class=\"structures structure-15\" style=\"font-size: 14pt;\"> Кафил бўлувчи шахснинг Ф.И.О.си </span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: justify;\"><span style=\"font-size: 14pt;\">___________</span></p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 9=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-24\" style=\"font-size: 14pt;\"> Қарздор шахснинг Ф.И.О.си </span><span style=\"font-size: 14pt;\">___________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 102.58171745152px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 105.70637119114px;\" 10=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-size: 14pt; font-style: italic;\">М.Ў</span></p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 86.759002770083px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 119.73407202216px;\" 10=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1112",
+  "title": "Кафиллик шартномаси жисмоний шахслар учун",
+  "retrieved": "2026-10-14",
+  "id": "1112",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Кредит берувчи банкнинг номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Банк вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг раҳбари лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Банкнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Банкнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Банкнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Банкнинг алоқа рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Кафил бўлувчи шахснинг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Кафилнинг яшаш (рўхатдан ўтган) манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Кафил бўлувчи шахснинг туғилган йили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Кафилнинг паспорт серияси ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Кафилга паспорт берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Кафилга паспорт берилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Кафилнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Кафилнинг алоқа учун рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Қарздор шахснинг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Қарздорнинг яшаш (рўхатдан ўтган) манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Қарздор шахснинг туғилган йили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Қарздорнинг паспорт серияси ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Қарздорга паспорт берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Қарздорга паспорт берилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Қарздорнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Қарздорнинг алоқа учун рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Кредитор ва қарздор ўртасида тузилган шартноманинг санаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Кредит шартномасининг рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Кредитор ва қарздор ўртасида тузилган кредит шартнома суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Мазкур бандга кредит неча ойга берилганлиги кўрсатилади",
+      "id": "36",
+      "label": "Қарздорнинг кредитдан фойдаланиш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Қарздор томонидан кредит суммасини қайтаришнинг сўнгги санаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Кредит бўйича йиллик фоиз ставкаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Каффиллик суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Кафилнинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Кредиторнинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "42",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

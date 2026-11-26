@@ -1,0 +1,91 @@
+[
+  {
+    "id": "2587",
+    "title": "Озиқ-овқат маҳсулотларининг суд экспертизасини тайинлаш тўғрисида",
+    "source": "https://yurxizmat.uz/uz/document/2587",
+    "questions": 5,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "4"
+    ],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38729,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "2549",
+    "title": "Илтимоснома (Видеоматериаллар экспертизаси тайинлаш тўғрисида",
+    "source": "https://yurxizmat.uz/uz/document/2549",
+    "questions": 6,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38607,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "2546",
+    "title": "Илтимоснома (Дори воситаларининг суд экспертизаси тайинлаш тўғрисида)",
+    "source": "https://yurxizmat.uz/uz/document/2546",
+    "questions": 5,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "4"
+    ],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38644,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "2027",
+    "title": "Мутахассисни рад қилиш тўғрисида илтимоснома",
+    "source": "https://yurxizmat.uz/uz/document/2027",
+    "questions": 10,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38253,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "121",
+    "title": "Доимий яшаш жойи бўйича рўйхатга олиш тўғрисида илтимоснома",
+    "source": "https://yurxizmat.uz/uz/document/121",
+    "questions": 8,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 37357,
+    "visual_check_report": "visual_check.json"
+  }
+]

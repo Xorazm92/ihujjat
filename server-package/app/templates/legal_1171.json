@@ -1,0 +1,914 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ЧАКАНА ОЛДИ-СОТДИ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"\">Шартнома тузилган вақт</span> </p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\">№<span class=\"leading\"></span><span class=\"structures structure-3\" style=\"\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ушбу шартнома келгусида «Сотувчи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}} бир томондан ҳамда келгусида «Сотиб олувчи» деб аталувчи жисмоний шахс {{15}}лар ўртасида қуйидагилар тўғрисида тузилди:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Сотувчи” ўзига тегишли маҳсулотни “Сотиб олувчи”га чакана сотиш ва мулк қилиб топшириш, “Сотиб олувчи” эса ушбу маҳсулотни қабул қилиш ва ҳақини тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Шартнома предмети қуйидаги маҳсулот ҳисобланади:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": true,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 36.432132963989px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 185.01939058172px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Маҳсулотнинг номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 209.61772853186px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Ўлчов бирлиги </span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 93.407202216066px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 85.495844875346px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.91135734072px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Баҳоси</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 36.432132963989px;\" 1=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">1</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 185.01939058172px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-22\" style=\"\">Сотилаётган маҳсулот номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 209.61772853186px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-23\" style=\"\">Сотилаётган маҳсулотнинг ўлчов бирлиги</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 93.407202216066px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"\">Сотилаётган маҳсулотнинг миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 85.495844875346px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-25\" style=\"\">Сотилаётган маҳсулотнинг русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.91135734072px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"\">Сотилаётган маҳсулотнинг баҳоси</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Маҳсулотнинг номи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ўлчов бирлиги"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Миқдори"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Русуми"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Баҳоси"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "1"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{22}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{23}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{24}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{25}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{26}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. Шартноманинг умумий қиймати {{27}} сўмни ташкил этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТЎЛОВ ШАРТЛАРИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Ушбу шартнома бўйича тўлов {{28}} кўринишида шартнома томонлар ўртасида имзоланганидан сўнг {{29}} банк куни ичида тўланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.“Сотувчининг” мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.1. “Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг {{30}} иш кунида маҳсулотни ва унга оид ҳужжатларни «Сотиб олувчи»га топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.2. Маҳсулотни шартнома шартларига жавоб берадиган миқдорда ва сифатда, ташиш жараёнида унинг бузилиши, синиши ёки йўқ бўлиши мумкинлигини истисно қиладиган даражадаги идишда, ўрамда ва белгиланган тартибда жойлаштирилган ҳолда топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.3. Сифати лозим даражада бўлмаган маҳсулот юборилганлиги ҳақида хабарномани олган пайтдан бошлаб {{31}} иш куни ичида сифати лозим даражада бўлмаган маҳсулотни сифатлисига алмаштириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. “Сотиб олувчи”нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.1 Маҳсулот учун мазкур шартномада белгиланган тўловни белгиланган муддатларда амалга ошириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.2. Маҳсулотни {{32}} иш куни муддатида кўздан кечириш. Маҳсулотнинг мазкур шартнома талабларига мос келмаслиги аниқланган тақдирда, шу муддатда “Сотувчи”га аниқланган номувофиқликлар ҳақида маълумотларни акс эттирувчи хабарнома (рекламация) юбориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4.ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Маҳсулотни етказиб бериш муддатлари кечиктириб юборилган, тўлиқ етказиб берилмаган холларда, маҳсулот етказиб берувчи сотиб олувчига кечиктирилган хар бир кун учун мажбурият бажарилмаган қисмининг {{33}} фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси етказиб берилмаган маҳсулот баҳосининг {{34}} фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни маҳсулотни етказиб бериш муддатларини кечиктириб юбориш, тўлиқ етказиб бермаслик оқибатида етказилган зарарни қоплашдан озод этмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Агар етказиб берилган маҳсулот сифати, ассортименти ва нави бўйича стандартлар, техник шартлар, намуналарга (эталонларга) қонун хужжатларида ёки хўжалик шартномасида белгиланган бошқа мажбурий шартларга мос келмаса, сотиб олувчи маҳсулотни қабул қилиш хамда уларнинг ҳақини тўлашни рад этиб, етказиб берувчидан сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот қийматининг {{35}} фоизи миқдорида жарима ундириб олишга, агар маҳсулот ҳақи тўлаб қўйилган бўлса, тўланган суммани белгиланган тартибда қайтаришни талаб қилишга ҳақлидир. Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот етказиб берганлик учун жарима етказиб берувчидан акцептсиз тартибда ундириб олинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига ўтказиб юборилган хар бир кун учун кечиктирилган тўлов суммасининг {{36}} фоизи миқдорида, аммо кечиктирилган тўлов суммасининг {{37}} фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Тарафларнинг жавобгарлик ҳолатлари Ўзбекистон Республикасининг «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисидаги» Қонуни бўйича амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "5. ШАРТНОМАНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ ТАРТИБИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда расмийлаштирилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Шартномани муддатидан олдин бекор қилишга тарафларнинг келишувига мувофиқ ёки Ўзбекистон Республикасини амалдаги қонунчилик ҳужжатларида назарда тутилган асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Ушбу шартнома бўйича ёки у билан боғлиқ холда тарафлар ўртасида келиб чиқадиган барча низолар ёзма талабнома билдириш тартибига риоя қилинган холда хал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Билдирган талабномасига қонунда белгиланган бир ойлик муддат ичида жавоб олмаган ёки талаблари қаноатлантирилмаган тақдирда, ҳуқуқи бузилган деб хисобловчи тараф низони хал килиш учун даъво аризаси билан жавобгар жойлашган ҳудуддаги Фуқаролик судига мурожаат қилишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. БОШҚА ШАРТЛАР.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Шартнома икки нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга деб хисобланади ва тарафларга бир нусхадан берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. Шартнома имзоланган кундан кучга киради ҳамда {{38}}га қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. ТАРАФЛАРНИНГ ЮРИДИК МАНЗИЛЛАРИ ВА РЕКВИЗИТЛАРИ.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 0=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«СОТУВЧИ»</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 0=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«СОТИБ ОЛУВЧИ»</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 1=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 1=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 2=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 2=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 3=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 3=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Паспорт: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берган ИИБ номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> томонидан</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 4=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 4=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берилган сана </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> куни берилган</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 5=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг МФО рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 5=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг паспорт серия ва рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг ОКЭД рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 7=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> ______</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо)</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 7=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> __________ </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "«СОТУВЧИ»"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "«СОТИБ ОЛУВЧИ»"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{15}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{16}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ.Р: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Паспорт: {{17}} томонидан"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{18}} куни берилган"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКЭД: {{13}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{7}} {{8}} ______(имзо)\n \nМуҳр"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{15}} __________ (Имзо)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Сотувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Сотувчи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Сотувчи ташкилотнинг раҳбари Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Сотувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Сотувчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Сотувчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Сотувчи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Сотувчи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Сотиб олувчининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Сотиб олувчининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Сотиб олувчига паспорт берган ИИБ номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Сотиб олувчига паспорт берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Сотиб олувчининг паспорт серия ва рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Сотиб олувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Сотилаётган маҳсулот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Сотилаётган маҳсулотнинг ўлчов бирлиги",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Сотилаётган маҳсулотнинг миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Сотилаётган маҳсулотнинг русуми",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Сотилаётган маҳсулотнинг баҳоси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Шартноманинг умумий қиймати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "id": "28",
+      "label": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Шартнома имзоланганидан кейин тўлов неча банк иш кунида амалга оширилиши лозим",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "“Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг маҳсулот неча иш кунида\nетказиб берилиши лозим.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Сотувчи сифати лозим даражада бўлмаган маҳсулот ҳақида хабарномани олган пайтдан бошлаб неча иш куни ичида сифатлисига алмаштириб беради",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Сотиб олувчи маҳсулотнинг сифатини неча иш куни муддатида кўздан кечириши лозим",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Мазкур бандда маҳсулотларни етказиб бериш муддатлари кечиктириб юборилган, тўлиқ етказиб берилмаганлиги учун ундириладиган пеня миқдори кўрсатилади.",
+      "id": "33",
+      "label": "Етказиб бериш кечиктирилган ёки тўлиқ етказиб берилмаганлиги учун ундириладиган пеня миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу бандда ундириладиган пенянинг умумий суммаси етказиб берилмаган маҳсулотлар қийматининг неча   фоизини ташкил этиши кўрсатилади.",
+      "id": "34",
+      "label": "Ундириладиган пенянинг умумий суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Мазкур бандда сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулотлар етказиб берилганда  ундириладиган жарима миқдори шундай маҳсулотлар қийматининг неча фоизини ташкил этиши кўрсатилади.",
+      "id": "35",
+      "label": "Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулотлар етказиб берилганда  ундириладиган жарима миқдори?",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Мазкур бандда етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига ўтказиб юборилган хар бир кун учун кечиктирилган тўлов суммасининг неча фоизи миқдорида пеня тўлаши кўрсатилади.",
+      "id": "36",
+      "label": "Маҳсулотлар учун тўлов ўз вақтида амалга оширилмаганлиги учун тўланадиган бир кунлик пеня миқдори.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Мазкур бандда етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига тўлаши лозим бўлган пенянинг умумий миқдори кўрсатилади.",
+      "id": "37",
+      "label": "Маҳсулотлар ҳақи ўз вақтида тўланмаганлиги учун ундириладиган пенянинг умумий миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "ЧАКАНА ОЛДИ-СОТДИ ШАРТНОМАСИ\n \n\n\n\n{{2}} \n\n\n№{{3}}\n\n\n{{4}}\n\n\n\n \nУшбу шартнома келгусида «Сотувчи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}} бир томондан ҳамда келгусида «Сотиб олувчи» деб аталувчи жисмоний шахс {{15}}лар ўртасида қуйидагилар тўғрисида тузилди: \n \n1. ШАРТНОМА ПРЕДМЕТИ\n \n\n“Сотувчи” ўзига тегишли маҳсулотни “Сотиб олувчи”га чакана сотиш ва мулк қилиб топшириш, “Сотиб олувчи” эса ушбу маҳсулотни қабул қилиш ва ҳақини тўлаш мажбуриятини олади.\n\nШартнома предмети қуйидаги маҳсулот ҳисобланади:\n \n\n\n\n№\n\n\nМаҳсулотнинг номи\n\n\nЎлчов бирлиги \n\n\nМиқдори\n\n\nРусуми\n\n\nБаҳоси\n\n\n\n\n1\n\n\n{{22}}\n\n\n{{23}}\n\n\n{{24}}\n\n\n{{25}}\n\n\n{{26}}\n\n\n\n \n1.3. Шартноманинг умумий қиймати {{27}} сўмни ташкил этади.\n \n2. ТЎЛОВ ШАРТЛАРИ.\n \n2.1. Ушбу шартнома бўйича тўлов {{28}} кўринишида шартнома томонлар ўртасида имзоланганидан сўнг {{29}} банк куни ичида тўланади.\n \n3. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ.\n \n3.1.“Сотувчининг” мажбуриятлари:\n3.1.1. “Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг {{30}} иш кунида маҳсулотни ва унга оид ҳужжатларни «Сотиб олувчи»га топшириш;\n3.1.2. Маҳсулотни шартнома шартларига жавоб берадиган миқдорда ва сифатда, ташиш жараёнида унинг бузилиши, синиши ёки йўқ бўлиши мумкинлигини истисно қиладиган даражадаги идишда, ўрамда ва белгиланган тартибда жойлаштирилган ҳолда топшириш;\n3.1.3. Сифати лозим даражада бўлмаган маҳсулот юборилганлиги ҳақида хабарномани олган пайтдан бошлаб {{31}} иш куни ичида сифати лозим даражада бўлмаган маҳсулотни сифатлисига алмаштириш;\n3.2. “Сотиб олувчи”нинг мажбуриятлари:\n3.2.1 Маҳсулот учун мазкур шартномада белгиланган тўловни белгиланган муддатларда амалга ошириш;\n3.2.2. Маҳсулотни {{32}} иш куни муддатида кўздан кечириш. Маҳсулотнинг мазкур шартнома талабларига мос келмаслиги аниқланган тақдирда, шу муддатда “Сотувчи”га аниқланган номувофиқликлар ҳақида маълумотларни акс эттирувчи хабарнома (рекламация) юбориш;\n \n4.ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ.\n4.1. Маҳсулотни етказиб бериш муддатлари кечиктириб юборилган, тўлиқ етказиб берилмаган холларда, маҳсулот етказиб берувчи сотиб олувчига кечиктирилган хар бир кун учун мажбурият бажарилмаган қисмининг {{33}} фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси етказиб берилмаган маҳсулот баҳосининг {{34}} фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни маҳсулотни етказиб бериш муддатларини кечиктириб юбориш, тўлиқ етказиб бермаслик оқибатида етказилган зарарни қоплашдан озод этмайди.\n4.2. Агар етказиб берилган маҳсулот сифати, ассортименти ва нави бўйича стандартлар, техник шартлар, намуналарга (эталонларга) қонун хужжатларида ёки хўжалик шартномасида белгиланган бошқа мажбурий шартларга мос келмаса, сотиб олувчи маҳсулотни қабул қилиш хамда уларнинг ҳақини тўлашни рад этиб, етказиб берувчидан сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот қийматининг {{35}} фоизи миқдорида жарима ундириб олишга, агар маҳсулот ҳақи тўлаб қўйилган бўлса, тўланган суммани белгиланган тартибда қайтаришни талаб қилишга ҳақлидир. Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот етказиб берганлик учун жарима етказиб берувчидан акцептсиз тартибда ундириб олинади.\n4.3. Етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига ўтказиб юборилган хар бир кун учун кечиктирилган тўлов суммасининг {{36}} фоизи миқдорида, аммо кечиктирилган тўлов суммасининг {{37}} фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.\n4.4. Тарафларнинг жавобгарлик ҳолатлари Ўзбекистон Республикасининг «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисидаги» Қонуни бўйича амалга оширилади.\n \n5. ШАРТНОМАНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ ТАРТИБИ.\n \n5.1. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда расмийлаштирилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.\n5.2. Шартномани муддатидан олдин бекор қилишга тарафларнинг келишувига мувофиқ ёки Ўзбекистон Республикасини амалдаги қонунчилик ҳужжатларида назарда тутилган асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади.\n \n6. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ.\n \n6.1. Ушбу шартнома бўйича ёки у билан боғлиқ холда тарафлар ўртасида келиб чиқадиган барча низолар ёзма талабнома билдириш тартибига риоя қилинган холда хал этилади.\n6.2. Билдирган талабномасига қонунда белгиланган бир ойлик муддат ичида жавоб олмаган ёки талаблари қаноатлантирилмаган тақдирда, ҳуқуқи бузилган деб хисобловчи тараф низони хал килиш учун даъво аризаси билан жавобгар жойлашган ҳудуддаги Фуқаролик судига мурожаат қилишга ҳақли.\n \n8. БОШҚА ШАРТЛАР.\n \n7.1. Шартнома икки нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга деб хисобланади ва тарафларга бир нусхадан берилади.\n7.2. Шартнома имзоланган кундан кучга киради ҳамда {{38}}га қадар амал қилади. \n \n8. ТАРАФЛАРНИНГ ЮРИДИК МАНЗИЛЛАРИ ВА РЕКВИЗИТЛАРИ.\n\n\n\n«СОТУВЧИ»\n\n\n \n\n\n«СОТИБ ОЛУВЧИ»\n\n\n\n\n{{6}}\n\n\n \n\n\n{{15}}\n\n\n\n\nМанзил: {{9}}\n\n\n \n\n\nМанзил: {{16}}\n\n\n\n\nҲ.Р: {{10}}\n\n\n \n\n\nПаспорт: {{17}} томонидан\n\n\n\n\nСТИР: {{11}}\n\n\n \n\n\n{{18}} куни берилган\n\n\n\n\nМФО: {{12}}\n\n\n \n\n\n{{19}}\n\n\n\n\nОКЭД: {{13}}\n \n\n\n \n\n\nСТИР: {{20}}\n\n\n\n\n{{7}} {{8}} ______(имзо)\n \nМуҳр\n\n\n \n\n\n{{15}} __________ (Имзо)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-size: 14pt; font-weight: bold;\">ЧАКАНА ОЛДИ-СОТДИ ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"\">Шартнома тузилган вақт</span> </p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\">№<span class=\"leading\"></span><span class=\"structures structure-3\" style=\"\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 47.2px;\">Ушбу шартнома келгусида «Сотувчи» деб аталувчи юридик шахс <span class=\"structures structure-6\" style=\"\">Сотувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span>нинг <span class=\"structures structure-7\" style=\"\">Сотувчи ташкилот раҳбарининг лавозими</span> <span class=\"structures structure-8\" style=\"\">Сотувчи ташкилотнинг раҳбари Ф.И.О</span> бир томондан ҳамда келгусида «Сотиб олувчи» деб аталувчи жисмоний шахс <span class=\"structures structure-15\" style=\"\">Сотиб олувчининг Ф.И.О.си</span>лар ўртасида қуйидагилар тўғрисида тузилди: </p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">1. ШАРТНОМА ПРЕДМЕТИ</span></p>\n<p>&nbsp;</p>\n\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">“Сотувчи” ўзига тегишли маҳсулотни “Сотиб олувчи”га чакана сотиш ва мулк қилиб топшириш, “Сотиб олувчи” эса ушбу маҳсулотни қабул қилиш ва ҳақини тўлаш мажбуриятини олади.</p>\n\n<p style=\"text-align: justify;\">Шартнома предмети қуйидаги маҳсулот ҳисобланади:</p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 1px solid #000; width: 36.432132963989px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">№</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 185.01939058172px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Маҳсулотнинг номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 209.61772853186px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Ўлчов бирлиги </span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 93.407202216066px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 85.495844875346px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.91135734072px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Баҳоси</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 1px solid #000; width: 36.432132963989px;\" 1=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">1</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 185.01939058172px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-22\" style=\"\">Сотилаётган маҳсулот номи</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 209.61772853186px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-23\" style=\"\">Сотилаётган маҳсулотнинг ўлчов бирлиги</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 93.407202216066px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"\">Сотилаётган маҳсулотнинг миқдори</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 85.495844875346px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-25\" style=\"\">Сотилаётган маҳсулотнинг русуми</span></p>\n</td>\n<td style=\"border: 1px solid #000; width: 79.91135734072px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"\">Сотилаётган маҳсулотнинг баҳоси</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">1.3. Шартноманинг умумий қиймати <span class=\"structures structure-27\" style=\"\">Шартноманинг умумий қиймати</span> сўмни ташкил этади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">2. ТЎЛОВ ШАРТЛАРИ.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\"> </span></p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\">2.1. Ушбу шартнома бўйича тўлов <span class=\"structures structure-28\" style=\"\">Бажарилган ишлар учун тўловларни амалга ошириш усули</span> кўринишида шартнома томонлар ўртасида имзоланганидан сўнг <span class=\"structures structure-29\" style=\"\">Шартнома имзоланганидан кейин тўлов неча банк иш кунида амалга оширилиши лозим </span> банк куни ичида тўланади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">3. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">3.1.“Сотувчининг” мажбуриятлари:</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.1.1. “Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг <span class=\"structures structure-30\" style=\"\">“Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг маҳсулот неча иш кунида етказиб берилиши лозим.</span> иш кунида маҳсулотни ва унга оид ҳужжатларни «Сотиб олувчи»га топшириш;</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.1.2. Маҳсулотни шартнома шартларига жавоб берадиган миқдорда ва сифатда, ташиш жараёнида унинг бузилиши, синиши ёки йўқ бўлиши мумкинлигини истисно қиладиган даражадаги идишда, ўрамда ва белгиланган тартибда жойлаштирилган ҳолда топшириш;</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.1.3. Сифати лозим даражада бўлмаган маҳсулот юборилганлиги ҳақида хабарномани олган пайтдан бошлаб <span class=\"structures structure-31\" style=\"\">Сотувчи сифати лозим даражада бўлмаган маҳсулот ҳақида хабарномани олган пайтдан бошлаб неча иш куни ичида сифатлисига алмаштириб беради</span> иш куни ичида сифати лозим даражада бўлмаган маҳсулотни сифатлисига алмаштириш;</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.2. “Сотиб олувчи”нинг мажбуриятлари:</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.2.1 Маҳсулот учун мазкур шартномада белгиланган тўловни белгиланган муддатларда амалга ошириш;</p>\n<p style=\"text-align: justify; text-indent: 42.2px;\">3.2.2. Маҳсулотни <span class=\"structures structure-32\" style=\"\">Сотиб олувчи маҳсулотнинг сифатини неча иш куни муддатида кўздан кечириши лозим</span> иш куни муддатида кўздан кечириш. Маҳсулотнинг мазкур шартнома талабларига мос келмаслиги аниқланган тақдирда, шу муддатда “Сотувчи”га аниқланган номувофиқликлар ҳақида маълумотларни акс эттирувчи хабарнома (рекламация) юбориш;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">4.ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ.</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.1. Маҳсулотни етказиб бериш муддатлари кечиктириб юборилган, тўлиқ етказиб берилмаган холларда, маҳсулот етказиб берувчи сотиб олувчига кечиктирилган хар бир кун учун мажбурият бажарилмаган қисмининг <span class=\"structures structure-33\" style=\"\">Етказиб бериш кечиктирилган ёки тўлиқ етказиб берилмаганлиги учун ундириладиган пеня миқдори</span> фоизи миқдорида пеня тўлайди, бироқ бунда пенянинг умумий суммаси етказиб берилмаган маҳсулот баҳосининг <span class=\"structures structure-34\" style=\"\">Ундириладиган пенянинг умумий суммаси</span> фоизидан ошиб кетмаслиги лозим. Пеняни тўлаш шартнома мажбуриятларини бузган тарафни маҳсулотни етказиб бериш муддатларини кечиктириб юбориш, тўлиқ етказиб бермаслик оқибатида етказилган зарарни қоплашдан озод этмайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.2. Агар етказиб берилган маҳсулот сифати, ассортименти ва нави бўйича стандартлар, техник шартлар, намуналарга (эталонларга) қонун хужжатларида ёки хўжалик шартномасида белгиланган бошқа мажбурий шартларга мос келмаса, сотиб олувчи маҳсулотни қабул қилиш хамда уларнинг ҳақини тўлашни рад этиб, етказиб берувчидан сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот қийматининг <span class=\"structures structure-35\" style=\"\">Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулотлар етказиб берилганда <span class=\"leading\"></span>ундириладиган жарима миқдори</span> фоизи миқдорида жарима ундириб олишга, агар маҳсулот ҳақи тўлаб қўйилган бўлса, тўланган суммани белгиланган тартибда қайтаришни талаб қилишга ҳақлидир. Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулот етказиб берганлик учун жарима етказиб берувчидан акцептсиз тартибда ундириб олинади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.3. Етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига ўтказиб юборилган хар бир кун учун кечиктирилган тўлов суммасининг <span class=\"structures structure-36\" style=\"\">Маҳсулотлар учун тўлов ўз вақтида амалга оширилмаганлиги учун тўланадиган бир кунлик пеня миқдори. </span> фоизи миқдорида, аммо кечиктирилган тўлов суммасининг <span class=\"structures structure-37\" style=\"\">Маҳсулотлар ҳақи ўз вақтида тўланмаганлиги учун ундириладиган пенянинг умумий миқдори</span> фоизидан ортиқ бўлмаган миқдорида пеня тўлайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.4. Тарафларнинг жавобгарлик ҳолатлари Ўзбекистон Республикасининг «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисидаги» Қонуни бўйича амалга оширилади.</p>\n<p>&nbsp;</p>\n<p><span style=\"font-weight: bold;\">5. ШАРТНОМАНИ ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ ТАРТИБИ.</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Ушбу <span class=\"leading\"></span>шартномага ҳар <span class=\"leading\"></span>қандай ўзгартириш <span class=\"leading\"></span>ва қўшимчалар улар ёзма <span class=\"leading\"></span>равишда <span class=\"leading\"></span>расмийлаштирилган <span class=\"leading\"></span>ва <span class=\"leading\"></span>тарафларнинг <span class=\"leading\"></span>ваколатли <span class=\"leading\"></span><span class=\"leading\"></span>шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.</span></p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. <span class=\"leading\"></span>Шартномани <span class=\"leading\"></span>муддатидан олдин бекор қилишга тарафларнинг келишувига <span class=\"leading\"></span>мувофиқ ёки <span class=\"leading\"></span>Ўзбекистон Республикасини <span class=\"leading\"></span>амалдаги қонунчилик ҳужжатларида <span class=\"leading\"></span>назарда <span class=\"leading\"></span><span class=\"leading\"></span>тутилган <span class=\"leading\"></span>асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади.</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">6. НИЗОЛАРНИ ХАЛ КИЛИШ ТАРТИБИ.</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1. Ушбу шартнома бўйича ёки у билан боғлиқ холда тарафлар ўртасида келиб чиқадиган барча низолар ёзма талабнома билдириш тартибига риоя қилинган холда хал этилади.</span></p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2. <span class=\"leading\"></span>Билдирган <span class=\"leading\"></span>талабномасига <span class=\"leading\"></span>қонунда <span class=\"leading\"></span>белгиланган <span class=\"leading\"></span>бир <span class=\"leading\"></span>ойлик муддат ичида жавоб <span class=\"leading\"></span>олмаган ёки талаблари <span class=\"leading\"></span>қаноатлантирилмаган тақдирда, ҳуқуқи <span class=\"leading\"></span>бузилган деб хисобловчи тараф низони хал <span class=\"leading\"></span>килиш учун даъво аризаси билан жавобгар жойлашган ҳудуддаги Фуқаролик судига мурожаат қилишга ҳақли.</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">8. БОШҚА ШАРТЛАР.</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.1. Шартнома икки нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга деб хисобланади ва тарафларга бир нусхадан берилади.</span></p>\n<p class=\"a4\" style=\" text-align: justify; text-indent: 28.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.2. Шартнома имзоланган кундан кучга киради ҳамда </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддати тугайдиган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">га қадар амал қилади. </span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">8. ТАРАФЛАРНИНГ ЮРИДИК МАНЗИЛЛАРИ ВА РЕКВИЗИТЛАРИ.</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 0=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«СОТУВЧИ»</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 0=\"\">\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«СОТИБ ОЛУВЧИ»</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 1=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 1=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 2=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 2=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 3=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 3=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Паспорт: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берган ИИБ номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> томонидан</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 4=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 4=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчига паспорт берилган сана </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> куни берилган</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 5=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг МФО рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 5=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг паспорт серия ва рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг ОКЭД рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 6=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 273.37396121884px;\" 7=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> ______</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо)</span></p>\n<p>&nbsp;</p>\n<p class=\"a4\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 7=\"\">\n<p class=\"a4\" style=\" text-align: left;\"><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Сотиб олувчининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> __________ </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1171",
+  "title": "Чакана олди-сотди шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1171",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Сотувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Сотувчи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Сотувчи ташкилотнинг раҳбари Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Сотувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Сотувчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Сотувчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Сотувчи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Сотувчи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Сотиб олувчининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Сотиб олувчининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Сотиб олувчига паспорт берган ИИБ номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Сотиб олувчига паспорт берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Сотиб олувчининг паспорт серия ва рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Сотиб олувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Сотилаётган маҳсулот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Сотилаётган маҳсулотнинг ўлчов бирлиги",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Сотилаётган маҳсулотнинг миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Сотилаётган маҳсулотнинг русуми",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Сотилаётган маҳсулотнинг баҳоси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Шартноманинг умумий қиймати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "id": "28",
+      "label": "Бажарилган ишлар учун тўловларни амалга ошириш усули",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Шартнома имзоланганидан кейин тўлов неча банк иш кунида амалга оширилиши лозим",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "“Сотиб олувчи” томонидан тўлов амалга оширилганидан сўнг маҳсулот неча иш кунида\nетказиб берилиши лозим.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Сотувчи сифати лозим даражада бўлмаган маҳсулот ҳақида хабарномани олган пайтдан бошлаб неча иш куни ичида сифатлисига алмаштириб беради",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Сотиб олувчи маҳсулотнинг сифатини неча иш куни муддатида кўздан кечириши лозим",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Мазкур бандда маҳсулотларни етказиб бериш муддатлари кечиктириб юборилган, тўлиқ етказиб берилмаганлиги учун ундириладиган пеня миқдори кўрсатилади.",
+      "id": "33",
+      "label": "Етказиб бериш кечиктирилган ёки тўлиқ етказиб берилмаганлиги учун ундириладиган пеня миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу бандда ундириладиган пенянинг умумий суммаси етказиб берилмаган маҳсулотлар қийматининг неча   фоизини ташкил этиши кўрсатилади.",
+      "id": "34",
+      "label": "Ундириладиган пенянинг умумий суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Мазкур бандда сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулотлар етказиб берилганда  ундириладиган жарима миқдори шундай маҳсулотлар қийматининг неча фоизини ташкил этиши кўрсатилади.",
+      "id": "35",
+      "label": "Сифати, ассортименти ва нави лозим даражада бўлмаган маҳсулотлар етказиб берилганда  ундириладиган жарима миқдори?",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Мазкур бандда етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига ўтказиб юборилган хар бир кун учун кечиктирилган тўлов суммасининг неча фоизи миқдорида пеня тўлаши кўрсатилади.",
+      "id": "36",
+      "label": "Маҳсулотлар учун тўлов ўз вақтида амалга оширилмаганлиги учун тўланадиган бир кунлик пеня миқдори.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Мазкур бандда етказиб берилган маҳсулот ҳақини ўз вақтида тўламаганлик учун сотиб олувчи етказиб берувчига тўлаши лозим бўлган пенянинг умумий миқдори кўрсатилади.",
+      "id": "37",
+      "label": "Маҳсулотлар ҳақи ўз вақтида тўланмаганлиги учун ундириладиган пенянинг умумий миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

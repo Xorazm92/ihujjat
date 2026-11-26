@@ -1,0 +1,688 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "Темир йўлда ташиш жараёнида юзага келадиган қўшимча",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "хизматлар кўрсатиш бўйича",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}} (кейинчалик матнда “Юк ташувчи” деб юритилади) номидан {{7}} асосида фаолият юритувчи {{8}} бир томондан ва {{15}} (кейинчалик матнда “Мижоз” деб юритилади) номидан {{16}} асосида фаолият юритувчи {{17}} иккинчи томондан мазкур шартномани қуйидагилар ҳақида туздик.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Шартноманинг предмети.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Ушбу шартнома темир йўлда ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш учун шартнома тарифини қўллаш тартибини белгилайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Станцияларда кўрсатилган қўшимча хизматлар учун тўлов миқдори ушбу шартномага илова қилинган, кўрсатиладиган хизматлар рўйхати асосида хисоб-китоб қилиш тартиби билан аниқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Томонларнинг мажбуриятлари ва жавобгарлиги.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Мижоз” мажбурияти:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Мижоз кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан {{25}}миқдорда тўловни амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан тўлов суммаси, тўлов ҳисоби (выписка)ни расмийлаштириш вақтида юк ташиш ва рўйхатда келтирилган қўшимча хизматларни ҳисобга олган ҳолда аниқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Тўловларни йиғиш иш жараёнида хақиқий кўрсатилган қўшимча хизматлар учун темир йўл станцияларида расмийлаштирилган ҳисоб хужжатларига асосан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Олдиндан тўлов {{26}} кўринишида юк ташувчининг {{27}} га амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Белгиланган тўлов суммасини мижоз томонидан ўз вақтида ҳисоб-китоб қилмасдан ўтказиб юборилганлиги натижасида пайдо бўлган муддати ўтган дебитор қарзнинг ҳар бир тўланмаган куни учун \"Хўжалик юритувчи субъектларнинг шартномавий ҳуқуқий базаси тўғрисида\"ги Қонунда белгиланганидек 0,4% миқдорида, асосий қарзнинг 50% миқдоридан ошмаган холда пеня хисобланади. Пеня ҳисоблаш Ўзбекистон Республикаси қонунчилига мувофиқ амалга оширилади. Дебитор қарздорликни бартараф этиш ушбу келишувнинг 2.4. бандига асосан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{28}}.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Юк ташувчининг” мажбурияти:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5. Юк операциялари амалга ошириш вақтидаги, сўнги индексация ва белгиланган ҚҚС билан ушбу шартномага илова қилинган хизматлар калькуляциясига асосан белгиланган харажатлар кўриб чиқилган ҳолда, қўшимча хизматлар кўрсатишни ўз вақтида таъминлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6. Агар станция мижоз томонидан тўланган хизматларни бажара олмаса, бу миқдор кейинги темир йўл хизматлари учун тўловни хисобга олиш йўли билан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{29}}.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Низоларни кўриб чиқиш тартиби.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Мазкур шартнома шартларини бажарилиши юзасидан келиб чиқадиган низолар ва келишмовчиликлар шунингдек, шартномага ўзгартириш киритиш ва бекор қилиш томонлар ўртасида музокара йўли билан хал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Шартномада кўзда тутилмаган барча масалалар темир йўл Устави ва амалдаги қонунчилик асосида белгиланган тартибда хал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Низоларни томонларнинг музокаралар йўли билан ҳал қилиш имкони бўлмаган тақдирда, томонлар келишмовчиликларни бартараф қилиш борасида, қонунчиликда кўзда тутилган судгача бўлган жараёнларни амалга оширганларидан сўнг, уларни {{30}} судига кўриб чиқишга топшириладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Амал қилиш муддати, ўзгартиришлар ва бекор қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Мазкур шартнома ўзаро келишув билан 3 нусхада тузилиб, шу жумладан битта нусха станцияга берилади ва ҳар бири тенг юридик кучга эга, томонлар имзолаганларидан кейин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Мазкур Шартнома бекор қилинмагунга қадар амалда бўлади, агар тарафлардан бири ёзма равишда шартномани бекор қилиш мақсадида мурожаат этмаса, шартнома келаси йилга узайтирилган деб хисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Шартномани бекор қилиш камида 30 кун аввал иккинчи томонни огохлантириш йўли билан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Ушбу шартнома имзолангандан кейин қонуний кучга киради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Томонларнинг манзили ва банк реквизитлари.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 252.23268698061px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Юк ташувчи</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Мижоз:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 1=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг манзили</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 1=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 2=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 2=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 3=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 3=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 4=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 4=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 5=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг телефон рақами </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилот номидан фаолият олиб борувчи шахс лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 5=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг телефон рақами</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз номидан иш олиб борувчи шахс лавозими, Фc.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">___________________</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 160.2216066482px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">___________________</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Юк ташувчи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Мижоз:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{13}}\n\n{{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{22}}\n\n{{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "___________________\n(имзо, муҳр)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "___________________\n(имзо, муҳр)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Юк ташувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Юк ташувчи ташкилот вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Юк ташувчи ташкилот номидан фаолият олиб борувчи шахс лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Юк ташувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Юк ташувчи ташкилотнинг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Юк ташувчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Юк ташувчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Юк ташувчи ташкилотнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Мижоз юридик шахснинг номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "16",
+      "label": "Мижоз номидан шартнома тузиш бўйича вакилга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Мижознинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Мижознинг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Мижознинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Мижознинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Мижознинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Кўрсатиладиган хизматлар учун мижоз томонидан амалга ошириладиган олдиндан тўлов миқдори (фоизда)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Олдиндан тўловни амалга ошириш усули (нақд пул, пул кўчириш, ва бошқа турдаги тўлов тури)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Тўловни амалга ошириш манзили ҳисоб рақам ва реквизитлар",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Мижознинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Юк ташувчининг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Тарафларнинг келишуви ёки қонун талабига кўра низоларни кўриб чиқадиган суд номи",
+      "options": []
+    }
+  ],
+  "full_text": "Темир йўлда ташиш жараёнида юзага келадиган қўшимча \nхизматлар кўрсатиш бўйича\nШАРТНОМА\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \n{{6}} (кейинчалик матнда “Юк ташувчи” деб юритилади) номидан {{7}} асосида фаолият юритувчи {{8}} бир томондан ва {{15}} (кейинчалик матнда “Мижоз” деб юритилади) номидан {{16}} асосида фаолият юритувчи {{17}} иккинчи томондан мазкур шартномани қуйидагилар ҳақида туздик.\n\nШартноманинг предмети.\n \n1.1. Ушбу шартнома темир йўлда ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш учун шартнома тарифини қўллаш тартибини белгилайди.\n1.2. Станцияларда кўрсатилган қўшимча хизматлар учун тўлов миқдори ушбу шартномага илова қилинган, кўрсатиладиган хизматлар рўйхати асосида хисоб-китоб қилиш тартиби билан аниқланади.\n\nТомонларнинг мажбуриятлари ва жавобгарлиги.\n \n“Мижоз” мажбурияти:\n2.1. Мижоз кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан {{25}}миқдорда тўловни амалга оширади.\n2.2. Кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан тўлов суммаси, тўлов ҳисоби (выписка)ни расмийлаштириш вақтида юк ташиш ва рўйхатда келтирилган қўшимча хизматларни ҳисобга олган ҳолда аниқланади.\nТўловларни йиғиш иш жараёнида хақиқий кўрсатилган қўшимча хизматлар учун темир йўл станцияларида расмийлаштирилган ҳисоб хужжатларига асосан амалга оширилади.\n2.3. Олдиндан тўлов {{26}} кўринишида юк ташувчининг {{27}} га амалга оширади.\n2.4. Белгиланган тўлов суммасини мижоз томонидан ўз вақтида ҳисоб-китоб қилмасдан ўтказиб юборилганлиги натижасида пайдо бўлган муддати ўтган дебитор қарзнинг ҳар бир тўланмаган куни учун \"Хўжалик юритувчи субъектларнинг шартномавий ҳуқуқий базаси тўғрисида\"ги Қонунда белгиланганидек 0,4% миқдорида, асосий қарзнинг 50% миқдоридан ошмаган холда пеня хисобланади. Пеня ҳисоблаш Ўзбекистон Республикаси қонунчилига мувофиқ амалга оширилади. Дебитор қарздорликни бартараф этиш ушбу келишувнинг 2.4. бандига асосан амалга оширилади.\n{{28}}.\n“Юк ташувчининг” мажбурияти:\n2.5. Юк операциялари амалга ошириш вақтидаги, сўнги индексация ва белгиланган ҚҚС билан ушбу шартномага илова қилинган хизматлар калькуляциясига асосан белгиланган харажатлар кўриб чиқилган ҳолда, қўшимча хизматлар кўрсатишни ўз вақтида таъминлайди. \n2.6. Агар станция мижоз томонидан тўланган хизматларни бажара олмаса, бу миқдор кейинги темир йўл хизматлари учун тўловни хисобга олиш йўли билан амалга оширилади. \n{{29}}.\n \n\nНизоларни кўриб чиқиш тартиби.\n \n3.1. Мазкур шартнома шартларини бажарилиши юзасидан келиб чиқадиган низолар ва келишмовчиликлар шунингдек, шартномага ўзгартириш киритиш ва бекор қилиш томонлар ўртасида музокара йўли билан хал этилади.\n3.2. Шартномада кўзда тутилмаган барча масалалар темир йўл Устави ва амалдаги қонунчилик асосида белгиланган тартибда хал қилинади. \n3.3. Низоларни томонларнинг музокаралар йўли билан ҳал қилиш имкони бўлмаган тақдирда, томонлар келишмовчиликларни бартараф қилиш борасида, қонунчиликда кўзда тутилган судгача бўлган жараёнларни амалга оширганларидан сўнг, уларни {{30}} судига кўриб чиқишга топшириладилар.\n\nАмал қилиш муддати, ўзгартиришлар ва бекор қилиш.\n \n4.1. Мазкур шартнома ўзаро келишув билан 3 нусхада тузилиб, шу жумладан битта нусха станцияга берилади ва ҳар бири тенг юридик кучга эга, томонлар имзолаганларидан кейин.\n4.2. Мазкур Шартнома бекор қилинмагунга қадар амалда бўлади, агар тарафлардан бири ёзма равишда шартномани бекор қилиш мақсадида мурожаат этмаса, шартнома келаси йилга узайтирилган деб хисобланади. \n4.3. Шартномани бекор қилиш камида 30 кун аввал иккинчи томонни огохлантириш йўли билан амалга оширилади. \n4.4. Ушбу шартнома имзолангандан кейин қонуний кучга киради.\n \n\nТомонларнинг манзили ва банк реквизитлари.\n \n\n\n\nЮк ташувчи\n\n\n \n\n\nМижоз:\n\n\n\n\nМанзил: {{9}}\n\n\n \n\n\nМанзил: {{18}}\n\n\n\n\nБанк: {{10}}\n\n\n \n\n\nБанк: {{19}}\n\n\n\n\nҲ/Р: {{11}}\n\n\n \n\n\nҲ/Р: {{20}}\n\n\n\n\nСТИР: {{12}}\n\n\n \n\n\nСТИР: {{21}}\n\n\n\n\nТелефон: {{13}}\n\n{{8}}\n\n\n \n\n\nТелефон: {{22}}\n\n{{17}}\n\n\n\n\n \n___________________\n(имзо, муҳр)\n \n\n\n \n\n\n \n___________________\n(имзо, муҳр)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 47px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 53px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Темир йўлда ташиш жараёнида юзага келадиган қўшимча </span></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">хизматлар кўрсатиш бўйича</span></p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинчалик матнда “Юк ташувчи” деб юритилади) номидан </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилот вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида фаолият юритувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилот номидан фаолият олиб борувчи шахс лавозими ва Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз юридик шахснинг номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинчалик матнда “Мижоз” деб юритилади) номидан </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз номидан шартнома тузиш бўйича вакилга шартнома тузиш ҳуқуқини берувчи ҳужжат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида фаолият юритувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> иккинчи томондан мазкур шартномани қуйидагилар ҳақида туздик.</span></p>\n\n<p class=\"a3\" style=\" text-align: center; text-indent: 85.066666666667px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Шартноманинг предмети.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. Ушбу шартнома темир йўлда ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш учун шартнома тарифини қўллаш тартибини белгилайди.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.2. Станцияларда кўрсатилган қўшимча хизматлар учун тўлов миқдори ушбу шартномага илова қилинган, кўрсатиладиган хизматлар рўйхати асосида хисоб-китоб қилиш тартиби билан аниқланади.</span></p>\n\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Томонларнинг мажбуриятлари ва жавобгарлиги.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">“Мижоз” мажбурияти:</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Мижоз кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кўрсатиладиган хизматлар учун мижоз томонидан амалга ошириладиган олдиндан тўлов миқдори (фоизда)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">миқдорда тўловни амалга оширади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. Кўрсатиладиган қўшимча темир йўл хизматлари учун олдиндан тўлов суммаси, тўлов ҳисоби (выписка)ни расмийлаштириш вақтида юк ташиш ва рўйхатда келтирилган қўшимча хизматларни ҳисобга олган ҳолда аниқланади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тўловларни йиғиш иш жараёнида хақиқий кўрсатилган қўшимча хизматлар учун темир йўл станцияларида расмийлаштирилган ҳисоб хужжатларига асосан амалга оширилади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.3. Олдиндан тўлов </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Олдиндан тўловни амалга ошириш усули (нақд пул, пул кўчириш, ва бошқа турдаги тўлов тури)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кўринишида юк ташувчининг </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тўловни амалга ошириш манзили ҳисоб рақам ва реквизитлар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> га амалга оширади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.4. Белгиланган тўлов суммасини мижоз томонидан ўз вақтида ҳисоб-китоб қилмасдан ўтказиб юборилганлиги натижасида пайдо бўлган муддати ўтган дебитор қарзнинг ҳар бир тўланмаган куни учун \"Хўжалик юритувчи субъектларнинг шартномавий ҳуқуқий базаси тўғрисида\"ги Қонунда белгиланганидек 0,4% миқдорида, асосий қарзнинг 50% миқдоридан ошмаган холда пеня хисобланади. Пеня ҳисоблаш Ўзбекистон Республикаси қонунчилига мувофиқ амалга оширилади. Дебитор қарздорликни бартараф этиш ушбу келишувнинг 2.4. бандига асосан амалга оширилади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг бошқа мажбуриятлари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">“Юк ташувчининг” мажбурияти:</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.5. Юк операциялари амалга ошириш вақтидаги, сўнги индексация ва белгиланган ҚҚС билан ушбу шартномага илова қилинган хизматлар калькуляциясига асосан белгиланган харажатлар кўриб чиқилган ҳолда, қўшимча хизматлар кўрсатишни ўз вақтида таъминлайди. </span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.6. Агар станция мижоз томонидан тўланган хизматларни бажара олмаса, бу миқдор кейинги темир йўл хизматлари учун тўловни хисобга олиш йўли билан амалга оширилади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчининг бошқа мажбуриятлари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p>&nbsp;</p>\n\n<p class=\"a3\" style=\" text-align: center; text-indent: 113.4px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Низоларни кўриб чиқиш тартиби.</span></p>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1. Мазкур шартнома шартларини бажарилиши юзасидан келиб чиқадиган низолар ва келишмовчиликлар шунингдек, шартномага ўзгартириш киритиш ва бекор қилиш томонлар ўртасида музокара йўли билан хал этилади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2. Шартномада кўзда тутилмаган барча масалалар темир йўл Устави ва амалдаги қонунчилик асосида белгиланган тартибда хал қилинади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3. Низоларни томонларнинг музокаралар йўли билан ҳал қилиш имкони бўлмаган тақдирда, томонлар <span class=\"leading\"></span>келишмовчиликларни бартараф қилиш борасида, қонунчиликда кўзда тутилган судгача бўлган жараёнларни амалга оширганларидан сўнг, уларни </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафларнинг келишуви ёки қонун талабига кўра низоларни кўриб чиқадиган суд номи </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> судига кўриб чиқишга топшириладилар.</span></p>\n\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Амал қилиш муддати, ўзгартиришлар ва бекор қилиш.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. Мазкур шартнома ўзаро келишув билан 3 нусхада тузилиб, шу жумладан битта нусха станцияга берилади ва ҳар бири тенг юридик кучга эга, томонлар имзолаганларидан кейин.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2. Мазкур <span class=\"leading\"></span>Шартнома бекор қилинмагунга қадар амалда бўлади, агар тарафлардан бири ёзма равишда шартномани бекор қилиш мақсадида мурожаат этмаса, шартнома келаси йилга узайтирилган деб хисобланади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3. Шартномани бекор қилиш камида 30 кун аввал иккинчи томонни огохлантириш йўли билан амалга оширилади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.4. Ушбу шартнома имзолангандан кейин қонуний кучга киради.</span></p>\n<p>&nbsp;</p>\n\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Томонларнинг манзили ва банк реквизитлари.</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 252.23268698061px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Юк ташувчи</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Мижоз:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 1=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг манзили</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 1=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 2=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 2=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 3=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг ҳисоб рақами</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 3=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 4=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг СТИР рақами</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 4=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 5=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилотнинг телефон рақами </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юк ташувчи ташкилот номидан фаолият олиб борувчи шахс лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\" width: 160.2216066482px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 5=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижознинг телефон рақами</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз номидан иш олиб борувчи шахс лавозими, Фc.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 252.23268698061px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">___________________</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 160.2216066482px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 252.16620498615px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">___________________</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/734",
+  "title": "Темир йўлда ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш бўйича шартнома",
+  "id": "734",
+  "retrieved": "2026-10-14",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Юк ташувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Юк ташувчи ташкилот вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Юк ташувчи ташкилот номидан фаолият олиб борувчи шахс лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Юк ташувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Юк ташувчи ташкилотнинг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Юк ташувчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Юк ташувчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Юк ташувчи ташкилотнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Мижоз юридик шахснинг номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "16",
+      "label": "Мижоз номидан шартнома тузиш бўйича вакилга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Мижознинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Мижознинг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Мижознинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Мижознинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Мижознинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Кўрсатиладиган хизматлар учун мижоз томонидан амалга ошириладиган олдиндан тўлов миқдори (фоизда)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Олдиндан тўловни амалга ошириш усули (нақд пул, пул кўчириш, ва бошқа турдаги тўлов тури)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Тўловни амалга ошириш манзили ҳисоб рақам ва реквизитлар",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Мижознинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Юк ташувчининг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Тарафларнинг келишуви ёки қонун талабига кўра низоларни кўриб чиқадиган суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

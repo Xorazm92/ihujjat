@@ -1,0 +1,726 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "(Аудиторлик хизмати кўрсатиш тўғрисида)",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 244.98614958449px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ушбу шартнома келгусида «Аудитор» деб аталувчи юридик шахс {{15}}нинг {{16}} {{17}} ҳамда «Буюртмачи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}}лар ўртасида қуйидагилар тўғрисида тузилди:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Мазкур шартнома бўйича «Аудитор» «Буюртмачи»нинг топшириғига асосан унинг молиявий-хўжалик фаолиятини аудиторлик текширувидан ўтказиш, аниқланган ҳолатлар юзасидан хулоса ва тавсияларни бериш, «Буюртмачи» эса кўрсатилган хизмат учун ҳақ тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ҲИСОБ-КИТОБ ҚИЛИШ ТАРТИБИ ВА МУДДАТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Ушбушартнома бўйича«Буюртмачи» «Аудитор» томонидан кўрсатиладиган хизмат учун {{24}} сўм миқдорида ҳақ тўлайди. Ушбу сумманинг {{25}} сўми шартнома тузилганидан сўнг {{26}} банк иш куни давомида олдиндан тўлов сифатида, қолган {{27}} сўм қисми эса кўрсатилган хизмат «Буюртмачи»га топширилганидан сўнг {{28}} банк иш кунида тўланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Тарафлар ўртасида ҳисоб-китоблар{{29}} шаклида амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. «Буюртмачи»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.1 «Аудитор»гаоператив бухгалтерияҳисобибўйичамаълумотлар,ҳужжатлар,режаларва бошқа зарурий ҳужжатларни тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.2. «Аудитор»нингходим(лар)иишлашлари ва ҳужжатларини сақлашлари учун шароит яратиб бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.3. Зарурҳолларда ўзини моддий жавобгар шахсларининг аудиторлик текширувида иштирок этишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.4. Кўрсатилаётганхизматларҳақини ушбу шартнома шартлариасосида тўлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{30}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. «Аудитор»нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.1. «Буюртмачи»нинг ички меҳнат тартибиқоидаларигариоя қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.2. Хизматларни кўрсатишда қонунийва объектив усуллар ва воситаларни қўллаш,ўзхулосалариниҳужжатлар асосида мустаҳкамлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.3. Ишжараёнида аниқланган ёки унга хабар қилинган,«Буюртмачи»нинг тижорат сирини ташкил этувчи маълумотларниошкорқилмаслик.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. «Буюртмачи»нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.1. «Аудитор»га топшириқлар бериш, топшириқлар бажарилишини талабл қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.2. Аудиторлик хизмати кўрсатиладиган даврда «Аудитор»дан ички меҳнат тартиб қоидаларигариоя қилинишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.3. «Аудитор»дан хизмат кўрсатишнинг объектив усуллар ва воситаларини қўллашни, асосли хулоса тақдим этишни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.4. «Аудитор» дан ўзининг тижорат сирини ташкил этувчи маълумотларниошкорқилмасликни талаб қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. «Аудитор»нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.1 «Буюртмачи»дан бухгалтерияҳисобибўйичамаълумотлар,ҳужжатлар,режаларва бошқа зарурий ҳужжатлар тақдим этилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.2. «Буюртмачи»дан аудиторлик хизматини кўрсатиш учун зарар бўлган шароитлар яратиб берилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.3. Заруратга асосан «Буюртмачи»нинг моддий жавобгар шахсларини текшириш жараёнларига жалб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.4. Кўрсатилган хизмат учун ҳақ тўланишини талаб қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Ушбу шартнома бўйича  ўз мажбуриятларини бажармаганлик ёки  (лозим  даражада  бажармаганликучун тарафларнингжавобгарлиги амалдаги қонунчилик ҳужжатларига мувофиқ белгиланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Мазкуршартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижроэтилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасиданкелиб чиқувчи барча низолар,келишмовчиликлар ва талаблар {{34}} суди томонидан кўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "4.3. Ушбу шартнома биланназарда тутилмаган барча масалалар Ўзбекистон РеспубликасинингФуқаролик кодекси, «Аудиторликфаолияти тўғрисида» гива «Хўжалик юритувчи субъектларфаолиятининг шартномавий-ҳуқуқий базаси тўғрисида»ги Қонунларибилан тартибга солинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Шартнома томонлар имзолаган кундан кучга киради ва {{35}} га қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг кучли ҳисобланиб, бир нусхаси «Буюртмачи»да, иккинчиси«Буюртмачи» да сақланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ :",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 704.04432132964px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Ишончли бошқарувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Ишончли бошқарувчи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Ишончли бошқарувчи ташкилот раҳбарининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Ишончли бошқарувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Ишончли бошқарувчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Ишончли бошқарувчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Ишончли бошқарувчи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Ишончли бошқарувчи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "16",
+      "label": "Бошқарув муассиси бўлган ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Бошқарув муассиси бўлган ташкилот раҳбарининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг  ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "«Буюртмачи» «Аудитор»га аудиторлик хизмати кўрсатганлиги учун тўлайдиган ҳақ миқдори (сўмда)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма (рақам ва сўз билан ёзилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма шартнома имзоланганлигидан сўнг неча банк иш куни ичида тўланиши лозим",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу бандда шартнома суммаснинг дастлабки тўловдан қолган қисми ёзилади",
+      "id": "27",
+      "label": "Аудиторлик хизмати кўрсатилганлиги учун тўланиши лозим бўлган сумманинг қолган қисми (рақам ва сўз билан ёзилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Аудиторлик хизмати кўрсатилганлиги учун тўланидиган сумманинг асосий қисми хизмат кўрсатилганидан сўнг неча банк иш куни ичида тўланиши лозим.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан нақд пул тўлаш, пул кўчириш ёки бошқа усул",
+      "id": "29",
+      "label": "Кўрсатилган хизмат учун тўловларни амалга ошириш усули",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "«Аудитор»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "«Аудитор»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Тарафлар ўртасида келиб чиқадиган низоларни кўриб чиқадиган суд номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "ШАРТНОМА\n(Аудиторлик хизмати кўрсатиш тўғрисида)\n\n\n\n\n{{2}}\n\n\n№{{3}}\n\n\n{{4}}\n\n\n\n\nУшбу шартнома келгусида «Аудитор» деб аталувчи юридик шахс {{15}}нинг {{16}} {{17}} ҳамда «Буюртмачи» деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}}лар ўртасида қуйидагилар тўғрисида тузилди:\n\n1. ШАРТНОМА ПРЕДМЕТИ\n\n1.1. Мазкур шартнома бўйича «Аудитор» «Буюртмачи»нинг топшириғига асосан унинг молиявий-хўжалик фаолиятини аудиторлик текширувидан ўтказиш, аниқланган ҳолатлар юзасидан хулоса ва тавсияларни бериш, «Буюртмачи» эса кўрсатилган хизмат учун ҳақ тўлаш мажбуриятини олади.\n\n2. ҲИСОБ-КИТОБ ҚИЛИШ ТАРТИБИ ВА МУДДАТЛАРИ\n\n2.1. Ушбушартнома бўйича«Буюртмачи» «Аудитор» томонидан кўрсатиладиган хизмат учун {{24}} сўм миқдорида ҳақ тўлайди. Ушбу сумманинг {{25}} сўми шартнома тузилганидан сўнг {{26}} банк иш куни давомида олдиндан тўлов сифатида, қолган {{27}} сўм қисми эса кўрсатилган хизмат «Буюртмачи»га топширилганидан сўнг {{28}} банк иш кунида тўланади. \n2.2. Тарафлар ўртасида ҳисоб-китоблар{{29}} шаклида амалга оширилади. \n\n3. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n\n3.1. «Буюртмачи»нинг мажбуриятлари:\n3.1.1 «Аудитор»гаоператив бухгалтерияҳисобибўйичамаълумотлар,ҳужжатлар,режаларва бошқа зарурий ҳужжатларни тақдим этиш;\n3.1.2. «Аудитор»нингходим(лар)иишлашлари ва ҳужжатларини сақлашлари учун шароит яратиб бериш;\n3.1.3. Зарурҳолларда ўзини моддий жавобгар шахсларининг аудиторлик текширувида иштирок этишини таъминлаш;\n3.1.4. Кўрсатилаётганхизматларҳақини ушбу шартнома шартлариасосида тўлаш.\n{{30}}\n3.2. «Аудитор»нинг мажбуриятлари: \n3.2.1. «Буюртмачи»нинг ички меҳнат тартибиқоидаларигариоя қилиш;\n3.2.2. Хизматларни кўрсатишда қонунийва объектив усуллар ва воситаларни қўллаш,ўзхулосалариниҳужжатлар асосида мустаҳкамлаш;\n3.2.3. Ишжараёнида аниқланган ёки унга хабар қилинган,«Буюртмачи»нинг тижорат сирини ташкил этувчи маълумотларниошкорқилмаслик.\n{{31}}\n3.3. «Буюртмачи»нинг ҳуқуқлари:\n3.3.1. «Аудитор»га топшириқлар бериш, топшириқлар бажарилишини талабл қилиш;\n3.3.2. Аудиторлик хизмати кўрсатиладиган даврда «Аудитор»дан ички меҳнат тартиб қоидаларигариоя қилинишини талаб қилиш;\n3.3.3. «Аудитор»дан хизмат кўрсатишнинг объектив усуллар ва воситаларини қўллашни, асосли хулоса тақдим этишни талаб қилиш;\n3.3.4. «Аудитор» дан ўзининг тижорат сирини ташкил этувчи маълумотларниошкорқилмасликни талаб қилиш.\n{{31}}\n3.4. «Аудитор»нинг ҳуқуқлари:\n3.4.1 «Буюртмачи»дан бухгалтерияҳисобибўйичамаълумотлар,ҳужжатлар,режаларва бошқа зарурий ҳужжатлар тақдим этилишини талаб қилиш;\n3.4.2. «Буюртмачи»дан аудиторлик хизматини кўрсатиш учун зарар бўлган шароитлар яратиб берилишини талаб қилиш;\n3.4.3. Заруратга асосан «Буюртмачи»нинг моддий жавобгар шахсларини текшириш жараёнларига жалб қилиш;\n3.4.4. Кўрсатилган хизмат учун ҳақ тўланишини талаб қилиш. \n{{32}}\n\n4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ\n\n4.1. Ушбу шартнома бўйича  ўз мажбуриятларини бажармаганлик ёки  (лозим  даражада  бажармаганликучун тарафларнингжавобгарлиги амалдаги қонунчилик ҳужжатларига мувофиқ белгиланади.\n4.2. Мазкуршартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижроэтилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасиданкелиб чиқувчи барча низолар,келишмовчиликлар ва талаблар {{34}} суди томонидан кўриб чиқилади. \n4.3. Ушбу шартнома биланназарда тутилмаган барча масалалар Ўзбекистон РеспубликасинингФуқаролик кодекси, «Аудиторликфаолияти тўғрисида» гива «Хўжалик юритувчи субъектларфаолиятининг шартномавий-ҳуқуқий базаси тўғрисида»ги Қонунларибилан тартибга солинади.\n\n5. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ\n\n5.1. Шартнома томонлар имзолаган кундан кучга киради ва {{35}} га қадар амал қилади.\n5.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг кучли ҳисобланиб, бир нусхаси «Буюртмачи»да, иккинчиси«Буюртмачи» да сақланади.\nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ :",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">(</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Аудиторлик хизмати кўрсатиш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> тўғрисида)</span></p>\n<p style=\"text-align: center;\"></p>\n<table>\n<tbody><tr>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\" width: 244.98614958449px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ушбу шартнома келгусида «Аудитор» деб аталувчи юридик шахс </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бошқарув муассиси бўлган ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бошқарув муассиси бўлган ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бошқарув муассиси бўлган ташкилот раҳбарининг Ф.И.О.си </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳамда «Буюртмачи» деб аталувчи юридик шахс </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ишончли бошқарувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ишончли бошқарувчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ишончли бошқарувчи ташкилот раҳбарининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лар ўртасида қуйидагилар тўғрисида тузилди:</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">1</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">РТ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">НОМ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> П</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">РЕ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ДМ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Е</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТИ</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.1. Маз</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ку</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нома</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йича</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор» «Буюртмачи»нинг топшириғига асосан унинг молиявий-хўжалик фаолиятини аудиторлик текширувидан ўтказиш, аниқланган ҳолатлар юзасидан хулоса ва тавсияларни бериш, «Буюртмачи» эса кўрсатилган хизмат учун ҳақ тўлаш мажбур</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ят</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ол</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ади.</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ИСОБ-КИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТОБ </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ҚИЛИ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> Т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">АРТ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">БИ ВА МУДДАТЛАРИ</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.1. У</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">шб</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тнома б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ч</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span>«Буюртмачи» «Аудитор» томонидан кўрсатиладиган хизмат учун </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи» «Аудитор»га аудиторлик хизмати кўрсатганлиги учун тўлайдиган ҳақ миқдори (сўмда)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм миқдорида ҳақ тўлайди. Ушбу сумманинг </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма (рақам ва сўз билан ёзилади)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўми шартнома тузилганидан сўнг </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма шартнома имзоланганлигидан сўнг неча банк иш куни ичида тўланиши лозим</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> банк иш куни давомида олдиндан тўлов сифатида, қолган </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аудиторлик хизмати кўрсатилганлиги учун тўланиши лозим бўлган сумманинг қолган қисми (рақам ва сўз билан ёзилади)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм қисми эса кўрсатилган хизмат «Буюртмачи»га топширилганидан сўнг </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аудиторлик хизмати кўрсатилганлиги учун тўланидиган сумманинг асосий қисми хизмат кўрсатилганидан сўнг неча банк иш куни ичида тўланиши лозим.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> банк иш кунида тўланади. </span></p>\n<p style=\"text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.2.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тара</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">асида</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳис</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">об-ки</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">то</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span></span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кўрсатилган хизмат учун тўловларни амалга ошириш усули</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> шаклида амалга оширилади. </span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">3</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТАР</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">РНИН</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> ҲУҚ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">УҚ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> В</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> М</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">УРИЯ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТЛА</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.1.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ажбур</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ятла</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и:</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.1 «Аудитор»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">п</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ер</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">атив бух</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тер</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">я<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">исо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ч</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span>маъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">жжа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">еж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span>ва б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ош</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қа за</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рур</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ий </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">им эт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.2. «Аудитор»ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">хо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">дим(</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>ишлашлари ва ҳужжатларини сақлашлари учун шароит яратиб бериш;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.3. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">З</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ру</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўз</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ини мо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">дий жав</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">х</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ри</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нг а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">дит</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">орл</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик те</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ирувида и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тир</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">эт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иши</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">таъм</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ин</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">аш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.4. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">К</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ла</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ётг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">х</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">изма</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ини </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">уш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бу </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нома </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>асосида тўлаш.</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ажбурия</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и: </span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.1. «Буюртмачи»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инг ички м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">еҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нат тарти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">идалари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иоя қил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.2. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Х</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">изма</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ону</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">й<span class=\"leading\"></span>ва </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ек</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ив </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">усу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар ва в</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сита</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лаш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">з<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">хуло</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">са</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳуж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">жатлар асосида м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ус</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">таҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ам</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лаш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.3. Иш</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">аё</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ида ани</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нган ёки </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нга </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ха</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бар қили</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span>«Буюртмачи»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инг тижо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ирини т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">аш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кил э</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ту</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">вчи маъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мотлар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ош</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span>қи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ма</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»нинг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.3.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳуқуқ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ла</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и:</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.1. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»га топшириқлар бериш, топшириқлар бажарилишини талабл қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.2. Аудиторлик хизмати кўрсатиладиган даврда </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»дан ички м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">еҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нат тарти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">идалари</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иоя қил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инишини талаб қилиш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.3. «Аудитор»дан </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">х</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">изма</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ек</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ив </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">усу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар ва в</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сита</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ри</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лаш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни, асосли </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">хуло</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">са тақдим этишни талаб қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.4. «Аудитор» дан ўзининг тижо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ирини т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">аш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кил э</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ту</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">вчи маъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мотлар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ош</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span>қи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ма</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни талаб қилиш.</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»нинг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.4.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Аудитор»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳуқуқ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ла</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и:</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.1 «Буюртмачи»дан бух</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тер</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">я<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">исо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ч</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span>маъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">жжа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">еж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span>ва б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ош</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қа за</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рур</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ий </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">им эт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">илишини талаб қилиш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.2. «Буюртмачи»дан аудиторлик хизматини кўрсатиш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> учун зарар бўлган шароитлар яратиб берилишини талаб қилиш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.3. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">З</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ру</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ратга асосан «Буюртмачи»нинг мо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">дий жав</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">х</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ри</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> те</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ириш жараёнларига жалб қилиш;</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.4. Кўрсатилган хизмат учун ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> тўланишини талаб қилиш. <span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">«Буюртмачи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">4</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТАР</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">РНИН</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЖА</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ВО</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ГА</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЛИГ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И<span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">У</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">шб</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тно</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">йича </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">з<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бур</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ия</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бажа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">маган</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик ёки </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ло</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">з</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">им </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ажада </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бажа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">маганл</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к<span class=\"leading\"></span><span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ч</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тараф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г<span class=\"leading\"></span>жав</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">м</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ону</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нчилик</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳуж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">жат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ига</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> му</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">оф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иқ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">е</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">на</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и.</span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> Маз</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ку</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">шар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тноман</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нг </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">туз</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">лиши</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">рт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инг </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўзг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бузи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ши</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иж</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о<span class=\"leading\"></span>этил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бе</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ко</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">уга</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тили</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ва </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ақи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ий</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иги юзасидан</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ел</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иб чиқувчи ба</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ча низ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,<span class=\"leading\"></span>кел</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">мо</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ч</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар ва т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида келиб чиқадиган низоларни кўриб чиқадиган суд номи </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> суди том</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ан</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ўр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иб</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">чиқилади. </span></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> У</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бу </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">но</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ма бил</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н<span class=\"leading\"></span>наза</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ут</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">маган </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ча мас</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ал</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар Ўз</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">екист</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> Р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">е</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">п</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">икас</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г<span class=\"leading\"></span>Ф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ро</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">е</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">кси, </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">то</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к<span class=\"leading\"></span>фаоли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">я</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ти тў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ғр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">исида</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>ва</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">«</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Хўжа</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик юр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иту</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">вчи с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">у</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ъ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ек</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">р<span class=\"leading\"></span>фаоли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">я</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ти</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инг</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> шар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тномави</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">й-ҳу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қу</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ий</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ба</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">з</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тў</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ғр</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ида</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ги</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">онун</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>билан</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ар</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тиб</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> со</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">над</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">5</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">.</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАР</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТНОМ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">НИН</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">АМАЛ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Қ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Л</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">М</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">УДД</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">АТИ</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Шартнома томонлар имзолаган кундан кучга киради ва </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддати тугайдиган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> га қадар амал қилади.</span></p>\n<p style=\"text-align: justify; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. Шартнома 2 нусхада тузилиб, иккала нусхаси ҳам ҳуқуқий жихатдан тенг кучли ҳисобланиб, бир нусхаси «Буюртмачи»д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">,</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ик</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">к</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">инчи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и<span class=\"leading\"></span>«Буюртмачи»</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">сақл</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">над</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">и</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">.</span></p>\n<p style=\"text-align: center; text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТАР</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ФЛ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">А</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">РН</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ИН</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Г</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> РЕКВИЗИТ</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЛА</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Р</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">И</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">:</span></p>\n<table>\n<tbody><tr>\n<td style=\" width: 704.04432132964px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n<p></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1048",
+  "title": "Аудиторлик хизматлари кўрсатиш тўғрисидаги шартнома.",
+  "retrieved": "2026-10-14",
+  "id": "1048",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Ишончли бошқарувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Ишончли бошқарувчи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Ишончли бошқарувчи ташкилот раҳбарининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Ишончли бошқарувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Ишончли бошқарувчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Ишончли бошқарувчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Ишончли бошқарувчи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Ишончли бошқарувчи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "16",
+      "label": "Бошқарув муассиси бўлган ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Бошқарув муассиси бўлган ташкилот раҳбарининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Бошқарув муассиси бўлган ташкилотнинг  ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "«Буюртмачи» «Аудитор»га аудиторлик хизмати кўрсатганлиги учун тўлайдиган ҳақ миқдори (сўмда)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма (рақам ва сўз билан ёзилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Аудиторлик хизмати кўрсатилиши учун дастлабки тўлов сифатида тўланиши лозим бўлган сумма шартнома имзоланганлигидан сўнг неча банк иш куни ичида тўланиши лозим",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу бандда шартнома суммаснинг дастлабки тўловдан қолган қисми ёзилади",
+      "id": "27",
+      "label": "Аудиторлик хизмати кўрсатилганлиги учун тўланиши лозим бўлган сумманинг қолган қисми (рақам ва сўз билан ёзилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Аудиторлик хизмати кўрсатилганлиги учун тўланидиган сумманинг асосий қисми хизмат кўрсатилганидан сўнг неча банк иш куни ичида тўланиши лозим.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан нақд пул тўлаш, пул кўчириш ёки бошқа усул",
+      "id": "29",
+      "label": "Кўрсатилган хизмат учун тўловларни амалга ошириш усули",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "«Аудитор»нинг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "«Буюртмачи»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "«Аудитор»нинг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Тарафлар ўртасида келиб чиқадиган низоларни кўриб чиқадиган суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Шартноманинг амал қилиш муддати тугайдиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

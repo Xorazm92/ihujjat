@@ -1,0 +1,1285 @@
+{
+  "blocks": [
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 0=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n</td>\n<td style=\"border: 0; width: 244.98614958449px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ ШАРТНОМАСИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ЛИЗИНГ ШАРТНОМАСИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}} (кейинги ўринларда “Лизинг берувчи” деб юритилади) номидан {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}} (кейинги ўринларда “Лизинг олувчи” деб юритилади) номидан {{16}} асосида иш юритувчи {{17}} иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 159.15789473684px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 244.98614958449px;\" 0=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">1. ЛИЗИНГ ШАРТЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "1. ЛИЗИНГ ШАРТЛАРИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. “Лизинг берувчи” “Лизинг олувчига” {{24}} муддатга қуйида келишилган миқдордаги ҳақ эвазига Лизинг олувчи томонидан берилган буюртма талабларига жавоб берувчи {{25}}ни (кейинги ўринларда \"Лизинг объекти\" деб юритилади) ижарага беради. Лизинг объектини етказиб берувчи бўлиб {{26}} ҳисобланади (кейинги ўринларда \"Етказиб берувчи\" деб юритилади).",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Етказиб бериш муддати {{27}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Етказиб бериш жойи (манзили) {{28}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Лизинг олувчи Лизинг объектидан ижара муддати давомида фойдаланиш ҳуқуқини олади, лекин ушбу шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини бошқа шахсга лизинг берувчининг розилигисиз ўтказишига йўл қўйилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. Лизинг берувчи мазкур шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини лизинг олувчининг розилигисиз бошқа шахсга, бу ҳақда уни хабардор қилган ҳолда ўтказишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.4. Ушбу шартнома бир хил кучга эга бўлган 2 нусхада тузилган бўлиб, тарафлар учун бажарилиши мажбурийдир.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 244.91966759003px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\"\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">2. ИЖАРА ҲАҚИ МИҚДОРИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "2. ИЖАРА ҲАҚИ МИҚДОРИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Лизинг олувчи ҳар ойда Лизинг берувчига қуйидагиларни тўлаб боради:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) Лизинг объекти учун ойлик тўлов {{29}} сўм миқдорда;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б)Лизинг объектининг тасодифан нобуд бўлиши, шикастланиши ёки йўқолиши хавф-таҳликаси учун ижара ҳақи умумий миқдорининг фоизи миқдорида комиссион тақдирлаш пули сифатида йиллик тўловларни;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Лизинг объекти учун тўлов амалга ошириладиган давр бошланмасдан туриб, {{30}} сўм миқдорда аванс тариқасида тўланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Тўлаш муддати кечиктирилган тақдирда, Лизинг олувчи ҳар бир кечиктирилган кун учун тўлови кечиктирилган сумманинг {{31}} фоизи миқдорида пеня тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Комиссион тақдирлаш пули ушбу шартнома имзоланган пайтдан бошлаб, ушбу шартнома билан белгиланган барча тўловлар Лизинг берувчига тўлаб бўлинган пайтгача ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 18.548476454294px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 584.24376731302px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">3. ЛИЗИНГ ОБЪЕКТИНИ ЕТКАЗИБ БЕРИШ ВА ҚАБУЛ ҚИЛИШ ТАРТИБИ</span></p>\n</td>\n<td style=\"border: 0; width: 18.481994459834px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "3. ЛИЗИНГ ОБЪЕКТИНИ ЕТКАЗИБ БЕРИШ ВА ҚАБУЛ ҚИЛИШ ТАРТИБИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш юзасидан барча харажатлар {{32}} ҳисобидан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг Лизинг олувчи ушбу шартнома билан белгиланган муддатда уни кўздан кечириши ва Лизинг берувчига қабул қилиш далолатномасини тақдим этиши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Лизинг объектининг нормал ишлашини истисно этувчи бартараф этилмаган камчиликларнинг мавжудлиги сабабли Лизинг олувчи уларни қабул қилишдан бош тортган тақдирда, у бу ҳақда лизинг берувчини камчиликлар аниқланган санадан бошлаб {{33}} кун ичида аниқланган камчиликларни кўрсатган ҳолда ёзма равишда хабардор қилиши лозим. Лизинг олувчининг ушбу эътирозномаси “Лизинг берувчи” учун Лизинг объектини сотиб олиш шартномасини бекор қилиш ҳақида “Етказиб берувчига” билдиришнома бериш ҳуқуқини беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. Агар Лизинг олувчи, лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг икки ҳафталик муддат ичида, сабабларидан қатъи назар Лизинг берувчига қабул қилиш далолатномасини тақдим этмаган ва бартараф этиш мумкин бўлмаган камчиликларнинг мавжудлиги ҳақида билдирмаган бўлса, лизинг обеъкти қабул қилинган деб ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.5. Лизинг олувчи лизинг объектига Етказиб берувчи томонидан берилган кафолатдан фойдаланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг берувчи ўзининг Етказиб берувчига лизинг объектининг носозлиги, лизинг обеъкти ўз вақтида ва бутланган ҳолда етказиб берилмаганлиги, уни ўрнатиш (йиғиш, монтаж қилиш) бўйича мажбуриятларнинг бажарилмаганлиги юзасидан талабномалар билдириш ҳуқуқини Лизинг олувчига топширади.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 122.19390581717px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 442.90304709141px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">4. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 56.17728531856px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "4. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Лизинг берувчи қуйидаги ҳуқуқларга эгадир:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) лизинг олувчининг лизинг объектидан қандай шароитларда фойдаланаётганлигини ва уни белгиланган мақсадига мувофиқ ишлатаётганлигини лизинг шартномаси шартларига ҳамда қонунчилик ҳужжатлари талабларига мувофиқ назорат қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) лизинг олувчининг розилиги билан лизинг объекти ва унинг сотувчисини танлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) қонунчилик ҳужжатларида ёки лизинг шартномасида назарда тутилган ҳолларда ва тартибда лизинг олувчидан лизинг объектини талаб қилиб олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) лизинг олувчи томонидан ўз мажбуриятларининг жиддий равишда бузилишига йўл қўйилган тақдирда, агар лизинг шартномасида бошқача тартиб назарда тутилган бўлмаса, келгуси лизинг тўловларини тўлашни тезлаштиришни ёки гаров нарсасини ундириш учун назарда тутилган тартибда ундирувни лизинг объектига қаратган ва зарарни ундирган ҳолда шартномани бекор қилишни талаб этиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Агар лизинг объекти лизинг берувчининг айби билан етказиб берилмаган бўлса ёки лизинг шартномаси шартларига номувофиқ бўлса, лизинг берувчи лизинг олувчининг розилиги билан ўзи лозим даражада бажармаган лизинг шартномаси шартларини тузатиб бажаришга ёки лизинг олувчига бошқа лизинг объектини таклиф этишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{34}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Лизинг берувчи:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) лизинг шартномаси бўйича мол-мулкни олиши ва уни лизинг олувчига эгалик қилиш ҳамда фойдаланиш учун бериши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) лизинг олувчи учун мол-мулк олаётганда мол-мулк муайян шахсга лизингга беришга мўлжалланганлигини сотувчига маълум қилиши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) лизинг объектини, агар шартномада шундай шартлар назарда тутилган бўлса, сақлаб туриш, таъмирлаш ва унга техник хизмат кўрсатиш бўйича лизинг олувчи олдида ўз зиммасига олинган мажбуриятларни ўз вақтида ва тўлиқ ҳажмда бажариши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг берувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мужбуриятларни бажариши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{35}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Лизинг олувчи қуйидаги ҳуқуқларга эга:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) лизинг объектини мустақил аниқлаш ва сотувчини танлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) лизинг берувчидан лизинг шартномасини бажармаганлик ёки лозим даражада бажармаганлик туфайли етказилган зарар қопланишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) сотувчига лизинг объекти олди-сотди шартномасидан келиб чиқувчи талабларни, жумладан унинг сифати ва бутлиги, топшириш муддати, кафолатли таъмирлаши ва ҳоказолар хусусида талаблар қўйиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) лизинг объекти етказиб берилмаган, тўлиқ етказиб берилмаган, етказиб бериш муддати ўтказиб юборилган ёки сифати талаб даражасида бўлмаган лизинг объекти етказиб берилган такдирда, агар шартномада бошқача қоида назарда тутилган бўлмаса, лизинг тўловлари тўлашни кечиктириш, етказиб бериладиган лизинг объектидан воз кечиш ва лизинг шартномасининг бекор қилинишини талаб этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) лизинг шартномаси муддатидан олдин бекор қилинган такдирда, ўзи илгари аванс сифатида тўлаган тўловларни лизинг объектидан фойдаланишдан олинган фойданинг қийматини чегириб ташлаган ҳолда, қайтариб беришни талаб қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Учинчи шахс ундирувни лизинг объектига қаратганда лизинг олувчи лизинг шартномасини бекор қилиш ва лизинг объектини мулк қилиб олиш билан бир пайтда лизинг шартномаси бўйича тегишли лизинг тўловлари қолдиғини лизинг берувчининг қолган даврда оладиган даромадини чегириб ташлаган ҳолда бир йўла тўлашга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{36}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Лизинг олувчи:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) лизинг объектини қабул қилиб олиши ва ундан лозим даражада фойдаланиши, уни шартнома шартларига мувофиқ сақлаб туриши;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) лизинг тўловларини ўз вақтида тўлаб туриши, агар лизинг шартномасида бошқача тартиб белгиланмаган бўлса, лизинг объектини ўз ҳисобидан жорий таъмирлаши, уни сақлаб туришга доир бошқа харажатлар қилиши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг шартномаси бекор қилинганда лизинг олувчи лизинг объектини лизинг берувчидан қандай ҳолатда олган бўлса, шундай ҳолатда, нормал эскириш ва тарафларнинг келишувида шартлашилган ўзгаришларни ҳисобга олган ҳолда қайтариши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг олувчининг лизинг объектини таъмирлаш ва унга техник хизмат кўрсатишга доир ҳуқуқи ва мажбурияти сотувчи билан алоҳида тузилган шартномада белгиланиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг олувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мажбуриятларни бажариши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{37}}",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 471.2243767313px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">5. ШАРТНОМАНИ БЕКОР ҚИЛИШ ШАРТЛАРИ </span></p>\n</td>\n<td style=\"border: 0; width: 74.991689750693px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "5. ШАРТНОМАНИ БЕКОР ҚИЛИШ ШАРТЛАРИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Ушбу шартноманинг амал қилиш муддати тугаши билан шартнома бекор бўлган ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Лизинг берувчи ушбу шартномани зудлик билан бекор қилиш ҳақида қуйидаги ҳолларда билдиришнома беришга ҳақли:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) лизинг объектининг олди-сотди шартномаси кучга кирмаган бўлса ёки лизинг обеъкти Лизинг олувчига етказиб берилгунга қадар унинг сабабларидан қатъи назар бекор қилинган бўлса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Етказиб берувчи сабабларидан қатъи назар лизинг объектини етказиб бериш имкониятига эга бўлмаса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бу ҳолларда шартнома бекор қилинганда Лизинг олувчи ва Лизинг берувчи ушбу шартномага мувофиқ ўзаро мажбуриятлардан озод қилинадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Лизинг олувчи ушбу шартнома билан назарда тутилган тўловларни амалга ошириш юзасидан мажбуриятларини 3 ҳафтадан ошиқ муддат давомидан бажармасдан келса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Лизинг олувчи тўловни амалга ошириш талаби қўйилгандан кейин 2 ҳафта давомида барча қарзларни (жумладан тўловни кечиктирганлик учун пеняни) тўлиқ тўлаб бермаса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) Лизинг олувчи ушбу шартнома билан назарда тутилган бошқа мажбуриятларга амал қилиш бўйича талабларни қаноатлантирмаса, лизинг объектидан ушбу шартнома шартларини бузган ҳолда фойдаланса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "е) лизинг обеъкти Етказиб берувчи томонидан етказиб берилгандан сўнг Лизинг олувчи жавобгар бўладиган сабабларга кўра лизинг объектининг олди-сотди шартномаси бекор қилинса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ж) ушбу шартноманинг амал қилиш муддати давомида Лизинг олувчининг корхонаси тугатилса.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Мазкур банднинг \"в\" ва \"ж\" кичик бандларида назарда тутилган шартлар мавжуд бўлган ҳолда, Лизинг олувчи шартномани қоплаш суммасини юқорида қайд этилган шартлар асосида тўлаши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Лизинг олувчи лизинг объектини қабул қилиш вақтида унинг нормал ишлашини истисно этадиган ва бартараф этиш имконияти бўлмаган камчиликларни аниқлаган тақдирда ушбу шартномани бекор қилиш ҳуқуқига эга. Ушбу шартномани бекор қилиш ҳақида Лизинг олувчи лизинг объектини етказиб бериш муддати тугаган санадан бошлаб 10 кундан кечиктирмай ёзма равишда Лизинг берувчини хабардор қилиши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 18.548476454294px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 584.24376731302px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">6. ШАРТНОМА БЕКОР ҚИЛИНГАНДАН КЕЙИНГИ ҲАРАКАТЛАР ТАРТИБИ </span></p>\n</td>\n<td style=\"border: 0; width: 18.481994459834px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "6. ШАРТНОМА БЕКОР ҚИЛИНГАНДАН КЕЙИНГИ ҲАРАКАТЛАР ТАРТИБИ"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Шартномани бекор қилиш ҳақида билдиришнома олган Лизинг олувчи лизинг объектидан фойдаланиш ҳуқуқидан маҳрум бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Агар Лизинг олувчи шартномани қоплаш суммасини тўламаган ёки ушбу шартнома билан назарда тутилган бошқа тўловларни амалга оширмаган бўлса, Лизинг олувчи Лизинг берувчидан талабномани олган санадан бошлаб 4 ҳафталик муддат ичида Лизинг берувчи томонидан кўрсатилган манзилга лизинг объектини жўнатиши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Лизинг объектини жўнатиш ва ташиш бўйича барча таҳлика ва харажатлар Лизинг олувчига юклатилади. Агар, мазкур шартга қарамасдан, Лизинг олувчи лизинг объектини жўнатиш чораларини кўрмаса, Лизинг берувчи лизинг объектига эгалик қилиш ҳуқуқига киришиш ва Лизинг олувчи ҳисобидан ўз билганича ташиб кетиш чораларини кўришга ҳақли. Бу ҳолда ташиш билан боғлиқ барча хавф-таҳликалар учун жавобгарлик Лизинг олувчига юклатилади.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 37.362880886427px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 546.61495844875px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">7. ЛИЗИНГ ОБЪЕКТИНИ ҚАЙТАРИШ БИЛАН БОҒЛИК МАЖБУРИЯТЛАР</span></p>\n</td>\n<td style=\"border: 0; width: 37.296398891967px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "7. ЛИЗИНГ ОБЪЕКТИНИ ҚАЙТАРИШ БИЛАН БОҒЛИК МАЖБУРИЯТЛАР"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Агар Лизинг олувчи лизинг объектига ўзгартиришлар киритган бўлса, у Лизинг берувчининг талабига мувофиқ ва ўз ҳисобидан лизинг объектининг дастлабки ҳолатини тиклаб бериши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. Агарда Лизинг олувчи ижара муддати тугагандан сўнг ёки шартнома бекор қилингандан сўнг лизинг объектини қайтармаса, ундан ҳар бир кечиктирилган кун учун лизинг обеъкти қолдиқ қийматининг {{38}} % миқдорида пеня Лизинг берувчига лизинг обеъкти қиймати тўлиқ қайтарилгунга қадар ундирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.3. Ушбу шартномада белгиланган ижара муддати тугагандан сўнг Лизинг олувчининг лизинг объектидан фойдаланишни давом эттириши, ижара муддатининг узайтирилиши ёки қайта шартнома тузилиши сифатида қаралмаслиги шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 480.6648199446px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"></p>\n</td>\n<td style=\"border: 0; width: 65.551246537396px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ БЕРУВЧИ:</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ ОЛУВЧИ:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилотнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг телефон рақами </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи ташкилотнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 159.8891966759px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 160.2216066482px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n<td style=\"border: 0; width: 18.814404432133px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 197.91689750693px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи (ташкилот раҳбари)нинг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 113.08587257618px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">____________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 159.8891966759px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 160.2216066482px;\" 7=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 18.814404432133px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 197.91689750693px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 113.08587257618px;\" 7=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "ЛИЗИНГ БЕРУВЧИ:"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "ЛИЗИНГ ОЛУВЧИ:"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{13}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Манзил: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк {{9}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{10}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{12}}"
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "_______________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{17}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "____________"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Лизинг берувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "7",
+      "label": "Лизинг берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Лизинг берувчи ташкилот раҳбарининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Лизинг берувчининг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Лизинг берувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Лизинг берувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Лизинг берувчининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Лизинг берувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Лизинг олувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "16",
+      "label": "Лизинг олувчи ташкилотнинг вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Лизинг олувчи (ташкилот раҳбари)нинг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Лизинг олувчининг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Лизинг олувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Лизинг олувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Лизинг олувчи ташкилотнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Лизинг олувчининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Муддат кунлар, ойлар, йиллар билан кўрсатилади",
+      "id": "24",
+      "label": "Лизингга берилаётган моддий қийматдаги лизинг объектининг лизинг олувчи томонидан фойдаланиш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Лизингга берилаётган лизинг объектининг номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Муддат кунлар, ойлар, йиллар билан кўрсатилади",
+      "id": "27",
+      "label": "Лизинг объектини етказиб бериш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Лизинг объектини етказиб бериш манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Лизинг обеъкти учун ойлик ижара тўлови миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Ижара тўловининг аванс миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Лизинг обеъкти учун ойлик ижара тўлови кечикканда тўланадиган кунлик пеня миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Ушбу бандда лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш билан боғлиқ харажатлар кимнинг ҳисобидан амалга оширилиши кўрсатилади",
+      "id": "32",
+      "label": "Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш билан боғлиқ харажатларни қоплаб берувчи тараф",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Лизинг олувчи томонидан лизинг объектидаги камчиликлар аниқланган тақдирда лизинг берувчини огоҳлантириш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Тарафлар ўзаро келишув орқали лизинг берувчининг бошқа ҳуқуқларини кўрсатиб ўтиши мумкин",
+      "id": "34",
+      "label": "Лизинг берувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Тарафлар ўзаро келишув орқали лизинг берувчининг бошқа мажбуриятларини ҳам кўрсатиб ўтиши мумкин",
+      "id": "35",
+      "label": "Лизинг берувчининг шартномада назарда тутилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Лизинг олувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Тарафлар ўзаро келишув орқали лизинг олувчининг бошқа мажбуриятларини ҳам кўрсатиб ўтиши мумкин",
+      "id": "37",
+      "label": "Лизинг олувчининг шартномада назарда тутилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Лизинг олувчи лизинг оьъектини белгиланган муддатда ўз қайтармаганда қайтарилмаган ҳар бир кун учун тўланадиган пеня миқдори",
+      "options": []
+    }
+  ],
+  "full_text": "ЛИЗИНГ ШАРТНОМАСИ\n\n\n \n\n\n\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \n{{6}} (кейинги ўринларда “Лизинг берувчи” деб юритилади) номидан {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}} (кейинги ўринларда “Лизинг олувчи” деб юритилади) номидан {{16}} асосида иш юритувчи {{17}} иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар:\n\n\n\n \n\n\n \n1. ЛИЗИНГ ШАРТЛАРИ\n\n\n \n\n\n\n \n1.1. “Лизинг берувчи” “Лизинг олувчига” {{24}} муддатга қуйида келишилган миқдордаги ҳақ эвазига Лизинг олувчи томонидан берилган буюртма талабларига жавоб берувчи {{25}}ни (кейинги ўринларда \"Лизинг объекти\" деб юритилади) ижарага беради. Лизинг объектини етказиб берувчи бўлиб {{26}} ҳисобланади (кейинги ўринларда \"Етказиб берувчи\" деб юритилади). \nЕтказиб бериш муддати {{27}}\nЕтказиб бериш жойи (манзили) {{28}}\n1.2. Лизинг олувчи Лизинг объектидан ижара муддати давомида фойдаланиш ҳуқуқини олади, лекин ушбу шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини бошқа шахсга лизинг берувчининг розилигисиз ўтказишига йўл қўйилмайди. \n1.3. Лизинг берувчи мазкур шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини лизинг олувчининг розилигисиз бошқа шахсга, бу ҳақда уни хабардор қилган ҳолда ўтказишга ҳақли.\n1.4. Ушбу шартнома бир хил кучга эга бўлган 2 нусхада тузилган бўлиб, тарафлар учун бажарилиши мажбурийдир.\n\n\n\n \n\n\n \n2. ИЖАРА ҲАҚИ МИҚДОРИ\n\n\n \n\n\n\n \n2.1. Лизинг олувчи ҳар ойда Лизинг берувчига қуйидагиларни тўлаб боради:\nа) Лизинг объекти учун ойлик тўлов {{29}} сўм миқдорда;\nб)Лизинг объектининг тасодифан нобуд бўлиши, шикастланиши ёки йўқолиши хавф-таҳликаси учун ижара ҳақи умумий миқдорининг фоизи миқдорида комиссион тақдирлаш пули сифатида йиллик тўловларни; \n2.2. Лизинг объекти учун тўлов амалга ошириладиган давр бошланмасдан туриб, {{30}} сўм миқдорда аванс тариқасида тўланади.\nТўлаш муддати кечиктирилган тақдирда, Лизинг олувчи ҳар бир кечиктирилган кун учун тўлови кечиктирилган сумманинг {{31}} фоизи миқдорида пеня тўлайди.\n2.3. Комиссион тақдирлаш пули ушбу шартнома имзоланган пайтдан бошлаб, ушбу шартнома билан белгиланган барча тўловлар Лизинг берувчига тўлаб бўлинган пайтгача ҳисобланади.\n\n\n\n \n\n\n \n3. ЛИЗИНГ ОБЪЕКТИНИ ЕТКАЗИБ БЕРИШ ВА ҚАБУЛ ҚИЛИШ ТАРТИБИ\n\n\n \n\n\n\n \n3.1. Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш юзасидан барча харажатлар {{32}} ҳисобидан амалга оширилади. \n3.2. Лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг Лизинг олувчи ушбу шартнома билан белгиланган муддатда уни кўздан кечириши ва Лизинг берувчига қабул қилиш далолатномасини тақдим этиши лозим.\n3.3. Лизинг объектининг нормал ишлашини истисно этувчи бартараф этилмаган камчиликларнинг мавжудлиги сабабли Лизинг олувчи уларни қабул қилишдан бош тортган тақдирда, у бу ҳақда лизинг берувчини камчиликлар аниқланган санадан бошлаб {{33}} кун ичида аниқланган камчиликларни кўрсатган ҳолда ёзма равишда хабардор қилиши лозим. Лизинг олувчининг ушбу эътирозномаси “Лизинг берувчи” учун Лизинг объектини сотиб олиш шартномасини бекор қилиш ҳақида “Етказиб берувчига” билдиришнома бериш ҳуқуқини беради.\n3.4. Агар Лизинг олувчи, лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг икки ҳафталик муддат ичида, сабабларидан қатъи назар Лизинг берувчига қабул қилиш далолатномасини тақдим этмаган ва бартараф этиш мумкин бўлмаган камчиликларнинг мавжудлиги ҳақида билдирмаган бўлса, лизинг обеъкти қабул қилинган деб ҳисобланади.\n3.5. Лизинг олувчи лизинг объектига Етказиб берувчи томонидан берилган кафолатдан фойдаланади. \nЛизинг берувчи ўзининг Етказиб берувчига лизинг объектининг носозлиги, лизинг обеъкти ўз вақтида ва бутланган ҳолда етказиб берилмаганлиги, уни ўрнатиш (йиғиш, монтаж қилиш) бўйича мажбуриятларнинг бажарилмаганлиги юзасидан талабномалар билдириш ҳуқуқини Лизинг олувчига топширади.\n\n\n\n \n\n\n \n4. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n\n\n \n\n\n\n \n4.1. Лизинг берувчи қуйидаги ҳуқуқларга эгадир:\nа) лизинг олувчининг лизинг объектидан қандай шароитларда фойдаланаётганлигини ва уни белгиланган мақсадига мувофиқ ишлатаётганлигини лизинг шартномаси шартларига ҳамда қонунчилик ҳужжатлари талабларига мувофиқ назорат қилиш;\nб) лизинг олувчининг розилиги билан лизинг объекти ва унинг сотувчисини танлаш;\nв) қонунчилик ҳужжатларида ёки лизинг шартномасида назарда тутилган ҳолларда ва тартибда лизинг олувчидан лизинг объектини талаб қилиб олиш;\nг) лизинг олувчи томонидан ўз мажбуриятларининг жиддий равишда бузилишига йўл қўйилган тақдирда, агар лизинг шартномасида бошқача тартиб назарда тутилган бўлмаса, келгуси лизинг тўловларини тўлашни тезлаштиришни ёки гаров нарсасини ундириш учун назарда тутилган тартибда ундирувни лизинг объектига қаратган ва зарарни ундирган ҳолда шартномани бекор қилишни талаб этиш.\nАгар лизинг объекти лизинг берувчининг айби билан етказиб берилмаган бўлса ёки лизинг шартномаси шартларига номувофиқ бўлса, лизинг берувчи лизинг олувчининг розилиги билан ўзи лозим даражада бажармаган лизинг шартномаси шартларини тузатиб бажаришга ёки лизинг олувчига бошқа лизинг объектини таклиф этишга ҳақли.\n{{34}}\n4.2. Лизинг берувчи:\nа) лизинг шартномаси бўйича мол-мулкни олиши ва уни лизинг олувчига эгалик қилиш ҳамда фойдаланиш учун бериши;\nб) лизинг олувчи учун мол-мулк олаётганда мол-мулк муайян шахсга лизингга беришга мўлжалланганлигини сотувчига маълум қилиши;\nв) лизинг объектини, агар шартномада шундай шартлар назарда тутилган бўлса, сақлаб туриш, таъмирлаш ва унга техник хизмат кўрсатиш бўйича лизинг олувчи олдида ўз зиммасига олинган мажбуриятларни ўз вақтида ва тўлиқ ҳажмда бажариши шарт.\nЛизинг берувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мужбуриятларни бажариши мумкин.\n{{35}}\n4.3. Лизинг олувчи қуйидаги ҳуқуқларга эга:\nа) лизинг объектини мустақил аниқлаш ва сотувчини танлаш;\nб) лизинг берувчидан лизинг шартномасини бажармаганлик ёки лозим даражада бажармаганлик туфайли етказилган зарар қопланишини талаб қилиш;\nв) сотувчига лизинг объекти олди-сотди шартномасидан келиб чиқувчи талабларни, жумладан унинг сифати ва бутлиги, топшириш муддати, кафолатли таъмирлаши ва ҳоказолар хусусида талаблар қўйиш;\nг) лизинг объекти етказиб берилмаган, тўлиқ етказиб берилмаган, етказиб бериш муддати ўтказиб юборилган ёки сифати талаб даражасида бўлмаган лизинг объекти етказиб берилган такдирда, агар шартномада бошқача қоида назарда тутилган бўлмаса, лизинг тўловлари тўлашни кечиктириш, етказиб бериладиган лизинг объектидан воз кечиш ва лизинг шартномасининг бекор қилинишини талаб этиш;\nд) лизинг шартномаси муддатидан олдин бекор қилинган такдирда, ўзи илгари аванс сифатида тўлаган тўловларни лизинг объектидан фойдаланишдан олинган фойданинг қийматини чегириб ташлаган ҳолда, қайтариб беришни талаб қилиш.\n Учинчи шахс ундирувни лизинг объектига қаратганда лизинг олувчи лизинг шартномасини бекор қилиш ва лизинг объектини мулк қилиб олиш билан бир пайтда лизинг шартномаси бўйича тегишли лизинг тўловлари қолдиғини лизинг берувчининг қолган даврда оладиган даромадини чегириб ташлаган ҳолда бир йўла тўлашга ҳақли.\n{{36}}\n4.4. Лизинг олувчи:\nа) лизинг объектини қабул қилиб олиши ва ундан лозим даражада фойдаланиши, уни шартнома шартларига мувофиқ сақлаб туриши;\nб) лизинг тўловларини ўз вақтида тўлаб туриши, агар лизинг шартномасида бошқача тартиб белгиланмаган бўлса, лизинг объектини ўз ҳисобидан жорий таъмирлаши, уни сақлаб туришга доир бошқа харажатлар қилиши шарт.\nЛизинг шартномаси бекор қилинганда лизинг олувчи лизинг объектини лизинг берувчидан қандай ҳолатда олган бўлса, шундай ҳолатда, нормал эскириш ва тарафларнинг келишувида шартлашилган ўзгаришларни ҳисобга олган ҳолда қайтариши шарт.\nЛизинг олувчининг лизинг объектини таъмирлаш ва унга техник хизмат кўрсатишга доир ҳуқуқи ва мажбурияти сотувчи билан алоҳида тузилган шартномада белгиланиши мумкин.\nЛизинг олувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мажбуриятларни бажариши мумкин.\n{{37}}\n\n\n\n \n\n\n \n5. ШАРТНОМАНИ БЕКОР ҚИЛИШ ШАРТЛАРИ \n\n\n \n\n\n\n \n5.1. Ушбу шартноманинг амал қилиш муддати тугаши билан шартнома бекор бўлган ҳисобланади.\n5.2. Лизинг берувчи ушбу шартномани зудлик билан бекор қилиш ҳақида қуйидаги ҳолларда билдиришнома беришга ҳақли:\nа) лизинг объектининг олди-сотди шартномаси кучга кирмаган бўлса ёки лизинг обеъкти Лизинг олувчига етказиб берилгунга қадар унинг сабабларидан қатъи назар бекор қилинган бўлса;\nб) Етказиб берувчи сабабларидан қатъи назар лизинг объектини етказиб бериш имкониятига эга бўлмаса;\nБу ҳолларда шартнома бекор қилинганда Лизинг олувчи ва Лизинг берувчи ушбу шартномага мувофиқ ўзаро мажбуриятлардан озод қилинадилар.\nв) Лизинг олувчи ушбу шартнома билан назарда тутилган тўловларни амалга ошириш юзасидан мажбуриятларини 3 ҳафтадан ошиқ муддат давомидан бажармасдан келса; \nг) Лизинг олувчи тўловни амалга ошириш талаби қўйилгандан кейин 2 ҳафта давомида барча қарзларни (жумладан тўловни кечиктирганлик учун пеняни) тўлиқ тўлаб бермаса;\nд) Лизинг олувчи ушбу шартнома билан назарда тутилган бошқа мажбуриятларга амал қилиш бўйича талабларни қаноатлантирмаса, лизинг объектидан ушбу шартнома шартларини бузган ҳолда фойдаланса;\nе) лизинг обеъкти Етказиб берувчи томонидан етказиб берилгандан сўнг Лизинг олувчи жавобгар бўладиган сабабларга кўра лизинг объектининг олди-сотди шартномаси бекор қилинса;\nж) ушбу шартноманинг амал қилиш муддати давомида Лизинг олувчининг корхонаси тугатилса.\nМазкур банднинг \"в\" ва \"ж\" кичик бандларида назарда тутилган шартлар мавжуд бўлган ҳолда, Лизинг олувчи шартномани қоплаш суммасини юқорида қайд этилган шартлар асосида тўлаши лозим. \n5.3. Лизинг олувчи лизинг объектини қабул қилиш вақтида унинг нормал ишлашини истисно этадиган ва бартараф этиш имконияти бўлмаган камчиликларни аниқлаган тақдирда ушбу шартномани бекор қилиш ҳуқуқига эга. Ушбу шартномани бекор қилиш ҳақида Лизинг олувчи лизинг объектини етказиб бериш муддати тугаган санадан бошлаб 10 кундан кечиктирмай ёзма равишда Лизинг берувчини хабардор қилиши лозим.\n \n\n\n\n \n\n\n6. ШАРТНОМА БЕКОР ҚИЛИНГАНДАН КЕЙИНГИ ҲАРАКАТЛАР ТАРТИБИ \n\n\n \n\n\n\n \n6.1. Шартномани бекор қилиш ҳақида билдиришнома олган Лизинг олувчи лизинг объектидан фойдаланиш ҳуқуқидан маҳрум бўлади.\n6.2. Агар Лизинг олувчи шартномани қоплаш суммасини тўламаган ёки ушбу шартнома билан назарда тутилган бошқа тўловларни амалга оширмаган бўлса, Лизинг олувчи Лизинг берувчидан талабномани олган санадан бошлаб 4 ҳафталик муддат ичида Лизинг берувчи томонидан кўрсатилган манзилга лизинг объектини жўнатиши лозим.\nЛизинг объектини жўнатиш ва ташиш бўйича барча таҳлика ва харажатлар Лизинг олувчига юклатилади. Агар, мазкур шартга қарамасдан, Лизинг олувчи лизинг объектини жўнатиш чораларини кўрмаса, Лизинг берувчи лизинг объектига эгалик қилиш ҳуқуқига киришиш ва Лизинг олувчи ҳисобидан ўз билганича ташиб кетиш чораларини кўришга ҳақли. Бу ҳолда ташиш билан боғлиқ барча хавф-таҳликалар учун жавобгарлик Лизинг олувчига юклатилади.\n \n\n\n\n \n\n\n7. ЛИЗИНГ ОБЪЕКТИНИ ҚАЙТАРИШ БИЛАН БОҒЛИК МАЖБУРИЯТЛАР\n\n\n \n\n\n\n \n7.1. Агар Лизинг олувчи лизинг объектига ўзгартиришлар киритган бўлса, у Лизинг берувчининг талабига мувофиқ ва ўз ҳисобидан лизинг объектининг дастлабки ҳолатини тиклаб бериши лозим.\n7.2. Агарда Лизинг олувчи ижара муддати тугагандан сўнг ёки шартнома бекор қилингандан сўнг лизинг объектини қайтармаса, ундан ҳар бир кечиктирилган кун учун лизинг обеъкти қолдиқ қийматининг {{38}} % миқдорида пеня Лизинг берувчига лизинг обеъкти қиймати тўлиқ қайтарилгунга қадар ундирилади. \n7.3. Ушбу шартномада белгиланган ижара муддати тугагандан сўнг Лизинг олувчининг лизинг объектидан фойдаланишни давом эттириши, ижара муддатининг узайтирилиши ёки қайта шартнома тузилиши сифатида қаралмаслиги шарт.\n\nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ\n\n\n\n\n \n\n\n\n\n\n \n\n\n\n\n\n\nЛИЗИНГ БЕРУВЧИ:\n\n\n \n\n\nЛИЗИНГ ОЛУВЧИ:\n\n\n\n\n Манзил: {{13}}\n\n\n \n\n\nМанзил: {{22}}\n\n\n\n\nБанк {{9}}\n\n\n \n\n\nБанк {{18}}\n\n\n\n\nҲ/Р: {{10}}\n\n\n \n\n\nҲ/Р: {{19}}\n\n\n\n\nСТИР: {{11}}\n\n\n \n\n\nСТИР: {{20}}\n\n\n\n\nТелефон: {{12}}\n\n\n \n\n\nТелефон: {{21}}\n\n\n\n\n{{8}}\n\n\n_______________\n\n\n \n\n\n \n\n\n{{17}}\n\n\n____________\n\n\n\n\n \n\n\n(Имзо)\n\n\n \n\n\n \n\n\n \n\n\n(Имзо)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 0=\"\">\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n</td>\n<td style=\"border: 0; width: 244.98614958449px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ ШАРТНОМАСИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилот номи, ташкилий ҳуқуқий шакли </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинги ўринларда “Лизинг берувчи” деб юритилади) номидан </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилот раҳбарининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинги ўринларда “Лизинг олувчи” деб юритилади) номидан </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи ташкилотнинг вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи (ташкилот раҳбари)нинг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> иккинчи томондан қуйидагилар ҳақида ушбу шартномани туздилар:</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 159.15789473684px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 244.98614958449px;\" 0=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">1. ЛИЗИНГ ШАРТЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. “Лизинг берувчи” “Лизинг олувчига” </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизингга берилаётган моддий қийматдаги лизинг объектининг лизинг олувчи томонидан фойдаланиш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> муддатга қуйида келишилган миқдордаги ҳақ эвазига Лизинг олувчи томонидан берилган буюртма талабларига жавоб берувчи </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизингга берилаётган лизинг объектининг номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ни (кейинги ўринларда \"Лизинг объекти\" деб юритилади) ижарага беради. Лизинг объектини етказиб берувчи бўлиб </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектини лизинг олувчига етказиб берувчи ташкилот номи ёки шахснинг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳисобланади (кейинги ўринларда \"Етказиб берувчи\" деб юритилади). </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Етказиб</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">бе</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ри</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ш</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> му</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ати </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектини етказиб бериш муддати </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Етказиб бериш жойи (манзили) </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектини етказиб бериш манзили</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.2. Лизинг олувчи Лизинг объектидан ижара муддати давомида фойдаланиш ҳуқуқини олади, лекин ушбу шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини бошқа шахсга лизинг берувчининг розилигисиз ўтказишига йўл қўйилмайди. </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.3. Лизинг берувчи мазкур шартнома юзасидан ўзининг ҳуқуқ ва мажбуриятларини лизинг олувчининг розилигисиз бошқа шахсга, бу ҳақда уни хабардор қилган ҳолда ўтказишга ҳақли.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.4. Ушбу шартнома бир хил кучга эга бўлган 2 нусхада тузилган бўлиб, тарафлар учун бажарилиши мажбурийдир.</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 244.91966759003px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\"\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">2. ИЖАРА ҲАҚИ МИҚДОРИ</span></p>\n</td>\n<td style=\"border: 0; width: 169.26315789474px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Лизинг олувчи ҳар ойда Лизинг берувчига қуйидагиларни тўлаб боради:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) Лизинг объекти учун ойлик тўлов </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг обеъкти учун ойлик ижара тўлови миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм миқдорда;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б)</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектининг</span><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> тасодифан нобуд бўлиши, шикастланиши ёки йўқолиши хавф-таҳликаси учун ижара ҳақи умумий миқдорининг фоизи миқдорида комиссион тақдирлаш пули сифатида йиллик тўловларни; </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. Лизинг объекти учун тўлов амалга ошириладиган давр бошланмасдан туриб, </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара тўловининг аванс миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм миқдорда аванс тариқасида тўланади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тўлаш муддати кечиктирилган тақдирда, Лизинг олувчи ҳар бир кечиктирилган кун учун тўлови кечиктирилган сумманинг </span><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг обеъкти учун ойлик ижара тўлови кечикканда тўланадиган кунлик пеня миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> фоизи миқдорида пеня тўлайди.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.3. Комиссион тақдирлаш пули ушбу шартнома имзоланган пайтдан бошлаб, ушбу шартнома билан белгиланган барча тўловлар Лизинг берувчига тўлаб бўлинган пайтгача ҳисобланади.</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 18.548476454294px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 584.24376731302px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">3. ЛИЗИНГ ОБЪЕКТИНИ ЕТКАЗИБ БЕРИШ ВА ҚАБУЛ ҚИЛИШ ТАРТИБИ</span></p>\n</td>\n<td style=\"border: 0; width: 18.481994459834px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1. Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш юзасидан барча харажатлар </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш билан боғлиқ харажатларни қоплаб берувчи тараф</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; color: #ff0000;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳисобидан амалга оширилади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2. Лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг Лизинг олувчи ушбу шартнома билан белгиланган муддатда уни кўздан кечириши ва Лизинг берувчига қабул қилиш далолатномасини тақдим этиши лозим.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3. Лизинг объектининг нормал ишлашини истисно этувчи бартараф этилмаган камчиликларнинг мавжудлиги сабабли Лизинг олувчи уларни қабул қилишдан бош тортган тақдирда, у бу ҳақда лизинг берувчини камчиликлар аниқланган санадан бошлаб </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи томонидан лизинг объектидаги камчиликлар аниқланган тақдирда лизинг берувчини огоҳлантириш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кун ичида аниқланган камчиликларни кўрсатган ҳолда ёзма равишда хабардор қилиши лозим. Лизинг олувчининг ушбу эътирозномаси “Лизинг берувчи” учун Лизинг объектини сотиб олиш шартномасини бекор қилиш ҳақида “Етказиб берувчига” билдиришнома бериш ҳуқуқини беради.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4. Агар Лизинг олувчи, лизинг обеъкти белгиланган манзилга етказиб берилгандан сўнг икки ҳафталик муддат ичида, сабабларидан қатъи назар Лизинг берувчига қабул қилиш далолатномасини тақдим этмаган ва бартараф этиш мумкин бўлмаган камчиликларнинг мавжудлиги ҳақида билдирмаган бўлса, лизинг обеъкти қабул қилинган деб ҳисобланади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.5. Лизинг олувчи лизинг объектига Етказиб берувчи томонидан берилган кафолатдан фойдаланади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ўзининг Етказиб берувчига лизинг объектининг носозлиги, лизинг обеъкти ўз вақтида ва бутланган ҳолда етказиб берилмаганлиги, уни ўрнатиш (йиғиш, монтаж қилиш) бўйича мажбуриятларнинг бажарилмаганлиги юзасидан талабномалар билдириш ҳуқуқини Лизинг олувчига топширади.</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 122.19390581717px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 442.90304709141px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">4. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n</td>\n<td style=\"border: 0; width: 56.17728531856px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. Лизинг берувчи қуйидаги ҳуқуқларга эгадир:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) лизинг олувчининг лизинг объектидан қандай шароитларда фойдаланаётганлигини ва уни белгиланган мақсадига мувофиқ ишлатаётганлигини лизинг шартномаси шартларига ҳамда қонунчилик ҳужжатлари талабларига мувофиқ назорат қилиш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) лизинг олувчининг розилиги билан лизинг объекти ва унинг сотувчисини танлаш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) қонунчилик ҳужжатларида ёки лизинг шартномасида назарда тутилган ҳолларда ва тартибда лизинг олувчидан лизинг объектини талаб қилиб олиш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) лизинг олувчи томонидан ўз мажбуриятларининг жиддий равишда бузилишига йўл қўйилган тақдирда, агар лизинг шартномасида бошқача тартиб назарда тутилган бўлмаса, келгуси лизинг тўловларини тўлашни тезлаштиришни ёки гаров нарсасини ундириш учун назарда тутилган тартибда ундирувни лизинг объектига қаратган ва зарарни ундирган ҳолда шартномани бекор қилишни талаб этиш.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Агар лизинг объекти лизинг берувчининг айби билан етказиб берилмаган бўлса ёки лизинг шартномаси шартларига номувофиқ бўлса, лизинг берувчи лизинг олувчининг розилиги билан ўзи лозим даражада бажармаган лизинг шартномаси шартларини тузатиб бажаришга ёки лизинг олувчига бошқа лизинг объектини таклиф этишга ҳақли.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2. Лизинг берувчи:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) лизинг шартномаси бўйича мол-мулкни олиши ва уни лизинг олувчига эгалик қилиш ҳамда фойдаланиш учун бериши;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) лизинг олувчи учун мол-мулк олаётганда мол-мулк муайян шахсга лизингга беришга мўлжалланганлигини сотувчига маълум қилиши;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) лизинг объектини, агар шартномада шундай шартлар назарда тутилган бўлса, сақлаб туриш, таъмирлаш ва унга техник хизмат кўрсатиш бўйича лизинг олувчи олдида ўз зиммасига олинган мажбуриятларни ўз вақтида ва тўлиқ ҳажмда бажариши шарт.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мужбуриятларни бажариши мумкин.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг шартномада назарда тутилганидан бошқа мажбуриятлари </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3. Лизинг олувчи қуйидаги ҳуқуқларга эга:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) лизинг объектини мустақил аниқлаш ва сотувчини танлаш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) лизинг берувчидан лизинг шартномасини бажармаганлик ёки лозим даражада бажармаганлик туфайли етказилган зарар қопланишини талаб қилиш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) сотувчига лизинг объекти олди-сотди шартномасидан келиб чиқувчи талабларни, жумладан унинг сифати ва бутлиги, топшириш муддати, кафолатли таъмирлаши ва ҳоказолар хусусида талаблар қўйиш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) лизинг объекти етказиб берилмаган, тўлиқ етказиб берилмаган, етказиб бериш муддати ўтказиб юборилган ёки сифати талаб даражасида бўлмаган лизинг объекти етказиб берилган такдирда, агар шартномада бошқача қоида назарда тутилган бўлмаса, лизинг тўловлари тўлашни кечиктириш, етказиб бериладиган лизинг объектидан воз кечиш ва лизинг шартномасининг бекор қилинишини талаб этиш;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д) лизинг шартномаси муддатидан олдин бекор қилинган такдирда, ўзи илгари аванс сифатида тўлаган тўловларни лизинг объектидан фойдаланишдан олинган фойданинг қийматини чегириб ташлаган ҳолда, қайтариб беришни талаб қилиш.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> Учинчи шахс ундирувни лизинг объектига қаратганда лизинг олувчи лизинг шартномасини бекор қилиш ва лизинг объектини мулк қилиб олиш билан бир пайтда лизинг шартномаси бўйича тегишли лизинг тўловлари қолдиғини лизинг берувчининг қолган даврда оладиган даромадини чегириб ташлаган ҳолда бир йўла тўлашга ҳақли.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.4. Лизинг олувчи:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) лизинг объектини қабул қилиб олиши ва ундан лозим даражада фойдаланиши, уни шартнома шартларига мувофиқ сақлаб туриши;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) лизинг тўловларини ўз вақтида тўлаб туриши, агар лизинг шартномасида бошқача тартиб белгиланмаган бўлса, лизинг объектини ўз ҳисобидан жорий таъмирлаши, уни сақлаб туришга доир бошқа харажатлар қилиши шарт.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг шартномаси бекор қилинганда лизинг олувчи лизинг объектини лизинг берувчидан қандай ҳолатда олган бўлса, шундай ҳолатда, нормал эскириш ва тарафларнинг келишувида шартлашилган ўзгаришларни ҳисобга олган ҳолда қайтариши шарт.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг лизинг объектини таъмирлаш ва унга техник хизмат кўрсатишга доир ҳуқуқи ва мажбурияти сотувчи билан алоҳида тузилган шартномада белгиланиши мумкин.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи қонунчилик ҳужжатларида белгиланган бошқа ҳуқуқларга эга бўлиши ва ўзга мажбуриятларни бажариши мумкин.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг шартномада назарда тутилганидан бошқа мажбуриятлари</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 471.2243767313px;\" 0=\"\">\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">5. ШАРТНОМАНИ БЕКОР ҚИЛИШ ШАРТЛАРИ </span></p>\n</td>\n<td style=\"border: 0; width: 74.991689750693px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Ушбу шартноманинг амал қилиш муддати тугаши билан шартнома бекор бўлган ҳисобланади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. Лизинг берувчи ушбу шартномани зудлик билан бекор қилиш ҳақида қуйидаги ҳолларда билдиришнома беришга ҳақли:</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) лизинг объектининг олди-сотди шартномаси кучга кирмаган бўлса ёки лизинг обеъкти Лизинг олувчига етказиб берилгунга қадар унинг сабабларидан қатъи назар бекор қилинган бўлса;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) Етказиб берувчи сабабларидан қатъи назар лизинг объектини етказиб бериш имкониятига эга бўлмаса;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бу ҳолларда шартнома бекор қилинганда Лизинг олувчи ва Лизинг берувчи ушбу шартномага мувофиқ ўзаро мажбуриятлардан озод қилинадилар.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) Лизинг олувчи ушбу шартнома билан назарда тутилган тўловларни амалга ошириш юзасидан мажбуриятларини 3 ҳафтадан ошиқ муддат давомидан бажармасдан келса; </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) Лизинг олувчи тўловни амалга ошириш талаби қўйилгандан кейин 2 ҳафта давомида барча қарзларни (жумладан тўловни кечиктирганлик учун пеняни) тўлиқ тўлаб бермаса;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д) Лизинг олувчи ушбу шартнома билан назарда тутилган бошқа мажбуриятларга амал қилиш бўйича талабларни қаноатлантирмаса, лизинг объектидан ушбу шартнома шартларини бузган ҳолда фойдаланса;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">е) лизинг обеъкти Етказиб берувчи томонидан етказиб берилгандан сўнг Лизинг олувчи жавобгар бўладиган сабабларга кўра лизинг объектининг олди-сотди шартномаси бекор қилинса;</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ж) ушбу шартноманинг амал қилиш муддати давомида Лизинг олувчининг корхонаси тугатилса.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мазкур банднинг \"в\" ва \"ж\" кичик бандларида назарда тутилган шартлар мавжуд бўлган ҳолда, Лизинг олувчи шартномани қоплаш суммасини юқорида қайд этилган шартлар асосида тўлаши лозим. </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.3. Лизинг олувчи лизинг объектини қабул қилиш вақтида унинг нормал ишлашини истисно этадиган ва бартараф этиш имконияти бўлмаган камчиликларни аниқлаган тақдирда ушбу шартномани бекор қилиш ҳуқуқига эга. Ушбу шартномани бекор қилиш ҳақида Лизинг олувчи лизинг объектини етказиб бериш муддати тугаган санадан бошлаб 10 кундан кечиктирмай ёзма равишда Лизинг берувчини хабардор қилиши лозим.</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 18.548476454294px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 584.24376731302px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">6. ШАРТНОМА БЕКОР ҚИЛИНГАНДАН КЕЙИНГИ ҲАРАКАТЛАР ТАРТИБИ </span></p>\n</td>\n<td style=\"border: 0; width: 18.481994459834px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1. Шартномани бекор қилиш ҳақида билдиришнома олган Лизинг олувчи лизинг объектидан фойдаланиш ҳуқуқидан маҳрум бўлади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2. Агар Лизинг олувчи шартномани қоплаш суммасини тўламаган ёки ушбу шартнома билан назарда тутилган бошқа тўловларни амалга оширмаган бўлса, Лизинг олувчи Лизинг берувчидан талабномани олган санадан бошлаб 4 ҳафталик муддат ичида Лизинг берувчи томонидан кўрсатилган манзилга лизинг объектини жўнатиши лозим.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг объектини жўнатиш ва ташиш бўйича барча таҳлика ва харажатлар Лизинг олувчига юклатилади. Агар, мазкур шартга қарамасдан, Лизинг олувчи лизинг объектини жўнатиш чораларини кўрмаса, Лизинг берувчи лизинг объектига эгалик қилиш ҳуқуқига киришиш ва Лизинг олувчи ҳисобидан ўз билганича ташиб кетиш чораларини кўришга ҳақли. Бу ҳолда ташиш билан боғлиқ барча хавф-таҳликалар учун жавобгарлик Лизинг олувчига юклатилади.</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 37.362880886427px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 546.61495844875px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">7. ЛИЗИНГ ОБЪЕКТИНИ ҚАЙТАРИШ БИЛАН БОҒЛИК МАЖБУРИЯТЛАР</span></p>\n</td>\n<td style=\"border: 0; width: 37.296398891967px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.1. Агар Лизинг олувчи лизинг объектига ўзгартиришлар киритган бўлса, у Лизинг берувчининг талабига мувофиқ ва ўз ҳисобидан лизинг объектининг дастлабки ҳолатини тиклаб бериши лозим.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.2. Агарда Лизинг олувчи ижара муддати тугагандан сўнг ёки шартнома бекор қилингандан сўнг лизинг объектини қайтармаса, ундан ҳар бир кечиктирилган кун учун лизинг обеъкти қолдиқ қийматининг </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи лизинг оьъектини белгиланган муддатда ўз қайтармаганда қайтарилмаган ҳар бир кун учун тўланадиган пеня миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> % миқдорида пеня Лизинг берувчига лизинг обеъкти қиймати тўлиқ қайтарилгунга қадар ундирилади. </span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.3. Ушбу шартномада белгиланган ижара муддати тугагандан сўнг Лизинг олувчининг лизинг объектидан фойдаланишни давом эттириши, ижара муддатининг узайтирилиши ёки қайта шартнома тузилиши сифатида қаралмаслиги шарт.</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p class=\"a3\" style=\" text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ ВА ИМЗОЛАРИ</span></p>\n<p class=\"a3\" style=\" text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 75.058171745152px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 480.6648199446px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: center; text-indent: 28.333333333333px;\"></p>\n</td>\n<td style=\"border: 0; width: 65.551246537396px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ БЕРУВЧИ:</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 0=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">ЛИЗИНГ ОЛУВЧИ:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилотнинг манзили</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 1=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 2=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг ҳисоб рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 3=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг СТИР рақами</span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 4=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 320.1108033241px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчининг телефон рақами </span></p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 103.64542936288px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 311.0027700831px;\" 5=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи ташкилотнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 159.8891966759px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг берувчи ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 160.2216066482px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">_______________</span></p>\n</td>\n<td style=\"border: 0; width: 18.814404432133px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 197.91689750693px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: justify; margin-right: 19.0666666762px;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Лизинг олувчи (ташкилот раҳбари)нинг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 113.08587257618px;\" 6=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">____________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 159.8891966759px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 160.2216066482px;\" 7=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 18.814404432133px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.831024930748px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 197.91689750693px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 113.08587257618px;\" 7=\"\">\n<p class=\"a3\" style=\" text-align: center; margin-right: 19.0666666762px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/648",
+  "title": "Лизинг шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "648",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Лизинг берувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "7",
+      "label": "Лизинг берувчи ташкилот вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Лизинг берувчи ташкилот раҳбарининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Лизинг берувчининг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Лизинг берувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Лизинг берувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Лизинг берувчининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Лизинг берувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Лизинг олувчи ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Корхонанинг Устави, Низоми ёки ишончнома",
+      "id": "16",
+      "label": "Лизинг олувчи ташкилотнинг вакилига ваколат берувчи (унинг ваколатини тасдиқловчи) ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Лизинг олувчи (ташкилот раҳбари)нинг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Лизинг олувчининг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Лизинг олувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Лизинг олувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Лизинг олувчи ташкилотнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Лизинг олувчининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Муддат кунлар, ойлар, йиллар билан кўрсатилади",
+      "id": "24",
+      "label": "Лизингга берилаётган моддий қийматдаги лизинг объектининг лизинг олувчи томонидан фойдаланиш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Лизингга берилаётган лизинг объектининг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Муддат кунлар, ойлар, йиллар билан кўрсатилади",
+      "id": "27",
+      "label": "Лизинг объектини етказиб бериш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Лизинг объектини етказиб бериш манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Лизинг обеъкти учун ойлик ижара тўлови миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Ижара тўловининг аванс миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Лизинг обеъкти учун ойлик ижара тўлови кечикканда тўланадиган кунлик пеня миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Ушбу бандда лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш билан боғлиқ харажатлар кимнинг ҳисобидан амалга оширилиши кўрсатилади",
+      "id": "32",
+      "label": "Лизинг объектини белгиланган манзилга ташиб келтириш, монтаж қилиш (йиғиш) ва фойдаланишга топшириш билан боғлиқ харажатларни қоплаб берувчи тараф",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Лизинг олувчи томонидан лизинг объектидаги камчиликлар аниқланган тақдирда лизинг берувчини огоҳлантириш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Тарафлар ўзаро келишув орқали лизинг берувчининг бошқа ҳуқуқларини кўрсатиб ўтиши мумкин",
+      "id": "34",
+      "label": "Лизинг берувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Тарафлар ўзаро келишув орқали лизинг берувчининг бошқа мажбуриятларини ҳам кўрсатиб ўтиши мумкин",
+      "id": "35",
+      "label": "Лизинг берувчининг шартномада назарда тутилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Лизинг олувчининг шартномада назарда тутилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Тарафлар ўзаро келишув орқали лизинг олувчининг бошқа мажбуриятларини ҳам кўрсатиб ўтиши мумкин",
+      "id": "37",
+      "label": "Лизинг олувчининг шартномада назарда тутилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Лизинг олувчи лизинг оьъектини белгиланган муддатда ўз қайтармаганда қайтарилмаган ҳар бир кун учун тўланадиган пеня миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

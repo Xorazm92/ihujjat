@@ -1,0 +1,746 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "БАНК ОМОНАТИ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 113.28531855956px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"\">Шартнома тузилган сана</span> </p>\n</td>\n<td style=\"border: 0; width: 109.69529085873px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома рақами</span>-сон</p>\n</td>\n<td style=\"border: 0; width: 109.36288088643px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"\">Шартнома тузилган жой</span> шаҳри</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}} шаҳри"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Низом асосида фаолият юритувчи {{6}} (кейинги ўринларда “Банк” деб юритилади) номидан иш юритувчи {{7}} бир томондан ва фуқаро {{14}}(кейинги ўринларда “омонатчи” деб юритилади) иккинчи томондан қуйидагилар тўғрисида мазкур шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "I. ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Мазкур шартномага кўра, банк омонатчидан {{21}} пул бирлигида {{22}} миқдоридаги пулни қабул қилиб олиш, сақлаб, уни {{23}} куни қайтариш ва унга фоизлар тўлаш мажбуриятини ҳамда мазкур муддат давомида ушбу пул маблағларидан фойдаланиш ҳуқуқини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Пул маблағларини омонатга жалб қилиш ҳуқуқи Банкка {{24}} куни берилган {{25}}-сонли лицензияга мувофиқ амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "II.ОМОНАТГА ТЎЛАНАДИГАН ФОИЗЛАР МИҚДОРИ, УЛАРНИ ҲИСОБЛАШ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ВА ТЎЛАШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Банк омонатчига омонат суммаси учунйиллик {{26}} фоиз миқдорида фоиз ҳисоблаб, ҳар ой учун фоиз пулларини кейинги ойнинг {{27}} санасидан кечиктирмасдан  тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Шартнома амалда бўлган муддат ичида Банк омонатдан фойдаланишучун тўланадиган фоиз миқдорини омонатчининг розилигисиз, бир томонлама камайтиришга ҳақли эмас.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Омонат суммасигафоизлар омонат пуллари банкка топширилган куннингэртасидан бошлаб, то у Омонатчига қайтарилган ёки бошқа асосларгакўраОмонатчининг  ҳисобварағидан ўчирилган кундан олдингикунгача ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Омонатчининг ҳисобварағи хатланганлигиоқибатида Банк ушбу ҳисобварақдагипул маблағларидан фойдалана олмаган давручун фоизлар ҳисобланмайди ва тўлаб берилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5. Омонатни сақлаш муддати тугагунга қадар Омонатчининг талаби биланомонат суммаси шартномада белгиланган муддатдан аввал унга қайтарилган ҳолларда омонат юзасидан фоизлар тўланмайди ва тўланган фоизларэса омонат суммасидан чегириб  қолинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6. Омонат суммасига фоизлар ҳар бир ой ўтганидан кейин Омонатчининг талаби билан омонат суммасидан алоҳида тўланади, бу муддатда талаб қилиб олинмаган фоизлар эса фоизлар ёзиладиганомонат суммасига қўшилиб боради. Омонат қайтарилганида шупайтгача ёзилган ҳамма фоизлар тўланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "III.ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Банк:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) Омонатчи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағларини омонатчининг {{28}} рақамли депозит ҳисобида сақлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Омонатгаучинчи шахслардантушганпулмаблағларини Омонатчининг ҳисобварағитўғрисидаги зарурмаълумотларни кўрсатган ҳолда киритиб қўйиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Омонотдан фойдалангани учун омонатчига йиллик {{26}} фоиз миқдорида ҳақ тўлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Омонатчининг талабига мувофиқ омонат суммасиниомонат шартномада белгиланганмуддат тугаганидан кейин зудлик биланқайтариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) Омонатчинингталабига мувофиқ омонатнинг қайтарилишитаъминланганлиги тўғрисида ахборот бериш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Омонатчи:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) Ўзи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағлари депозит ҳисобига қабул қилинганлиги ва сақланаётганлиги тўғрисида маълумотга эга бўлиб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Омонат ҳисоб рақамигаучинчи шахслардантушганпулмаблағларитўғрисидаги маълумотларга эга бўлиб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Омонот пуллари учун йиллик {{26}} фоиз миқдорида ҳақ олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Омонат суммаси омонат шартномада белгиланганмуддат тугаганидан кейин зудлик биланқайтарилишини талаб қилиш ҳуқуқига эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Омонатчи омонат муддати тугагунга қадар уни қайтариб беришниталаб қилиш ниятида бўлса, у ўзининг бу ниятидан Банкни омонатниолишни мўлжаллаётган санадан камида бир ой олдин хабардорқилиши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. Банк омонатнинг қайтарилишини таъминлаш бўйичамажбуриятларини бажармаган, шунингдек таъминотни йўқотган ёкиунинг шартларини ёмонлаштирган тақдирда, Омонатчи банкданомонат суммасини дарҳол қайтариб беришни, ЎзбекистонРеспубликаси Фуқаролик кодекснинг 327-моддасига мувофиқ унгафоизлар тўлашни ҳамда ўзига етказилган зарарни қоплашни талабқилишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Омонатчи омонат пуллари ёки уларга ҳисобланган фоизлар шартномада белгиланган муддатларда тўлаб берилмаган ҳолларда мазкур суммалар билан бирга шартноманинг 4.1 ҳамда 4.2 бандларида белгиланган миқдорларда пеня тўланишини, шунингдек, етказилган бошқа зарарлар қопланишини талаб қилиш ҳуқуқига эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IV.ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Банкомонатданфойдаланганиучунфоизларни шарноманинг 2.1-бандида кўрсатилган муддатда тўламаганлиги учуномонатчига ҳар бир ўтказиб юборилган кун учун тўланмаган сумманинг {{29}} фоизи миқдорида пеня тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Банк омонат суммасини шартномада белгиланган муддатларда қайтармаганлиги учун омонатчига кечиктирилган ҳар бир кун учун тўланмаган сумманинг {{30}} фоизи миқдорида пеня тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Тарафлар ўзмажбуриятларини бажармаганликлари ёки лозим даражада бажармаганликлариучунЎзбекистон РеспубликасинингФуқароликкодекси ва бошқа қонунҳужжатлариҳамда мазкуршартномага мувофиқ жавобгар бўладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "V.НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Мазкур шартномани бажаришда вужудга келувчи келишмовчиликлар ва низолар тарафларнинг ўзаро музокаралариорқали ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Музокаралар орқали тарафларнинг ўртасида келиб чиққан низоларҳал бўлмаган  тақдирда,мазкуршартноманинг тузилиши, шартлари ўзгариши, бузилиши, ижро этилиши,бекорбўлиши,тугатилишива ҳақиқийлигиюзасидан келиб чиқувчи барча низолар,келишмовчиликларва талаблар {{31}} суди томониданкўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "VI.ШАРТНОМАНИНГ БОШҚА ШАРТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Банк билан Омонатчининг омонат қўйилган ҳисобварақ бўйича муносабатларига нисбатан банк ҳисобварағи шартномаси тўғрисидаги қоидалар қўлланилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Мазкур шартнома омонат суммаси банкка келиб тушган кундан бошлаб тузилган ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3. Шартномагаўзгартириш ва қўшимчаларкиритиштарафларнинг келишувига мувофиқ, ёзма равишда тузилган ва уларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.4. Шартномаикки нусхада тузилган бўлиб, бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Банк:</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Омонатчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-6\" style=\"\">Омонатни қабул қилиб олувчи банк номи </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Юридик манзил:</span> <span class=\"structures structure-8\" style=\"\">Банкнинг юридик манзили</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 1=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Манзил:</span> <span class=\"structures structure-15\" style=\"\">Омонатчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Ҳисоб рақами:</span> <span class=\"structures structure-9\" style=\"\">Банкнинг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 2=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Ҳисоб рақами:</span> <span class=\"structures structure-16\" style=\"\">Омонатчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Валюта ҳисоб рақами:</span> <span class=\"structures structure-10\" style=\"\">Банкнинг валюта ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 3=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Валюта ҳисоб рақами:</span> <span class=\"structures structure-17\" style=\"font-family: 'Times New Roman';\">Омонатчининг валюта ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Стир:</span> <span class=\"structures structure-11\" style=\"font-family: 'Times New Roman';\">Банкнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 4=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Стир:</span> <span class=\"structures structure-18\" style=\"font-family: 'Times New Roman';\">Омонатчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Телефон:</span> <span class=\"structures structure-12\" style=\"font-family: 'Times New Roman';\">Банкнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 5=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 5=\"\">\n<p style=\"text-align: justify;\">Телефон: <span class=\"structures structure-19\" style=\"font-family: 'Times New Roman';\">Омонатчининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 6=\"\">\n<p style=\"text-align: justify;\"></p>\n<p><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman';\"> Банк номидан иш юритувчи масъул шахснинг лавозими ва Ф.И.О.си</span> <span class=\"leading\"></span>_________<span style=\"font-family: 'Times New Roman'; font-size: 10pt;\"> (имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 6=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman';\">Омонотчининг Ф.И.О.си</span> _____________</p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 10pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span>(имзо)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Омонатчи:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}\nЮридик манзил: {{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{15}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳисоб рақами: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳисоб рақами: {{16}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Валюта ҳисоб рақами: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Валюта ҳисоб рақами: {{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Стир: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Стир: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{7}} _________ (имзо)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{14}} _____________\n (имзо)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Мазкур бандда банк номи, унинг ташкилий ҳуқуқий шакли, филиал номи (ёки рақами) батафсиз ёзилади",
+      "id": "6",
+      "label": "Омонатни қабул қилиб олувчи банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан филиал бошқарувчиси А.Алиев",
+      "id": "7",
+      "label": "Банк номидан иш юритувчи масъул шахснинг лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг юридик манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Банкнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Банкнинг валюта ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Банкнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Омонотчининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Омонатчининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Омонатчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Омонатчининг валюта ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Омонатчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Омонатчининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан сўм, АҚШ доллари",
+      "id": "21",
+      "label": "Омонатга қўйилаётган пул маблағлари қайси пул бирлигида қўйилади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Омонатга қўйилаётган пул суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Омонат пулини омонатчига қайтариш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Омонатга қўйилган пул маблағлари учун банк томонидан тўланадиган фоиз миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Банк томонидан фоизлар ўз муддатида тўланмаганлиги учун омонатчига тўланадиган бир кунлик пеня миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Шартнома юзасидан келиб чиқадиган низоларни кўриб чиқадиган суд номи",
+      "options": []
+    }
+  ],
+  "full_text": "БАНК ОМОНАТИ ШАРТНОМАСИ\n \n\n\n\n{{3}} \n\n\n{{4}}-сон\n\n\n{{2}} шаҳри\n\n\n\n \n \nНизом асосида фаолият юритувчи {{6}} (кейинги ўринларда “Банк” деб юритилади) номидан иш юритувчи {{7}} бир томондан ва фуқаро {{14}}(кейинги ўринларда “омонатчи” деб юритилади) иккинчи томондан қуйидагилар тўғрисида мазкур шартномани туздилар:\n \nI. ШАРТНОМА ПРЕДМЕТИ\n \n1.1. Мазкур шартномага кўра, банк омонатчидан {{21}} пул бирлигида {{22}} миқдоридаги пулни қабул қилиб олиш, сақлаб, уни {{23}} куни қайтариш ва унга фоизлар тўлаш мажбуриятини ҳамда мазкур муддат давомида ушбу пул маблағларидан фойдаланиш ҳуқуқини олади.\n1.2. Пул маблағларини омонатга жалб қилиш ҳуқуқи Банкка {{24}} куни берилган {{25}}-сонли лицензияга мувофиқ амалга оширилади.\n \nII.ОМОНАТГА ТЎЛАНАДИГАН ФОИЗЛАР МИҚДОРИ, УЛАРНИ ҲИСОБЛАШ\n ВА ТЎЛАШ ТАРТИБИ\n \n2.1. Банк омонатчига омонат суммаси учунйиллик {{26}} фоиз миқдорида фоиз ҳисоблаб, ҳар ой учун фоиз пулларини кейинги ойнинг {{27}} санасидан кечиктирмасдан  тўлайди.\n2.2. Шартнома амалда бўлган муддат ичида Банк омонатдан фойдаланишучун тўланадиган фоиз миқдорини омонатчининг розилигисиз, бир томонлама камайтиришга ҳақли эмас.\n2.3. Омонат суммасигафоизлар омонат пуллари банкка топширилган куннингэртасидан бошлаб, то у Омонатчига қайтарилган ёки бошқа асосларгакўраОмонатчининг  ҳисобварағидан ўчирилган кундан олдингикунгача ҳисобланади.\n2.4. Омонатчининг ҳисобварағи хатланганлигиоқибатида Банк ушбу ҳисобварақдагипул маблағларидан фойдалана олмаган давручун фоизлар ҳисобланмайди ва тўлаб берилмайди.\n2.5. Омонатни сақлаш муддати тугагунга қадар Омонатчининг талаби биланомонат суммаси шартномада белгиланган муддатдан аввал унга қайтарилган ҳолларда омонат юзасидан фоизлар тўланмайди ва тўланган фоизларэса омонат суммасидан чегириб  қолинади. \n2.6. Омонат суммасига фоизлар ҳар бир ой ўтганидан кейин Омонатчининг талаби билан омонат суммасидан алоҳида тўланади, бу муддатда талаб қилиб олинмаган фоизлар эса фоизлар ёзиладиганомонат суммасига қўшилиб боради. Омонат қайтарилганида шупайтгача ёзилган ҳамма фоизлар тўланади.\n \nIII.ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n\n3.1. Банк:\nа) Омонатчи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағларини омонатчининг {{28}} рақамли депозит ҳисобида сақлаш.\nб) Омонатгаучинчи шахслардантушганпулмаблағларини Омонатчининг ҳисобварағитўғрисидаги зарурмаълумотларни кўрсатган ҳолда киритиб қўйиш;\nв) Омонотдан фойдалангани учун омонатчига йиллик {{26}} фоиз миқдорида ҳақ тўлаш;\nг) Омонатчининг талабига мувофиқ омонат суммасиниомонат шартномада белгиланганмуддат тугаганидан кейин зудлик биланқайтариш;\nд) Омонатчинингталабига мувофиқ омонатнинг қайтарилишитаъминланганлиги тўғрисида ахборот бериш мажбуриятини олади.\n3.2. Омонатчи:\nа) Ўзи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағлари депозит ҳисобига қабул қилинганлиги ва сақланаётганлиги тўғрисида маълумотга эга бўлиб бориш;\nб) Омонат ҳисоб рақамигаучинчи шахслардантушганпулмаблағларитўғрисидаги маълумотларга эга бўлиб бориш;\nв) Омонот пуллари учун йиллик {{26}} фоиз миқдорида ҳақ олиш;\nг) Омонат суммаси омонат шартномада белгиланганмуддат тугаганидан кейин зудлик биланқайтарилишини талаб қилиш ҳуқуқига эга. \n3.3. Омонатчи омонат муддати тугагунга қадар уни қайтариб беришниталаб қилиш ниятида бўлса, у ўзининг бу ниятидан Банкни омонатниолишни мўлжаллаётган санадан камида бир ой олдин хабардорқилиши шарт.\n3.4. Банк омонатнинг қайтарилишини таъминлаш бўйичамажбуриятларини бажармаган, шунингдек таъминотни йўқотган ёкиунинг шартларини ёмонлаштирган тақдирда, Омонатчи банкданомонат суммасини дарҳол қайтариб беришни, ЎзбекистонРеспубликаси Фуқаролик кодекснинг 327-моддасига мувофиқ унгафоизлар тўлашни ҳамда ўзига етказилган зарарни қоплашни талабқилишга ҳақли.\nОмонатчи омонат пуллари ёки уларга ҳисобланган фоизлар шартномада белгиланган муддатларда тўлаб берилмаган ҳолларда мазкур суммалар билан бирга шартноманинг 4.1 ҳамда 4.2 бандларида белгиланган миқдорларда пеня тўланишини, шунингдек, етказилган бошқа зарарлар қопланишини талаб қилиш ҳуқуқига эга. \n \nIV.ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ\n \n4.1. Банкомонатданфойдаланганиучунфоизларни шарноманинг 2.1-бандида кўрсатилган муддатда тўламаганлиги учуномонатчига ҳар бир ўтказиб юборилган кун учун тўланмаган сумманинг {{29}} фоизи миқдорида пеня тўлайди.\n4.2. Банк омонат суммасини шартномада белгиланган муддатларда қайтармаганлиги учун омонатчига кечиктирилган ҳар бир кун учун тўланмаган сумманинг {{30}} фоизи миқдорида пеня тўлайди.\n4.3. Тарафлар ўзмажбуриятларини бажармаганликлари ёки лозим даражада бажармаганликлариучунЎзбекистон РеспубликасинингФуқароликкодекси ва бошқа қонунҳужжатлариҳамда мазкуршартномага мувофиқ жавобгар бўладилар.\n \nV.НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ\n \n5.1. Мазкур шартномани бажаришда вужудга келувчи келишмовчиликлар ва низолар тарафларнинг ўзаро музокаралариорқали ҳал этилади.\n5.2. Музокаралар орқали тарафларнинг ўртасида келиб чиққан низоларҳал бўлмаган  тақдирда,мазкуршартноманинг тузилиши, шартлари ўзгариши, бузилиши, ижро этилиши,бекорбўлиши,тугатилишива ҳақиқийлигиюзасидан келиб чиқувчи барча низолар,келишмовчиликларва талаблар {{31}} суди томониданкўриб чиқилади. \n \nVI.ШАРТНОМАНИНГ БОШҚА ШАРТЛАРИ\n \n6.1. Банк билан Омонатчининг омонат қўйилган ҳисобварақ бўйича муносабатларига нисбатан банк ҳисобварағи шартномаси тўғрисидаги қоидалар қўлланилади.\n6.2. Мазкур шартнома омонат суммаси банкка келиб тушган кундан бошлаб тузилган ҳисобланади.\n6.3. Шартномагаўзгартириш ва қўшимчаларкиритиштарафларнинг келишувига мувофиқ, ёзма равишда тузилган ва уларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.\n6.4. Шартномаикки нусхада тузилган бўлиб, бир хил юридик кучга эга.\n \nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:\n\n\n\nБанк:\n\n\n\n\n\nОмонатчи:\n\n\n\n\n{{6}}\nЮридик манзил: {{8}}\n\n\n\n\n\nМанзил: {{15}}\n\n\n\n\nҲисоб рақами: {{9}}\n\n\n\n\n\nҲисоб рақами: {{16}}\n\n\n\n\nВалюта ҳисоб рақами: {{10}}\n\n\n\n\n\nВалюта ҳисоб рақами: {{17}}\n\n\n\n\nСтир: {{11}}\n\n\n\n\n\nСтир: {{18}}\n\n\n\n\nТелефон: {{12}}\n\n\n\n\n\nТелефон: {{19}}\n\n\n\n\n\n{{7}} _________ (имзо)\n\n\n\n\n\n\n{{14}} _____________\n (имзо)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-weight: bold;\">БА</span><span style=\"font-weight: bold;\">Н</span><span style=\"font-weight: bold;\">К</span><span style=\"font-weight: bold;\"> ОМОНА</span><span style=\"font-weight: bold;\">ТИ</span><span style=\"font-weight: bold;\"> ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 113.28531855956px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"\">Шартнома тузилган сана</span> </p>\n</td>\n<td style=\"border: 0; width: 109.69529085873px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома рақами</span>-сон</p>\n</td>\n<td style=\"border: 0; width: 109.36288088643px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"\">Шартнома тузилган жой</span> шаҳри</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">Низом асосида фаолият юритувчи <span class=\"structures structure-6\" style=\"\">Омонатни қабул қилиб олувчи банк номи </span> <span class=\"leading\"></span>(кейинги ўринларда “Банк” деб юритилади) номидан иш юритувчи <span class=\"structures structure-7\" style=\"\"> Банк номидан иш юритувчи масъул шахснинг лавозими ва Ф.И.О.си</span> бир томондан ва фуқаро <span class=\"structures structure-14\" style=\"\">Омонотчининг Ф.И.О.си</span>(кейинги ўринларда “омонатчи” деб юритилади) иккинчи томондан қуйидагилар тўғрисида мазкур шартномани туздилар:</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">I</span><span style=\"font-weight: bold;\">.</span><span style=\"font-weight: bold;\"> </span><span style=\"font-weight: bold;\">ШАР</span><span style=\"font-weight: bold;\">ТНОМ</span><span style=\"font-weight: bold;\">А</span><span style=\"font-weight: bold;\"> П</span><span style=\"font-weight: bold;\">РЕ</span><span style=\"font-weight: bold;\">ДМ</span><span style=\"font-weight: bold;\">Е</span><span style=\"font-weight: bold;\">Т</span><span style=\"font-weight: bold;\">И</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">1.1. Мазкур шартномага кўра, банк омонатчидан <span class=\"structures structure-21\" style=\"\">Омонатга қўйилаётган пул маблағлари қайси пул бирлигида қўйилади</span> пул бирлигида <span class=\"structures structure-22\" style=\"\">Омонатга қўйилаётган пул суммаси</span> миқдоридаги пулни қабул қилиб олиш, сақлаб, уни <span class=\"structures structure-23\" style=\"\">Омонат пулини омонатчига қайтариш муддати</span> куни қайтариш ва унга фоизлар тўлаш мажбуриятини ҳамда мазкур муддат давомида ушбу пул маблағларидан фойдаланиш ҳуқуқини олади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">1.2. Пул маблағларини омонатга жалб қилиш ҳуқуқи Банкка <span class=\"structures structure-24\" style=\"\">Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия берилган сана</span> куни берилган <span class=\"structures structure-25\" style=\"\">Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия рақами</span>-сонли лицензияга мувофиқ амалга оширилади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">II</span><span style=\"font-weight: bold;\">.<span class=\"leading\"></span>ОМОНАТГА ТЎЛАНАДИГАН ФОИЗЛАР МИҚДОРИ, УЛАРНИ ҲИСОБЛАШ</span></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\"> ВА ТЎЛАШ ТАРТИБИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.1. Банк омонатчига омонат суммаси учун<span class=\"leading\"></span>йиллик <span class=\"structures structure-26\" style=\"font-family: 'Times New Roman';\">Омонатга қўйилган пул маблағлари учун банк томонидан тўланадиган фоиз миқдори</span> фоиз миқдорида фоиз ҳисоблаб, ҳар ой учун фоиз пулларини кейинги ойнинг <span class=\"structures structure-27\" style=\"\">Ойнинг банк томонидан фоизлар тўлаб бериладиган санаси</span> санасидан кечиктирмасдан  тўлайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.2. Шартнома амалда бўлган муддат ичида Банк омонатдан фойдаланиш<span class=\"leading\"></span>учун тўланадиган фоиз миқдорини омонатчининг розилигисиз, бир томонлама камайтиришга ҳақли эмас.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.3. Омонат суммасига<span class=\"leading\"></span>фоизлар омонат пуллари банкка топширилган куннинг<span class=\"leading\"></span>эртасидан бошлаб, то у Омонатчига қайтарилган ёки бошқа асосларга<span class=\"leading\"></span>кўра<span class=\"leading\"></span>Омонатчининг <span class=\"leading\"></span> ҳисобварағидан ўчирилган кундан олдинги<span class=\"leading\"></span>кунгача ҳисобланади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.4. Омонатчининг ҳисобварағи хатланганлиги<span class=\"leading\"></span>оқибатида Банк ушбу ҳисобварақдаги<span class=\"leading\"></span>пул маблағларидан фойдалана олмаган давр<span class=\"leading\"></span>учун фоизлар ҳисобланмайди ва тўлаб берилмайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.5. Омонатни сақлаш муддати тугагунга қадар Омонатчининг талаби билан<span class=\"leading\"></span>омонат суммаси шартномада белгиланган муддатдан аввал унга қайтарилган ҳолларда омонат юзасидан фоизлар тўланмайди ва тўланган фоизлар<span class=\"leading\"></span>эса омонат суммасидан чегириб  қолинади. </p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">2.6. Омонат суммасига фоизлар ҳар бир ой ўтганидан кейин Омонатчининг талаби билан омонат суммасидан алоҳида тўланади, бу муддатда талаб қилиб олинмаган фоизлар эса фоизлар ёзиладиган<span class=\"leading\"></span>омонат суммасига қўшилиб боради. Омонат қайтарилганида шу<span class=\"leading\"></span>пайтгача ёзилган ҳамма фоизлар тўланади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">III</span><span style=\"font-weight: bold;\">.<span class=\"leading\"></span>ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">3.1. Банк:</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">а) Омонатчи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағларини омонатчининг <span class=\"structures structure-28\" style=\"\">Омонатчи томонидан киритилган пул маблағлари сақланадиган депозит рақамли</span> рақамли депозит ҳисобида сақлаш.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">б) Омонатга<span class=\"leading\"></span>учинчи шахслардан<span class=\"leading\"></span>тушган<span class=\"leading\"></span>пул<span class=\"leading\"></span>маблағларини Омонатчининг ҳисобварағи<span class=\"leading\"></span>тўғрисидаги зарур<span class=\"leading\"></span>маълумотларни кўрсатган ҳолда киритиб қўйиш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">в) Омонотдан фойдалангани учун омонатчига йиллик <span class=\"structures structure-26\" style=\"\">Омонатга қўйилган пул маблағлари учун банк томонидан тўланадиган фоиз миқдори</span> фоиз миқдорида ҳақ тўлаш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">г) Омонатчининг талабига мувофиқ омонат суммасини<span class=\"leading\"></span>омонат шартномада белгиланган<span class=\"leading\"></span>муддат тугаганидан кейин зудлик билан<span class=\"leading\"></span>қайтариш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">д) Омонатчининг<span class=\"leading\"></span>талабига мувофиқ омонатнинг қайтарилиши<span class=\"leading\"></span>таъминланганлиги тўғрисида ахборот бериш мажбуриятини олади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">3.2. Омонатчи:</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">а) Ўзи томонидан киритилган, шартноманинг 1.1-бандида белгиланган миқдордаги пул маблағлари депозит ҳисобига қабул қилинганлиги ва сақланаётганлиги тўғрисида маълумотга эга бўлиб бориш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">б) Омонат ҳисоб рақамига<span class=\"leading\"></span>учинчи шахслардан<span class=\"leading\"></span>тушган<span class=\"leading\"></span>пул<span class=\"leading\"></span>маблағлари<span class=\"leading\"></span>тўғрисидаги маълумотларга эга бўлиб бориш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">в) Омонот пуллари учун йиллик <span class=\"structures structure-26\" style=\"\">Омонатга қўйилган пул маблағлари учун банк томонидан тўланадиган фоиз миқдори</span> фоиз миқдорида ҳақ олиш;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">г) Омонат суммаси омонат шартномада белгиланган<span class=\"leading\"></span>муддат тугаганидан кейин зудлик билан<span class=\"leading\"></span>қайтарилишини талаб қилиш ҳуқуқига эга. </p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">3.3. Омонатчи омонат муддати тугагунга қадар уни қайтариб беришни<span class=\"leading\"></span>талаб қилиш ниятида бўлса, у ўзининг бу ниятидан Банкни омонатни<span class=\"leading\"></span>олишни мўлжаллаётган санадан камида бир ой олдин хабардор<span class=\"leading\"></span>қилиши шарт.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">3.4. Банк омонатнинг қайтарилишини таъминлаш бўйича<span class=\"leading\"></span>мажбуриятларини бажармаган, шунингдек таъминотни йўқотган ёки<span class=\"leading\"></span>унинг шартларини ёмонлаштирган тақдирда, Омонатчи банкдан<span class=\"leading\"></span>омонат суммасини дарҳол қайтариб беришни, Ўзбекистон<span class=\"leading\"></span>Республикаси Фуқаролик кодекснинг 327-моддасига мувофиқ унга<span class=\"leading\"></span>фоизлар тўлашни ҳамда ўзига етказилган зарарни қоплашни талаб<span class=\"leading\"></span>қилишга ҳақли.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">Омонатчи омонат пуллари ёки уларга ҳисобланган фоизлар шартномада белгиланган муддатларда тўлаб берилмаган ҳолларда мазкур суммалар билан бирга шартноманинг 4.1 ҳамда 4.2 бандларида белгиланган миқдорларда пеня тўланишини, шунингдек, етказилган бошқа зарарлар қопланишини талаб қилиш ҳуқуқига эга. </p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">IV</span><span style=\"font-weight: bold;\">.<span class=\"leading\"></span>ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.1. Банк<span class=\"leading\"></span>омонатдан<span class=\"leading\"></span>фойдалангани<span class=\"leading\"></span>учун<span class=\"leading\"></span>фоизларни шарноманинг 2.1-бандида кўрсатилган муддатда тўламаганлиги учун<span class=\"leading\"></span>омонатчига ҳар бир ўтказиб юборилган кун учун тўланмаган сумманинг <span class=\"structures structure-29\" style=\"\">Банк томонидан фоизлар ўз муддатида тўланмаганлиги учун омонатчига тўланадиган бир кунлик пеня миқдори</span> фоизи миқдорида пеня тўлайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.2. Банк омонат суммасини шартномада белгиланган муддатларда қайтармаганлиги учун омонатчига кечиктирилган ҳар бир кун учун тўланмаган сумманинг <span class=\"structures structure-30\" style=\"\">Банк томонидан омонат пуллари ўз муддатида қайтарилмаганлиги учун омонатчига тўланадиган бир кунлик пеня миқдори</span> фоизи миқдорида пеня тўлайди.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">4.3. Тарафлар ўз<span class=\"leading\"></span>мажбуриятларини бажармаганликлари ёки лозим даражада бажармаганликлари<span class=\"leading\"></span>учун<span class=\"leading\"></span>Ўзбекистон Республикасининг<span class=\"leading\"></span>Фуқаролик<span class=\"leading\"></span>кодекси ва бошқа қонун<span class=\"leading\"></span>ҳужжатлари<span class=\"leading\"></span>ҳамда мазкур<span class=\"leading\"></span>шартномага мувофиқ жавобгар бўладилар.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; text-indent: 37.8px;\"><span style=\"font-weight: bold;\">V</span><span style=\"font-weight: bold;\">.<span class=\"leading\"></span></span><span style=\"font-weight: bold;\">НИЗОЛ</span><span style=\"font-weight: bold;\">А</span><span style=\"font-weight: bold;\">РН</span><span style=\"font-weight: bold;\">И</span><span style=\"font-weight: bold;\"> Ҳ</span><span style=\"font-weight: bold;\">АЛ</span><span style=\"font-weight: bold;\"> ҚИЛИ</span><span style=\"font-weight: bold;\">Ш</span><span style=\"font-weight: bold;\"> </span><span style=\"font-weight: bold;\">ТАРТ</span><span style=\"font-weight: bold;\">И</span><span style=\"font-weight: bold;\">БИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 39.866666666667px;\">5.1. Мазкур шартномани бажаришда вужудга келувчи келишмовчиликлар ва низолар тарафларнинг ўзаро музокаралари<span class=\"leading\"></span>орқали ҳал этилади.</p>\n<p style=\"text-align: justify; text-indent: 40px;\">5.2. Музокаралар орқали тарафларнинг ўртасида келиб чиққан низолар<span class=\"leading\"></span>ҳал бўлмаган  тақдирда,<span class=\"leading\"></span>мазкур<span class=\"leading\"></span>шартноманинг тузилиши, шартлари ўзгариши, бузилиши, ижро этилиши,<span class=\"leading\"></span>бекор<span class=\"leading\"></span>бўлиши,<span class=\"leading\"></span>тугатилиши<span class=\"leading\"></span>ва ҳақиқийлиги<span class=\"leading\"></span>юзасидан келиб чиқувчи барча низолар,<span class=\"leading\"></span>келишмовчиликлар<span class=\"leading\"></span>ва талаблар <span class=\"structures structure-31\" style=\"\">Шартнома юзасидан келиб чиқадиган низоларни кўриб чиқадиган суд номи</span> суди томонидан<span class=\"leading\"></span>кўриб чиқилади. </p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; text-indent: 40px;\"><span style=\"font-weight: bold;\">VI</span><span style=\"font-weight: bold;\">.<span class=\"leading\"></span>Ш</span><span style=\"font-weight: bold;\">А</span><span style=\"font-weight: bold;\">РТ</span><span style=\"font-weight: bold;\">НОМАНИН</span><span style=\"font-weight: bold;\">Г</span><span style=\"font-weight: bold;\"> БО</span><span style=\"font-weight: bold;\">Ш</span><span style=\"font-weight: bold;\">Қ</span><span style=\"font-weight: bold;\">А</span><span style=\"font-weight: bold;\"> </span><span style=\"font-weight: bold;\">ШАРТ</span><span style=\"font-weight: bold;\">Л</span><span style=\"font-weight: bold;\">А</span><span style=\"font-weight: bold;\">Р</span><span style=\"font-weight: bold;\">И</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">6.1. Банк билан Омонатчининг омонат қўйилган ҳисобварақ бўйича муносабатларига нисбатан банк ҳисобварағи шартномаси тўғрисидаги қоидалар қўлланилади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">6.2. Мазкур шартнома омонат суммаси банкка келиб тушган кундан бошлаб тузилган ҳисобланади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">6.3. Шартномага<span class=\"leading\"></span>ўзгартириш ва қўшимчалар<span class=\"leading\"></span>киритиш<span class=\"leading\"></span>тарафларнинг келишувига мувофиқ, ёзма равишда тузилган ва уларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.</p>\n<p style=\"text-align: justify; text-indent: 37.8px;\">6.4. Шартнома<span class=\"leading\"></span>икки нусхада тузилган бўлиб, бир хил юридик кучга эга.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; text-indent: 37.8px;\"><span style=\"font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Банк:</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">Омонатчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-6\" style=\"\">Омонатни қабул қилиб олувчи банк номи </span></p>\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Юридик манзил:</span> <span class=\"structures structure-8\" style=\"\">Банкнинг юридик манзили</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 1=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Манзил:</span> <span class=\"structures structure-15\" style=\"\">Омонатчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Ҳисоб рақами:</span> <span class=\"structures structure-9\" style=\"\">Банкнинг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 2=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Ҳисоб рақами:</span> <span class=\"structures structure-16\" style=\"\">Омонатчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-weight: bold;\">Валюта ҳисоб рақами:</span> <span class=\"structures structure-10\" style=\"\">Банкнинг валюта ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 3=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Валюта ҳисоб рақами:</span> <span class=\"structures structure-17\" style=\"font-family: 'Times New Roman';\">Омонатчининг валюта ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Стир:</span> <span class=\"structures structure-11\" style=\"font-family: 'Times New Roman';\">Банкнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 4=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Стир:</span> <span class=\"structures structure-18\" style=\"font-family: 'Times New Roman';\">Омонатчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-weight: bold;\">Телефон:</span> <span class=\"structures structure-12\" style=\"font-family: 'Times New Roman';\">Банкнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 5=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 5=\"\">\n<p style=\"text-align: justify;\">Телефон: <span class=\"structures structure-19\" style=\"font-family: 'Times New Roman';\">Омонатчининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.6703601108px;\" 6=\"\">\n<p style=\"text-align: justify;\"></p>\n<p><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman';\"> Банк номидан иш юритувчи масъул шахснинг лавозими ва Ф.И.О.си</span> <span class=\"leading\"></span>_________<span style=\"font-family: 'Times New Roman'; font-size: 10pt;\"> (имзо)</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 6=\"\">\n<p style=\"text-align: justify;\"></p>\n</td>\n<td style=\"border: 0; width: 291.65650969529px;\" 6=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman';\">Омонотчининг Ф.И.О.си</span> _____________</p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 10pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span>(имзо)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; text-indent: 37.8px;\"></p>\n<p style=\"text-align: center; text-indent: 40px;\"></p>\n<p style=\"text-align: center; text-indent: 40px;\"></p>\n<p style=\"text-align: center; text-indent: 40px;\"></p>\n<p style=\"text-align: center; text-indent: 40px;\"></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/651",
+  "title": "Банк омонати шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "651",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Мазкур бандда банк номи, унинг ташкилий ҳуқуқий шакли, филиал номи (ёки рақами) батафсиз ёзилади",
+      "id": "6",
+      "label": "Омонатни қабул қилиб олувчи банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан филиал бошқарувчиси А.Алиев",
+      "id": "7",
+      "label": "Банк номидан иш юритувчи масъул шахснинг лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг юридик манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Банкнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Банкнинг валюта ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Банкнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Омонотчининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Омонатчининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Омонатчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Омонатчининг валюта ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Омонатчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Омонатчининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан сўм, АҚШ доллари",
+      "id": "21",
+      "label": "Омонатга қўйилаётган пул маблағлари қайси пул бирлигида қўйилади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Омонатга қўйилаётган пул суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Омонат пулини омонатчига қайтариш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Банкка омонатларни жалб қилиш ҳуқуқини берувчи лицензия рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Омонатга қўйилган пул маблағлари учун банк томонидан тўланадиган фоиз миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Банк томонидан фоизлар ўз муддатида тўланмаганлиги учун омонатчига тўланадиган бир кунлик пеня миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Шартнома юзасидан келиб чиқадиган низоларни кўриб чиқадиган суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+# HTTPS reverse proxy (Let's Encrypt sertifikati avtomatik). Domeningizni yozing.
+# O‘rnatish: sudo apt install caddy && sudo cp deploy/Caddyfile /etc/caddy/Caddyfile && sudo systemctl reload caddy
+#
+# Xavfsizlik (audit H1, M4) — caddy:2.8.4 da sinovdan o‘tkazilgan (CRITICAL_REMEDIATION_REPORT.md):
+#  * Caddy mijoz yuborgan X-Forwarded-* ga ishonmaydi (trusted_proxies sozlanmagan) — X-Forwarded-For
+#    har doim haqiqiy ulanish manziliga almashtiriladi (Caddy standarti; mijoz qiymati tashlanadi). Ilova (WEB_TRUSTED_PROXIES=127.0.0.1) faqat shuni o‘qiydi.
+#  * Soxtalashtiriladigan boshqa IP sarlavhalari ilovaga umuman yetkazilmaydi.
+#  * Tana chegarasi: Content-Length bo‘yicha DARHOL 413 (umumiy ≥ 1 MB, admin shablon ≥ 8 MB);
+#    `request_body` esa Content-Length'siz (chunked) oqimni ham cheklaydi.
+#  * Sekin mijozlar: tana 30 soniyada, sarlavhalar 10 soniyada kelmasa ulanish yopiladi.
+#  * Cloudflare orqasida bo‘lsa: bu yerda `trusted_proxies` ga Cloudflare tarmoqlarini qo‘shmang —
+#    o‘rniga ilovada WEB_CLIENT_IP_HEADER=cf-connecting-ip va serverga faqat Cloudflare IP lari kirishini
+#    firewall bilan cheklang (aks holda sarlavhani istalgan kishi yozadi).
+{
+	servers {
+		timeouts {
+			read_header 10s
+			read_body 30s
+			idle 2m
+		}
+	}
+}
+
+hujjat.example.uz {
+	encode zstd gzip
+
+	@upload path /api/admin/templates /api/admin/templates/*
+	@regular not path /api/admin/templates /api/admin/templates/*
+	@upload_too_large {
+		path /api/admin/templates /api/admin/templates/*
+		header_regexp Content-Length ^([0-9]{8,}|[89][0-9]{6})$
+	}
+	@regular_too_large {
+		not path /api/admin/templates /api/admin/templates/*
+		header_regexp Content-Length ^[0-9]{7,}$
+	}
+	respond @upload_too_large `{"error":"too_large","message":"So‘rov juda katta."}` 413 {
+		close
+	}
+	respond @regular_too_large `{"error":"too_large","message":"So‘rov juda katta."}` 413 {
+		close
+	}
+	request_body @upload {
+		max_size 8MB
+	}
+	request_body @regular {
+		max_size 1MB
+	}
+
+	reverse_proxy 127.0.0.1:8888 {
+		header_up -X-Real-IP
+		header_up -CF-Connecting-IP
+		header_up -True-Client-IP
+		header_up -X-Client-IP
+		header_up -Forwarded
+		header_up -X-Forwarded-Port
+	}
+
+	log {
+		output file /var/log/caddy/ihujjat.log {
+			roll_size 20MiB
+			roll_keep 5
+		}
+	}
+}

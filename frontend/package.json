@@ -1,0 +1,35 @@
+{
+  "name": "ihujjat-frontend",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "tsx --test src/features/tax-calculator/lib/taxCalculator.test.ts src/features/content-score/lib/contentMetrics.test.ts src/entities/episode/model/episodes.test.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "node tools/lint/node_modules/eslint/bin/eslint.js -c tools/lint/eslint.config.js --max-warnings=0 src vite.config.ts",
+    "lint:setup": "npm ci --prefix tools/lint --no-audit --no-fund"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.43.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^5.4.11"
+  },
+  "devDependencies": {
+    "@tailwindcss/oxide-linux-x64-gnu": "^4.3.5",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}

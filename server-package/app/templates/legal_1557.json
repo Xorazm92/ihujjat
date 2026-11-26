@@ -1,0 +1,1099 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": false,
+      "text": "ТЕЛЕКОММУНИКАЦИЯ ХИЗМАТЛАРИ КЎРСАТИШ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}} (кейинги (корхона номи) ўринларда \"Оператор\" деб юритилади) номидан {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}} (кейинги ўринларда (ташкилот, корхона, хўжалик номи) \"Абонент\" деб юритилади) номидан {{16}} асосида иш юритувчи {{18}} иккинчи томондан, қуйидагилар (вазифаси, фамилияси, исми) тўғрисида мазкур шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Мазкур шартнома шартларига мувофиқ Оператор Абонентга қуйидаги телекоммуникация хизматларини кўрсатиш, ҳамда ўз балансидаги алоқа иншоотлари билан алоқа воситаларини таъмирлаш ва белгиланган тартибда уларнинг соз ва сақланган ҳолда бўлишини таъминлаш мажбуриятини олади: Абонент тоифаси {{24}} (бюджет ҳисобидаги, хўжалик ҳисобидаги) Охирги қурилма турлари, уларнинг сони {{25}}",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table class=\"a3\" style=\"border: 0px solid; border-spacing: 0; \">\n<tbody><tr>\n<td style=\" width: 36.631578947368px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т/б</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кўрсатиладиган хизмат тури</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аппаратлар</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">миқдори</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Рақамлари</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1<span class=\"leading\"></span>ойлик</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тариф</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шаҳар ичидаги телефон</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Туман ичидаги телефон алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Параллел ва қўшимча</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефонлар</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шаҳарлараро ва халқаро</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефон алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Телеграф хизмати</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Алоҳида ва қўшимча</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">хизматлар</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№\nт/б"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Кўрсатиладиган хизмат тури"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Аппаратлар\nмиқдори"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Рақамлари"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "1ойлик\nтариф"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "1"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Шаҳар ичидаги телефон\nалоқаси"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "2"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Туман ичидаги телефон алоқаси"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "3"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Параллел ва қўшимча\nтелефонлар"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "4"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Шаҳарлараро ва халқаро\nтелефон алоқаси"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "5"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телеграф хизмати"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "6"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Алоҳида ва қўшимча\nхизматлар"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Абонент кўрсатилган хизматларни қабул қилиш, {{26}} томонидан {{27}}да тасдиқланган нархнома бўйича телефон-телеграф алоқаси ва қўшимча хизматлар ҳақини тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. Ушбу шартнома баҳоси {{28}} сўмни ташкил этади ва тариф миқдорининг ошиши ёки камайишига қараб ўзгариши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.4. Ушбу шартнома тарафларнинг ваколатли шахслари томонидан имзоланган пайтдан бошлаб кучга киради ва {{29}} гача амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Операторнинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) ушбу шартноманинг 1.1-бандида назарда тутилган сифатли телекоммуникация хизматлари кўрсатиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) телефон - телеграф алоқаси тизимидаги носизликлар тўғрисидаги Абонентнинг талабномаларини ўз вақтида ҳисобга олиш ва назорат муддатларида бартараф этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Абонентнинг янги телефон рақамлари бериш ёки телефонини узиб қўйиш ҳақидаги талабномаларини ўз вақтида ҳисобга олиш ва бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Абонент сотиб олган алоқа воситалари ҳамда охирги қурилмаларни (телефакс, телекс, видеотекс, модем, маълумотлар узатиш аппаратлари, радиотелефон ва ҳ.) рўйхатга олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) янги телефон станциялари ишга туширилиши, телефон тармоқларининг қайта жиҳозланиши муносабати билан телефон рақамининг ўзгартирилиши тўғрисида Абонентни камида 10 кун олдин ёзма равишда ёки оммавий ахборот воситалари орқали хабардор қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{30}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Операторнинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) янги телефон станциялари ишга туширилиши ва телефон тармоқларининг қайта жиҳозланиши муносабати билан Абонентнинг розилигисиз телефон рақамини алмаштириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Абонент ўзбошимчалик билан телефон линиясига уланган, Оператор рўйхатига олинмаган тақдирда, тегишли далолатномани расмийлаштириш ва тегишли сертификатлари бўлмаган охирги қурилмаларни узиб ташлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) куннинг исталган вақтида охирги қурилмаларнинг техник назоратини амалга ошириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) тўлов кобилиятига эга бўлмаган Абонентнинг телефонлари ва бошқа охирги қурилмаларини узиб қўйиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Абонентнинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) кўрсатилган хизматлар учун ушбу шартномада белгиланган тартибда ва миқдорда ҳақ тўлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Оператор балансидаги ва Абонент фойдаланаётган кабеллар, телефон симлари ва бошқа асбоб-ускуналарнинг соз ва бутун ҳолатда сақлаш, ўзига тегишли ёки бошқа шахслардан ижарага олинган телекоммуникация воситаларининг техник меъёрларга мувофиқ бўлишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) алоқа хизматидаги барча носозликлар тўғрисида ўз вақтида Операторга хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Операторнинг рухсатисиз, рўйхатга олинмаган ва мувофиқлик сертификати бўлмаган ҳолда қўшимча телефон розеткалари ўрнатмаслик, параллел телефон аппаратлари ва бошқа охирги қурилмаларни уламаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) ҳар ойда Оператор билан ҳисоб-китобларни солиштириш далолатномасини тузиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "е) телекоммуникация воситаларидан фойдаланиш қоидалари ва мазкур шартнома шартларига риоя қилинишини текшириш ёки ўзининг талабномаси бўйича таъмирлаш ишларини амалга ошириш учун келган Операторнинг ходимларини ўз ҳудудига тўсиқсиз ўтишини таъминлаш ва хизмат вазифаларини бажариш учун шароит яратиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Абонентнинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) сифатли телекоммуникация хизматлари кўрсатилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Операторнинг айби билан алоқа хизмати кўрсатилмаган давр учун бу ҳақда Операторга талабнома берилган санадан бошлаб алоқа тикланган санага қадар хизмат ҳақини тўламаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) телефон рақамини сақлаш шарти билан охирги қурилмани маълум бир вақтгача узиб қўйиш ҳақида ариза бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) телефон рақамини сақламасдан охирги қурилмани узиш ҳақида ариза бериш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{33}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "3. ИШЛАР (ХИЗМАТЛАР) ҚИЙМАТИ ВА ҲИСОБ-КИТОБ ҚИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Кўрсатиладиган хизматлар учун Абонент олдиндан тўлов тартибида ҳар ойлик абонент тўловининг 100 % ни тўлов топшириқномаси оркали пул ўтказиш йўли билан ҳар ой бошланишидан камида 3 кун олдин тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Янги аванс суммасини Оператор тақдим этган ҳисобварақфактурага асосан ўтказиб бериш учун жавобгарлик Абонентга юклатилади. Аванс суммаси тўлиқ сарфлангандан сўнг кейинги муддат учун тўлов амалга оширилмаган тақдирда Оператор хизмат кўрсатишни тўхтатиб қўйишга ва алоқа воситаларини телефон тармоғидан узиб қўйишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Абонентнинг айби билан хизматни кўрсатиш мумкин бўлмай қолган тақдирда, жумладан телефон ва бошқа охирги қурилмалар узиб қўйилган ҳолда, улар ишламаган вақт учун тўлов бутунлай тўланиши керак.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. Оператор кўрсатадиган хизматлар учун тарифлар ўзгарган тақдирда, у бу ҳақда телефонограмма ёки оммавий ахборот воситалари орқали Абонентни хабардор қилади ва тарафлар кўрсатиладиган хизматлар учун янги тарифлар тўғрисидаги баённомани имзолайдилар. Абонент баённомани имзолашдан сабабсиз бош тортган тақдирда Оператор ушбу шартномани бир тарафлама бекор қилишни талаб қилишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.5. Абонент кўрсатилган хизматлар ҳақини ўз вақтида тўламаган тақдирда, у тўлов амалга оширилаётган кунда амалда бўлган тарифлар бўйича ҳақ тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.6. Абонент кўрсатилган хизмат учун олинган ҳақ суммасига нисбатан эътирозлари бўлган тақдирда (сўзлашув давом этган вақт, сўзлашув кимга тааллуқлилиги, қайси телефон рақами орқали сўзлашилганлиги ва ҳоказо), у ҳисобварақ-фактура берилган пайтдан бошлаб 30 кун давомида Операторнинг ҳисоб-китоб гуруҳига ёзма равишда мурожаат қилиши ва Операторнинг ходимлари билан биргаликда талаб қанчалик асосли эканлигини текширишда иштирок этиш учун ўзининг вакилини юбориши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ХИЗМАТ КЎРСАТИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Оператор ушбу шартноманинг 1.1-бандида назарда тутилган хизматларни ва шартнома шартларига мувофиқ шахсан ўзи кўрсатиши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Телефон алоқаси ва телеграф хизмати кечаю-кундуз кўрсатилади. Оператор Абонентга ҳар ойда кўрсатилган телефон алоқаси хизматларининг рўйхатини ва кўрсатилган хизмат ҳақи миқдорини қайд этган ҳолда ҳар ой тугагандан сўнг 3 кун ичида тақдим этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Оператор томонидан кўрсатиладиган коммуникация хизматининг турларини биридан фойдаланишдан воз кечган тақдирда, Абонент бу ҳақда ёзма равишда Операторга билдиришнома бериши лозим. Оператор Абонентнинг билдиришномасини олиб унинг ходимлари алоқа хизматидан воз кечганликни тегишли тартибда расмийлаштирган кундан бошлаб воз кечилган хизмат тури учун ҳақ ҳисоблаш тўхтатилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Телефон тармоғи абоненти бўлмаган юридик шахс телефонлаштирилган хонани (бино)ларни эгаллаган ёки Абонент ўз ҳисобида турувчи телефон ўтказилган хонани (бинони) бошқа шахсга ижарага берган тақдирда ҳар бир телефон аппарати учун рўйхатга олиш тўлови тўланган ҳолда 1 ойлик муддат ичида ижарачи ёки бошқа учинчи шахс номига қайта расмийлаштириши лозим. Ушбу шартлар бажарилмаган тақдирда Абонентнинг телефони тармоқдан узиб қўйилади ва телефон рақами Операторга қайтариб берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.5. Қўриқлаш сигнализацияси учун фойдаланиладиган телефон аппаратлари қўриқлаш бўлимига ёзма билдиришнома берилгандан сўнг 30 кун ичида жуфтланган схемага уланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.6. Абонентнинг ёзма аризасига кўра, унинг аризасида кўрсатилган муддатга телефон рақами сақланган ва абонентнинг сақланиши учун абонемент тўлови тўланган ҳолда аппарат тармоқдан вақтинча узиб қўйилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ. НИЗОЛАРНИ ҲАЛ ҚИЛИШ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Оператор ушбу шартнома шартларини бажармаган ёки лозим даражада бажармаган тақдирда, у келтирган зарарни Буюртмачига 360 тўлиғича тўлаши шарт, лекин бу тўлов ушбу шартномада назарда тутилган хизматлар баҳосининг икки бараваридан ортиқ бўлиши мумкин эмас.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Шартномавий мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафларнинг жавобгарлиги амалдаги қонун ҳужжатларига, жумладан Ўзбекистон Республикасининг Фуқаролик кодекси, \"Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида\" ги Қонуни ва Маҳаллий телефон алоқасидан фойдаланиш Қоидаларига мувофиқ белгиланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар Ўзбекистон Республикаси Савдосаноат палатаси ҳузуридаги Ҳакамлик судида унинг Регламентига асосан ҳакамлик судьяси томонидан якка тартибда кўриб чиқилади. Ҳакамлик судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. ШАРТНОМА НУСХАЛАРИ СОНИ, УНИ ЎЗГАРТИРИШ ЁКИ БЕКОР ҚИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Ушбу шартнома икки асл нусхада тузилган бўлиб, биринчи нусхаси Операторда ва иккинчи нусхаси Абонентда сақланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда расмийлаштирилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3. Шартномани муддатидан олдин бекор қилишга тарафларнинг келишувига мувофиқ ёки Ўзбекистон Республикасининг амалдаги қонун ҳужжатларида назарда тутилган асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.4. Шартномани бекор қилиш ҳақида қарорга келган тараф иккинчи тарафга 15 кун олдин ёзма билдиришнома юбориши шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. ФОРС-МАЖОР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Тарафлар ихтиёрига боғлиқ бўлмаган, уларни олдиндан билиш ёки олдини олиш имконияти бўлмаган ҳолатлар (енгиб бўлмас куч) оқибатида мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафлардан бирортаси иккинчи тараф олдида жавобгар эмасдир.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. Тегишли Савдо-саноат палатаси ёки бошқа ваколатли орган томонидан берилган гувоҳнома енгиб бўлмас кучнинг мавжудлиги ва амал қилишининг давомийлигини тасдиқлаш учун етарли ҳужжатдир.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.3. ўз мажбуриятларини бажара олмаётган тараф енгиб бўлмас кучнинг мавжудлиги ва унинг шартнома бўйича мажбуриятларни бажаришга таъсири ҳақида иккинчи тарафга хабарнома бериши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.4. Агар енгиб бўлмас куч ҳолатлари узлуксиз 3 ой давомида амал қилиб турса ва яқин муддатда бекор қилиниши эҳтимоли бўлмаса, мазкур шартнома тарафлардан бирининг ташаббуси билан иккинчи тарафга ёзма билдиришнома юбориш йўли билан бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юридик манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг юридик манзили</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юридик манзил: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг юридик манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Телефон </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефон </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Юридик манзил: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Юридик манзил: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "телефон {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Операторнинг номи ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Устав, низом, ишончнома",
+      "id": "7",
+      "label": "Операторга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Оператор ташкилотининг раҳбари Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Операторнинг юридик манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Операторнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Операторнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Операторнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Абонент ташкилотининг номи ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Абонентга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Абонент ташкилотининг раҳбари Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Абонентнинг юридик манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Абонентнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Абонентнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Абонентнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Абонент тоифаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Қурилманинг турлари ва уларнинг сони",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Алоқа нархини белгилаган ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Алоқа нархлари белгиланган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Алоқа нархи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Шартноманинг амал қилиш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Операторнинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Операторнинг бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Абонентнинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Абонентнинг бошқа ҳуқуқлари",
+      "options": []
+    }
+  ],
+  "full_text": "ТЕЛЕКОММУНИКАЦИЯ ХИЗМАТЛАРИ КЎРСАТИШ ШАРТНОМАСИ\n \n\n\n\n{{2}}\n\n\n{{3}}\n\n\n{{4}}\n\n\n\n \n{{6}} (кейинги (корхона номи) ўринларда \"Оператор\" деб юритилади) номидан {{7}} асосида иш юритувчи {{8}} бир томондан ва {{15}} (кейинги ўринларда (ташкилот, корхона, хўжалик номи) \"Абонент\" деб юритилади) номидан {{16}} асосида иш юритувчи {{18}} иккинчи томондан, қуйидагилар (вазифаси, фамилияси, исми) тўғрисида мазкур шартномани туздилар: \n1. ШАРТНОМА ПРЕДМЕТИ\n1.1. Мазкур шартнома шартларига мувофиқ Оператор Абонентга қуйидаги телекоммуникация хизматларини кўрсатиш, ҳамда ўз балансидаги алоқа иншоотлари билан алоқа воситаларини таъмирлаш ва белгиланган тартибда уларнинг соз ва сақланган ҳолда бўлишини таъминлаш мажбуриятини олади: Абонент тоифаси {{24}} (бюджет ҳисобидаги, хўжалик ҳисобидаги) Охирги қурилма турлари, уларнинг сони {{25}}\n\n\n\n№\nт/б\n\n\nКўрсатиладиган хизмат тури\n\n\nАппаратлар\nмиқдори\n\n\nРақамлари\n\n\n1ойлик\nтариф\n\n\n\n\n1\n\n\nШаҳар ичидаги телефон\nалоқаси\n\n\n \n\n\n \n\n\n \n\n\n\n\n2\n\n\nТуман ичидаги телефон алоқаси\n\n\n \n\n\n \n\n\n \n\n\n\n\n3\n\n\nПараллел ва қўшимча\nтелефонлар\n\n\n \n\n\n \n\n\n \n\n\n\n\n4\n\n\nШаҳарлараро ва халқаро\nтелефон алоқаси\n\n\n \n\n\n \n\n\n \n\n\n\n\n5\n\n\nТелеграф хизмати\n\n\n \n\n\n \n\n\n \n\n\n\n\n6\n\n\nАлоҳида ва қўшимча\nхизматлар\n\n\n \n\n\n \n\n\n \n\n\n\n \n1.2. Абонент кўрсатилган хизматларни қабул қилиш, {{26}} томонидан {{27}}да тасдиқланган нархнома бўйича телефон-телеграф алоқаси ва қўшимча хизматлар ҳақини тўлаш мажбуриятини олади. \n1.3. Ушбу шартнома баҳоси {{28}} сўмни ташкил этади ва тариф миқдорининг ошиши ёки камайишига қараб ўзгариши мумкин. \n1.4. Ушбу шартнома тарафларнинг ваколатли шахслари томонидан имзоланган пайтдан бошлаб кучга киради ва {{29}} гача амал қилади. \n2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ\n2.1. Операторнинг мажбуриятлари: \nа) ушбу шартноманинг 1.1-бандида назарда тутилган сифатли телекоммуникация хизматлари кўрсатиш; \nб) телефон - телеграф алоқаси тизимидаги носизликлар тўғрисидаги Абонентнинг талабномаларини ўз вақтида ҳисобга олиш ва назорат муддатларида бартараф этиш;\n в) Абонентнинг янги телефон рақамлари бериш ёки телефонини узиб қўйиш ҳақидаги талабномаларини ўз вақтида ҳисобга олиш ва бажариш; \nг) Абонент сотиб олган алоқа воситалари ҳамда охирги қурилмаларни (телефакс, телекс, видеотекс, модем, маълумотлар узатиш аппаратлари, радиотелефон ва ҳ.) рўйхатга олиш; \nд) янги телефон станциялари ишга туширилиши, телефон тармоқларининг қайта жиҳозланиши муносабати билан телефон рақамининг ўзгартирилиши тўғрисида Абонентни камида 10 кун олдин ёзма равишда ёки оммавий ахборот воситалари орқали хабардор қилиш; \n{{30}}\n2.2. Операторнинг ҳуқуқлари:\n а) янги телефон станциялари ишга туширилиши ва телефон тармоқларининг қайта жиҳозланиши муносабати билан Абонентнинг розилигисиз телефон рақамини алмаштириш; \nб) Абонент ўзбошимчалик билан телефон линиясига уланган, Оператор рўйхатига олинмаган тақдирда, тегишли далолатномани расмийлаштириш ва тегишли сертификатлари бўлмаган охирги қурилмаларни узиб ташлаш; \nв) куннинг исталган вақтида охирги қурилмаларнинг техник назоратини амалга ошириш; \nг) тўлов кобилиятига эга бўлмаган Абонентнинг телефонлари ва бошқа охирги қурилмаларини узиб қўйиш; \n{{31}}\n2.3. Абонентнинг мажбуриятлари: \nа) кўрсатилган хизматлар учун ушбу шартномада белгиланган тартибда ва миқдорда ҳақ тўлаш; \nб) Оператор балансидаги ва Абонент фойдаланаётган кабеллар, телефон симлари ва бошқа асбоб-ускуналарнинг соз ва бутун ҳолатда сақлаш, ўзига тегишли ёки бошқа шахслардан ижарага олинган телекоммуникация воситаларининг техник меъёрларга мувофиқ бўлишини таъминлаш; \nв) алоқа хизматидаги барча носозликлар тўғрисида ўз вақтида Операторга хабар бериш;\nг) Операторнинг рухсатисиз, рўйхатга олинмаган ва мувофиқлик сертификати бўлмаган ҳолда қўшимча телефон розеткалари ўрнатмаслик, параллел телефон аппаратлари ва бошқа охирги қурилмаларни уламаслик;\n д) ҳар ойда Оператор билан ҳисоб-китобларни солиштириш далолатномасини тузиш.\nе) телекоммуникация воситаларидан фойдаланиш қоидалари ва мазкур шартнома шартларига риоя қилинишини текшириш ёки ўзининг талабномаси бўйича таъмирлаш ишларини амалга ошириш учун келган Операторнинг ходимларини ўз ҳудудига тўсиқсиз ўтишини таъминлаш ва хизмат вазифаларини бажариш учун шароит яратиш.\n{{32}}\n2.4. Абонентнинг ҳуқуқлари: \nа) сифатли телекоммуникация хизматлари кўрсатилишини талаб қилиш; \nб) Операторнинг айби билан алоқа хизмати кўрсатилмаган давр учун бу ҳақда Операторга талабнома берилган санадан бошлаб алоқа тикланган санага қадар хизмат ҳақини тўламаслик; \nв) телефон рақамини сақлаш шарти билан охирги қурилмани маълум бир вақтгача узиб қўйиш ҳақида ариза бериш; \nг) телефон рақамини сақламасдан охирги қурилмани узиш ҳақида ариза бериш. \n{{33}}\n 3. ИШЛАР (ХИЗМАТЛАР) ҚИЙМАТИ ВА ҲИСОБ-КИТОБ ҚИЛИШ ТАРТИБИ\n3.1. Кўрсатиладиган хизматлар учун Абонент олдиндан тўлов тартибида ҳар ойлик абонент тўловининг 100 % ни тўлов топшириқномаси оркали пул ўтказиш йўли билан ҳар ой бошланишидан камида 3 кун олдин тўлайди.\n 3.2. Янги аванс суммасини Оператор тақдим этган ҳисобварақфактурага асосан ўтказиб бериш учун жавобгарлик Абонентга юклатилади. Аванс суммаси тўлиқ сарфлангандан сўнг кейинги муддат учун тўлов амалга оширилмаган тақдирда Оператор хизмат кўрсатишни тўхтатиб қўйишга ва алоқа воситаларини телефон тармоғидан узиб қўйишга ҳақли. \n3.3. Абонентнинг айби билан хизматни кўрсатиш мумкин бўлмай қолган тақдирда, жумладан телефон ва бошқа охирги қурилмалар узиб қўйилган ҳолда, улар ишламаган вақт учун тўлов бутунлай тўланиши керак. \n3.4. Оператор кўрсатадиган хизматлар учун тарифлар ўзгарган тақдирда, у бу ҳақда телефонограмма ёки оммавий ахборот воситалари орқали Абонентни хабардор қилади ва тарафлар кўрсатиладиган хизматлар учун янги тарифлар тўғрисидаги баённомани имзолайдилар. Абонент баённомани имзолашдан сабабсиз бош тортган тақдирда Оператор ушбу шартномани бир тарафлама бекор қилишни талаб қилишга ҳақли. \n3.5. Абонент кўрсатилган хизматлар ҳақини ўз вақтида тўламаган тақдирда, у тўлов амалга оширилаётган кунда амалда бўлган тарифлар бўйича ҳақ тўлайди. \n3.6. Абонент кўрсатилган хизмат учун олинган ҳақ суммасига нисбатан эътирозлари бўлган тақдирда (сўзлашув давом этган вақт, сўзлашув кимга тааллуқлилиги, қайси телефон рақами орқали сўзлашилганлиги ва ҳоказо), у ҳисобварақ-фактура берилган пайтдан бошлаб 30 кун давомида Операторнинг ҳисоб-китоб гуруҳига ёзма равишда мурожаат қилиши ва Операторнинг ходимлари билан биргаликда талаб қанчалик асосли эканлигини текширишда иштирок этиш учун ўзининг вакилини юбориши лозим. \n4. ХИЗМАТ КЎРСАТИШ ТАРТИБИ\n4.1. Оператор ушбу шартноманинг 1.1-бандида назарда тутилган хизматларни ва шартнома шартларига мувофиқ шахсан ўзи кўрсатиши шарт. \n4.2. Телефон алоқаси ва телеграф хизмати кечаю-кундуз кўрсатилади. Оператор Абонентга ҳар ойда кўрсатилган телефон алоқаси хизматларининг рўйхатини ва кўрсатилган хизмат ҳақи миқдорини қайд этган ҳолда ҳар ой тугагандан сўнг 3 кун ичида тақдим этади.\n4.3. Оператор томонидан кўрсатиладиган коммуникация хизматининг турларини биридан фойдаланишдан воз кечган тақдирда, Абонент бу ҳақда ёзма равишда Операторга билдиришнома бериши лозим. Оператор Абонентнинг билдиришномасини олиб унинг ходимлари алоқа хизматидан воз кечганликни тегишли тартибда расмийлаштирган кундан бошлаб воз кечилган хизмат тури учун ҳақ ҳисоблаш тўхтатилади. \n4.4. Телефон тармоғи абоненти бўлмаган юридик шахс телефонлаштирилган хонани (бино)ларни эгаллаган ёки Абонент ўз ҳисобида турувчи телефон ўтказилган хонани (бинони) бошқа шахсга ижарага берган тақдирда ҳар бир телефон аппарати учун рўйхатга олиш тўлови тўланган ҳолда 1 ойлик муддат ичида ижарачи ёки бошқа учинчи шахс номига қайта расмийлаштириши лозим. Ушбу шартлар бажарилмаган тақдирда Абонентнинг телефони тармоқдан узиб қўйилади ва телефон рақами Операторга қайтариб берилади.\n 4.5. Қўриқлаш сигнализацияси учун фойдаланиладиган телефон аппаратлари қўриқлаш бўлимига ёзма билдиришнома берилгандан сўнг 30 кун ичида жуфтланган схемага уланади. \n4.6. Абонентнинг ёзма аризасига кўра, унинг аризасида кўрсатилган муддатга телефон рақами сақланган ва абонентнинг сақланиши учун абонемент тўлови тўланган ҳолда аппарат тармоқдан вақтинча узиб қўйилиши мумкин. \n5. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ. НИЗОЛАРНИ ҲАЛ ҚИЛИШ\n5.1. Оператор ушбу шартнома шартларини бажармаган ёки лозим даражада бажармаган тақдирда, у келтирган зарарни Буюртмачига 360 тўлиғича тўлаши шарт, лекин бу тўлов ушбу шартномада назарда тутилган хизматлар баҳосининг икки бараваридан ортиқ бўлиши мумкин эмас. \n5.2. Шартномавий мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафларнинг жавобгарлиги амалдаги қонун ҳужжатларига, жумладан Ўзбекистон Республикасининг Фуқаролик кодекси, \"Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида\" ги Қонуни ва Маҳаллий телефон алоқасидан фойдаланиш Қоидаларига мувофиқ белгиланади. \n5.3. Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар Ўзбекистон Республикаси Савдосаноат палатаси ҳузуридаги Ҳакамлик судида унинг Регламентига асосан ҳакамлик судьяси томонидан якка тартибда кўриб чиқилади. Ҳакамлик судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. \n6. ШАРТНОМА НУСХАЛАРИ СОНИ, УНИ ЎЗГАРТИРИШ ЁКИ БЕКОР ҚИЛИШ ТАРТИБИ\n6.1. Ушбу шартнома икки асл нусхада тузилган бўлиб, биринчи нусхаси Операторда ва иккинчи нусхаси Абонентда сақланади. \n6.2. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда расмийлаштирилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.\n 6.3. Шартномани муддатидан олдин бекор қилишга тарафларнинг келишувига мувофиқ ёки Ўзбекистон Республикасининг амалдаги қонун ҳужжатларида назарда тутилган асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади. \n6.4. Шартномани бекор қилиш ҳақида қарорга келган тараф иккинчи тарафга 15 кун олдин ёзма билдиришнома юбориши шарт. \n7. ФОРС-МАЖОР\n7.1. Тарафлар ихтиёрига боғлиқ бўлмаган, уларни олдиндан билиш ёки олдини олиш имконияти бўлмаган ҳолатлар (енгиб бўлмас куч) оқибатида мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафлардан бирортаси иккинчи тараф олдида жавобгар эмасдир. \n7.2. Тегишли Савдо-саноат палатаси ёки бошқа ваколатли орган томонидан берилган гувоҳнома енгиб бўлмас кучнинг мавжудлиги ва амал қилишининг давомийлигини тасдиқлаш учун етарли ҳужжатдир. \n7.3. ўз мажбуриятларини бажара олмаётган тараф енгиб бўлмас кучнинг мавжудлиги ва унинг шартнома бўйича мажбуриятларни бажаришга таъсири ҳақида иккинчи тарафга хабарнома бериши лозим. \n7.4. Агар енгиб бўлмас куч ҳолатлари узлуксиз 3 ой давомида амал қилиб турса ва яқин муддатда бекор қилиниши эҳтимоли бўлмаса, мазкур шартнома тарафлардан бирининг ташаббуси билан иккинчи тарафга ёзма билдиришнома юбориш йўли билан бекор қилиниши мумкин. \n \n\n\n\nЮридик манзил: {{9}}\n\n\n \n\n\nЮридик манзил: {{19}}\n\n\n\n\nҲисоб-китоб рақами: {{10}}\n\n\n \n\n\nҲисоб-китоб рақами: {{20}}\n\n\n\n\nСТИР {{11}}\n\n\n \n\n\nСТИР {{21}}\n\n\n\n\nТелефон {{12}}\n\n\n \n\n\nтелефон {{22}}",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТЕЛЕКОММУНИКАЦИЯ ХИЗМАТЛАРИ КЎРСАТИШ ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span></p>\n</td>\n<td style=\"border: 0; width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг номи ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинги (корхона номи) ўринларда \"Оператор\" деб юритилади) номидан </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторга шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Оператор ташкилотининг раҳбари Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонент ташкилотининг номи ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (кейинги ўринларда (ташкилот, корхона, хўжалик номи) \"Абонент\" деб юритилади) номидан </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентга шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида иш юритувчи </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонент ташкилотининг раҳбари Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> иккинчи томондан, қуйидагилар (вазифаси, фамилияси, исми) тўғрисида мазкур шартномани туздилар: </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">1. ШАРТНОМА ПРЕДМЕТИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. Мазкур шартнома шартларига мувофиқ Оператор Абонентга қуйидаги телекоммуникация хизматларини кўрсатиш, ҳамда ўз балансидаги алоқа иншоотлари билан алоқа воситаларини таъмирлаш ва белгиланган тартибда уларнинг соз ва сақланган ҳолда бўлишини таъминлаш мажбуриятини олади: Абонент тоифаси </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонент тоифаси</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (бюджет ҳисобидаги, хўжалик ҳисобидаги) Охирги қурилма турлари, уларнинг сони </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Қурилманинг турлари ва уларнинг сони </span></p>\n<table class=\"a3\" style=\"border: 0px solid; border-spacing: 0; \">\n<tbody><tr>\n<td style=\" width: 36.631578947368px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">т/б</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кўрсатиладиган хизмат тури</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Аппаратлар</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">миқдори</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Рақамлари</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1<span class=\"leading\"></span>ойлик</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">тариф</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шаҳар ичидаги телефон</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Туман ичидаги телефон алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Параллел ва қўшимча</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефонлар</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 4=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шаҳарлараро ва халқаро</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефон алоқаси</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Телеграф хизмати</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 36.631578947368px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6</span></p>\n</td>\n<td style=\" width: 214.47091412742px;\" 6=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Алоҳида ва қўшимча</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">хизматлар</span></p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 123.39058171745px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.2. Абонент кўрсатилган хизматларни қабул қилиш, </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Алоқа нархини белгилаган ташкилот номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> томонидан </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Алоқа нархлари белгиланган вақт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да тасдиқланган нархнома бўйича телефон-телеграф алоқаси ва қўшимча хизматлар ҳақини тўлаш мажбуриятини олади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.3. Ушбу шартнома баҳоси </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Алоқа нархи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўмни ташкил этади ва тариф миқдорининг ошиши ёки камайишига қараб ўзгариши мумкин. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.4. Ушбу шартнома тарафларнинг ваколатли шахслари томонидан имзоланган пайтдан бошлаб кучга киради ва </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартноманинг амал қилиш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> гача амал қилади. </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2. ТАРАФЛАРНИНГ ҲУҚУҚ ВА МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Операторнинг мажбуриятлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) ушбу шартноманинг 1.1-бандида назарда тутилган сифатли телекоммуникация хизматлари кўрсатиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) телефон - телеграф алоқаси тизимидаги носизликлар тўғрисидаги Абонентнинг талабномаларини ўз вақтида ҳисобга олиш ва назорат муддатларида бартараф этиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> в) Абонентнинг янги телефон рақамлари бериш ёки телефонини узиб қўйиш ҳақидаги талабномаларини ўз вақтида ҳисобга олиш ва бажариш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) Абонент сотиб олган алоқа воситалари ҳамда охирги қурилмаларни (телефакс, телекс, видеотекс, модем, маълумотлар узатиш аппаратлари, радиотелефон ва ҳ.) рўйхатга олиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">д) янги телефон станциялари ишга туширилиши, телефон тармоқларининг қайта жиҳозланиши муносабати билан телефон рақамининг ўзгартирилиши тўғрисида Абонентни камида 10 кун олдин ёзма равишда ёки оммавий ахборот воситалари орқали хабардор қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. Операторнинг ҳуқуқлари:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> а) янги телефон станциялари ишга туширилиши ва телефон тармоқларининг қайта жиҳозланиши муносабати билан Абонентнинг розилигисиз телефон рақамини алмаштириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) Абонент ўзбошимчалик билан телефон линиясига уланган, Оператор рўйхатига олинмаган тақдирда, тегишли далолатномани расмийлаштириш ва тегишли сертификатлари бўлмаган охирги қурилмаларни узиб ташлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) куннинг исталган вақтида охирги қурилмаларнинг техник назоратини амалга ошириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) тўлов кобилиятига эга бўлмаган Абонентнинг телефонлари ва бошқа охирги қурилмаларини узиб қўйиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.3. Абонентнинг мажбуриятлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) кўрсатилган хизматлар учун ушбу шартномада белгиланган тартибда ва миқдорда ҳақ тўлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) Оператор балансидаги ва Абонент фойдаланаётган кабеллар, телефон симлари ва бошқа асбоб-ускуналарнинг соз ва бутун ҳолатда сақлаш, ўзига тегишли ёки бошқа шахслардан ижарага олинган телекоммуникация воситаларининг техник меъёрларга мувофиқ бўлишини таъминлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) алоқа хизматидаги барча носозликлар тўғрисида ўз вақтида Операторга хабар бериш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) Операторнинг рухсатисиз, рўйхатга олинмаган ва мувофиқлик сертификати бўлмаган ҳолда қўшимча телефон розеткалари ўрнатмаслик, параллел телефон аппаратлари ва бошқа охирги қурилмаларни уламаслик;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> д) ҳар ойда Оператор билан ҳисоб-китобларни солиштириш далолатномасини тузиш.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">е) телекоммуникация воситаларидан фойдаланиш қоидалари ва мазкур шартнома шартларига риоя қилинишини текшириш ёки ўзининг талабномаси бўйича таъмирлаш ишларини амалга ошириш учун келган Операторнинг ходимларини ўз ҳудудига тўсиқсиз ўтишини таъминлаш ва хизмат вазифаларини бажариш учун шароит яратиш.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.4. Абонентнинг ҳуқуқлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">а) сифатли телекоммуникация хизматлари кўрсатилишини талаб қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">б) Операторнинг айби билан алоқа хизмати кўрсатилмаган давр учун бу ҳақда Операторга талабнома берилган санадан бошлаб алоқа тикланган санага қадар хизмат ҳақини тўламаслик; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">в) телефон рақамини сақлаш шарти билан охирги қурилмани маълум бир вақтгача узиб қўйиш ҳақида ариза бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">г) телефон рақамини сақламасдан охирги қурилмани узиш ҳақида ариза бериш. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> 3. ИШЛАР (ХИЗМАТЛАР) ҚИЙМАТИ ВА ҲИСОБ-КИТОБ ҚИЛИШ ТАРТИБИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1. Кўрсатиладиган хизматлар учун Абонент олдиндан тўлов тартибида ҳар ойлик абонент тўловининг 100 % ни тўлов топшириқномаси оркали пул ўтказиш йўли билан ҳар ой бошланишидан камида 3 кун олдин тўлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> 3.2. Янги аванс суммасини Оператор тақдим этган ҳисобварақфактурага асосан ўтказиб бериш учун жавобгарлик Абонентга юклатилади. Аванс суммаси тўлиқ сарфлангандан сўнг кейинги муддат учун тўлов амалга оширилмаган тақдирда Оператор хизмат кўрсатишни тўхтатиб қўйишга ва алоқа воситаларини телефон тармоғидан узиб қўйишга ҳақли. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3. Абонентнинг айби билан хизматни кўрсатиш мумкин бўлмай қолган тақдирда, жумладан телефон ва бошқа охирги қурилмалар узиб қўйилган ҳолда, улар ишламаган вақт учун тўлов бутунлай тўланиши керак. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4. Оператор кўрсатадиган хизматлар учун тарифлар ўзгарган тақдирда, у бу ҳақда телефонограмма ёки оммавий ахборот воситалари орқали Абонентни хабардор қилади ва тарафлар кўрсатиладиган хизматлар учун янги тарифлар тўғрисидаги баённомани имзолайдилар. Абонент баённомани имзолашдан сабабсиз бош тортган тақдирда Оператор ушбу шартномани бир тарафлама бекор қилишни талаб қилишга ҳақли. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.5. Абонент кўрсатилган хизматлар ҳақини ўз вақтида тўламаган тақдирда, у тўлов амалга оширилаётган кунда амалда бўлган тарифлар бўйича ҳақ тўлайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.6. Абонент кўрсатилган хизмат учун олинган ҳақ суммасига нисбатан эътирозлари бўлган тақдирда (сўзлашув давом этган вақт, сўзлашув кимга тааллуқлилиги, қайси телефон рақами орқали сўзлашилганлиги ва ҳоказо), у ҳисобварақ-фактура берилган пайтдан бошлаб 30 кун давомида Операторнинг ҳисоб-китоб гуруҳига ёзма равишда мурожаат қилиши ва Операторнинг ходимлари билан биргаликда талаб қанчалик асосли эканлигини текширишда иштирок этиш учун ўзининг вакилини юбориши лозим. </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">4. ХИЗМАТ КЎРСАТИШ ТАРТИБИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. Оператор ушбу шартноманинг 1.1-бандида назарда тутилган хизматларни ва шартнома шартларига мувофиқ шахсан ўзи кўрсатиши шарт. <span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2. Телефон алоқаси ва телеграф хизмати кечаю-кундуз кўрсатилади. Оператор Абонентга ҳар ойда кўрсатилган телефон алоқаси хизматларининг рўйхатини ва кўрсатилган хизмат ҳақи миқдорини қайд этган ҳолда ҳар ой тугагандан сўнг 3 кун ичида тақдим этади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3. Оператор томонидан кўрсатиладиган коммуникация хизматининг турларини биридан фойдаланишдан воз кечган тақдирда, Абонент бу ҳақда ёзма равишда Операторга билдиришнома бериши лозим. Оператор Абонентнинг билдиришномасини олиб унинг ходимлари алоқа хизматидан воз кечганликни тегишли тартибда расмийлаштирган кундан бошлаб воз кечилган хизмат тури учун ҳақ ҳисоблаш тўхтатилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.4. Телефон тармоғи абоненти бўлмаган юридик шахс телефонлаштирилган хонани (бино)ларни эгаллаган ёки Абонент ўз ҳисобида турувчи телефон ўтказилган хонани (бинони) бошқа шахсга ижарага берган тақдирда ҳар бир телефон аппарати учун рўйхатга олиш тўлови тўланган ҳолда 1 ойлик муддат ичида ижарачи ёки бошқа учинчи шахс номига қайта расмийлаштириши лозим. Ушбу шартлар бажарилмаган тақдирда Абонентнинг телефони тармоқдан узиб қўйилади ва телефон рақами Операторга қайтариб берилади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> 4.5. Қўриқлаш сигнализацияси учун фойдаланиладиган телефон аппаратлари қўриқлаш бўлимига ёзма билдиришнома берилгандан сўнг 30 кун ичида жуфтланган схемага уланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.6. Абонентнинг ёзма аризасига кўра, унинг аризасида кўрсатилган муддатга телефон рақами сақланган ва абонентнинг сақланиши учун абонемент тўлови тўланган ҳолда аппарат тармоқдан вақтинча узиб қўйилиши мумкин. </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">5. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ. НИЗОЛАРНИ ҲАЛ ҚИЛИШ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Оператор ушбу шартнома шартларини бажармаган ёки лозим даражада бажармаган тақдирда, у келтирган зарарни Буюртмачига 360 тўлиғича тўлаши шарт, лекин бу тўлов ушбу шартномада назарда тутилган хизматлар баҳосининг икки бараваридан ортиқ бўлиши мумкин эмас. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. Шартномавий мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафларнинг жавобгарлиги амалдаги қонун ҳужжатларига, жумладан Ўзбекистон Республикасининг Фуқаролик кодекси, \"Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида\" ги Қонуни ва Маҳаллий телефон алоқасидан фойдаланиш Қоидаларига мувофиқ белгиланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.3. Мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар Ўзбекистон Республикаси Савдосаноат палатаси ҳузуридаги Ҳакамлик судида унинг Регламентига асосан ҳакамлик судьяси томонидан якка тартибда кўриб чиқилади. Ҳакамлик судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">6. ШАРТНОМА НУСХАЛАРИ СОНИ, УНИ ЎЗГАРТИРИШ ЁКИ БЕКОР ҚИЛИШ ТАРТИБИ</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1. Ушбу шартнома икки асл нусхада тузилган бўлиб, биринчи нусхаси Операторда ва иккинчи нусхаси Абонентда сақланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда расмийлаштирилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирда ҳақиқий ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> 6.3. Шартномани муддатидан олдин бекор қилишга тарафларнинг келишувига мувофиқ ёки Ўзбекистон Республикасининг амалдаги қонун ҳужжатларида назарда тутилган асосларга кўра, етказилган зарар қопланган ҳолда йўл қўйилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.4. Шартномани бекор қилиш ҳақида қарорга келган тараф иккинчи тарафга 15 кун олдин ёзма билдиришнома юбориши шарт. </span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">7. ФОРС-МАЖОР</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.1. Тарафлар ихтиёрига боғлиқ бўлмаган, уларни олдиндан билиш ёки олдини олиш имконияти бўлмаган ҳолатлар (енгиб бўлмас куч) оқибатида мажбуриятларни бажармаганлик ёки лозим даражада бажармаганлик учун тарафлардан бирортаси иккинчи тараф олдида жавобгар эмасдир. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.2. Тегишли Савдо-саноат палатаси ёки бошқа ваколатли орган томонидан берилган гувоҳнома енгиб бўлмас кучнинг мавжудлиги ва амал қилишининг давомийлигини тасдиқлаш учун етарли ҳужжатдир. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.3. ўз мажбуриятларини бажара олмаётган тараф енгиб бўлмас кучнинг мавжудлиги ва унинг шартнома бўйича мажбуриятларни бажаришга таъсири ҳақида иккинчи тарафга хабарнома бериши лозим. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">7.4. Агар енгиб бўлмас куч ҳолатлари узлуксиз 3 ой давомида амал қилиб турса ва яқин муддатда бекор қилиниши эҳтимоли бўлмаса, мазкур шартнома тарафлардан бирининг ташаббуси билан иккинчи тарафга ёзма билдиришнома юбориш йўли билан бекор қилиниши мумкин. </span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юридик манзил: </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг юридик манзили</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 0=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Юридик манзил: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг юридик манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 1=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 2=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Телефон </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Операторнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 3=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">телефон </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Абонентнинг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 272.97506925208px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 94.271468144044px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 254.02770083102px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1557",
+  "title": "Телекоммуникация хизматлари кўрсатиш шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1557",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Операторнинг номи ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Устав, низом, ишончнома",
+      "id": "7",
+      "label": "Операторга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Оператор ташкилотининг раҳбари Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Операторнинг юридик манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Операторнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Операторнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Операторнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Абонент ташкилотининг номи ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Абонентга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Абонент ташкилотининг раҳбари Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Абонентнинг юридик манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Абонентнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Абонентнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Абонентнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Абонент тоифаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Қурилманинг турлари ва уларнинг сони",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Алоқа нархини белгилаган ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Алоқа нархлари белгиланган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Алоқа нархи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Шартноманинг амал қилиш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Операторнинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Операторнинг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Абонентнинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Абонентнинг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

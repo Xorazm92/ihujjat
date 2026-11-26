@@ -1,0 +1,1276 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "(Инвестиция киритиш тўғрисида)",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Шартнома тузилган вақт</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-сон</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой (туман, шаҳар)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзбекистон Республикасининг “Инвестициялар ва инвестиция фаолияти тўғрисида”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида” ги Қонунларидан келиб чиққан ҳолда Устав асосида фаолият юритувчи {{6}} (келгусида “Жамият” деб юритилади) раиси {{8}} бир томондан ҳамда {{16}} раҳбари {{17}} (келгусида “Инвестор” деб юритилади) иккинчи томондан (биргаликда “Тарафлар” деб юритилади) қуйидагилар ҳақида шартнома туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. Атамалар ва уларга таърифлар",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Шартномада қуйидаги таърифларни ўзида ифодаловчи асосий атамалар қўлланади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Шартнома — ушбу Инвестиция шартномаси ва унинг шартларига мувофиқ унга киритилган ҳар қандай ўзгартириш ва қўшимчалар, шунингдек, унга барча иловалар;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Инвестициялар — Инвестор томонидан Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестициялар;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Реинвестициялар —инвестициялардан олинган, тадбиркорлик фаолияти ва бошқа фаолият турлари объектларига киритиладиган ҳар қандай даромад, шу жумладан фойда, фоизлар, дивидендлар, роялти, лицензия ва воситачилик ҳақлари, техник ёрдам, техник хизматлар учун тўловлар ва ҳақларнинг бошқа турлари;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Инвестиция фаолияти — инвестицияларни киритиш бўйича Инвесторнинг ҳаракатлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Инвестиция лойиҳаси — Жамият томонидан амалга оширилаётган, инвестор томонидан инвестиция киритилаётган лойиҳа ёки лойиҳанинг бир қисми;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Инвестор — Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестицияларни киритувчи жисмоний шахс;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Томон — мазмунга қараб Жамият ёки Инвестор;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Томонлар — биргаликда номланувчи Жамият ва Инвестор;",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Давлат органлари — барча ҳокимият органлари, жумладан, қонунчилик, ижро ва суд ҳокимияти органлари, сайлов органлари, жойлардаги давлат бошқаруви органлари ва давлат ҳокимияти органлари, давлат ваколатларини амалга ошириш мақсадида Ўзбекистон Республикасининг қонунчилигига мувофиқ тузилган давлат корхоналари, муассасалари ва ташкилотлари;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Шартноманинг 1.1 бандида келтирилган атамалар ва таърифлар мазкур шартнома бўйича тузиладиган қўшимча шартномаларда, шартномаларнинг иловаларида ҳам айнан шу мазмун ва таърифда қўлланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. Шартнома предмети ва инвестиция лойиҳасининг умумий тавсифи",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Ушбу Шартнома Жамиятнинг ҳамда Инвесторнинг инвестициялар киритиш ва Инвестиция лойиҳасини амалга оширишга нисбатан ҳуқуқларини, мажбуриятларини ва жавобгарлигини, киритиладиган инвестициялар миқдори, уларни киритиш шартлари ва тартибини, олинган фойдаларни ўзаро тақсимлаш тартибини белгилайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Томонлар инвестиция фаолиятини амалга оширишда қонунийлик, ошкоралик, очиқлик ҳамда инвестиция фаолиятини амалга ошириш эркинлиги тамойиларига амал қиладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2 “Инвестор” “Жамият” томонидан амалга оширилаётган {{26}} мазкур шартноманинг 2.3. бандида кўрсатилган турдаги инвестицияларни ушбу бандда кўрсатилган муддатларда ва миқдорда киритади. “Жамият” эса инвестор томонидан киритилган инвестицияларни қабул қилиб олиб, улардан Ўзбекистон Республикасининг амалдаги қонунчилик ҳужжатлари талабларига риоя қилган ҳолда ўзи томонидан амалга оширилаётган {{26}} амалга оширишда фойдаланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Инвестор томонидан киритиладиган инвестицияларнинг ҳажми ва инвестицияларни киритиш муддатлари қуйидагича:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table class=\"a3\" style=\"border: 0px solid; border-spacing: 0; \">\n<tbody><tr>\n<td style=\" width: 42.349030470914px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Т/р</span></p>\n</td>\n<td style=\" width: 166.6703601108px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Киритиладиган инвестиция номи</span></p>\n</td>\n<td style=\" width: 149.11911357341px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Киритиладиган инвестиция миқдори (минг сўмда)</span></p>\n</td>\n<td style=\" width: 139.01385041551px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестицияни киритиш муддатлари</span></p>\n</td>\n<td style=\" width: 139.08033240997px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестицияни қайтариш муддатлари</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 42.349030470914px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1</span></p>\n</td>\n<td style=\" width: 166.6703601108px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Киритиладиган инвестиция тури (номи)</span></p>\n</td>\n<td style=\" width: 149.11911357341px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Киритиладиган инвестиция миқдори (минг сўмда)</span></p>\n</td>\n<td style=\" width: 139.01385041551px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестицияни киритиш муддатлари</span></p>\n</td>\n<td style=\" width: 139.08033240997px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестицияни қайтариш муддатлари</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Т/р"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Киритиладиган инвестиция номи"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Киритиладиган инвестиция миқдори (минг сўмда)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Инвестицияни киритиш муддатлари"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Инвестицияни қайтариш муддатлари"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "1"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{27}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{28}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{29}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{30}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. Инвестицияларни киритиш ва уларни қабул қилиб олиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. “Инвестор” мазкур шартноманинг 2.3. бандида кўрсатилган пул маблағлари кўринишидаги инвестицияларни “Жамият” нинг ҳисоб рақамига ўтказиш ёки нақт пул кўринишида бериш тарзида киритади. Маблағлар киритилганлиги томонлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Бошқа турдаги моддий бойликлар ва уларга бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш тарафлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади. Далолатномада топшириладиган моддий бойликларнинг тури, русуми, асортименти, сони, ҳолати, ишлаб чиқарилган йили ва асосий параметрларига оид бошқа маълумотлар киритилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. “Инвестор” номоддий бойликлар ва уларга бўлган ҳуқуқлар, интеллектуал мулкка бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш жараёнида “Жамият”ни ўзининг ушбу мулкларга нисбатан ҳуқуқларини тасдиқловчи ҳужжатлар билан таништиради ҳамда ушбу ҳужжатлардан нусхалар беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойдани тақсимлаш",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1 Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойда тарафлар иштирокида ҳар чоракда ҳисобланади. Кўрилган фойданинг миқдорини аниқлаш учун “Жамият” томонидан давлат органларига топширилган молия-хўжалик фаолиятига оид ҳисоботлар асос бўлади. Кўрилган фойданинг {{31}} “Инвестор”нинг, {{32}} эса “Жамият”нинг мулки ҳисобланади. Тарафларнинг келишувига асосан “Инвестор” фойданинг ўзига тегишли қисмини инвестиция лойиҳасида реинвестиция сифатида киритиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. “Жамият” мазкур шартноманинг 2.3. бандида белгиланган “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг {{33}} “Инвестор”нинг, {{34}} эса “Жамият”нинг мулки ҳисобланади. Фойдани тақсимлашнинг ушбу пропорцияси “Жамият” инвестицияни тўлиқ қайтаргунга қадар давом этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Фойданинг “Инвестор”га бериладиган қисми тарафларнинг келишувига кўра унинг банкдаги ҳисоб рақамига пул ўтказиш йўли билан ёки нақд пул кўринишида берилиши мумкин. Ҳар қандай ҳолатда ҳам пул маблағларини бериш тарафлар ўртасида тузиладиган шартномага асосан расмийлаштирилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. Тарафларнинг ҳуқуқ ва мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Инвестор қуйидаги мажбуриятларни ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "инвестиция киритиши муносабати билан ўзи қабул қилган шартномавий мажбуриятларни бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "инвестицияларни ушбу шартномада белгиланган ҳажмларда ва муддатларда (тўлиқ ва ўз вақтида) киритилишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "киритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарларнинг ўрнини қоплаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "инвестиция киритиши муносабати билан “Жамият”нинг ўзига маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятига аралашмаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "киритилган инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ёки даъволари вужудга келган ҳолларда бу ҳақида “Жамият”га зудлик билан хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ўзининг яшаш манзили ёки почта манзили ўзгарганда бу ҳақида “Жамият”га хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{35}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Инвестор қуйидаги ҳуқуқларга эга:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзбекистон Республикасининг қонунчилигига зид бўлмаган инвестиция фаолиятини эркин амалга ошириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Киритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Жамият”дан маълумотлар олиб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Инвестиция лойиҳасини янада самаралироқ амалга ошириш юзасидан ўзининг тавсия ва таклифларини билдириб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Жамият”дан инвестицияни қайтариш графигига амал қилишни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Олинган фойдадан ўзига берилиши лозим бўлган қисм шартномада белгиланган миқдорда ва муддатда берилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Инвестиция киритиш жараёнида Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{36}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Жамият қуйидаги мажбуриятларни ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзбекистон Республикасининг қонунчилигига зид бўлмаган тадбиркорлик соҳасини эркин танлаш ва тадбиркорлик фаолиятини амалга ошириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Инвестор”нинг сўровига асосан киритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Инвестор”га маълумотлар бериб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Инвестицияни қайтариш графигига риоя қилган ҳолда инвестицияни қайтариш мажбуриятларини бажариб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Фаолиятини олиб бориш давомида Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Фаолияти давомида “Ивестор”га ва у томонидан киритилган инвестицияларга қастдан зарар етказувчи ҳаракатларни амалга оширмаслик;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Инвестиция лойиҳаси бўйича юзага келган фавқулотда ҳолатлар, форс-мажор ҳолатлари тўғрисида “Инвестор”га зудлик билан хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{37}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.4. “Жамият” қуйидаги ҳуқуқларга эга:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Инвестор”дан ўзи қабул қилган шартномавий мажбуриятларни бажаришни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Инвестор”дан ушбу шартномада белгиланган ҳажмларда ва муддатларда инвестицияларни тўлақонли ва ўз вақтидаги киритилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Инвестор”дан киритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлашни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "шартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарлар қопланишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Инвестор”дан инвестиция киритиши муносабати билан унга маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмасликни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятини мустақил ҳолда юритиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{38}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. Тарафларнинг жавобгарлиги",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. “Жамият” “Инвестор” томонидан киритилган инвестицияларни мақсадсиз сарфлаганлик, инвестицияларни қайтармаганлик (шу жумладан инвестицияларни қайтариш графигига амал қилмаганлик учун жавобгарликни ўз зиммасига олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Инвестор инвестицияларни ўз вақтида ёки лозим миқдорда киритмаганлик, учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари мавжуд бўлган мол-мулкларни (ҳуқуқларни) инвестиция сифатида киритганлик ҳамда “Жамият”нинг мазкур шартномага асосан ўзига маълум бўлган сирларини учинчи шахсларга ошкор қилганлиги учун жавобгарликни ўз зиммасига олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3. Иккинчи томонга зарар етказган томон етказилган зарарни қоплаши уни Ўзбекистон Республикасининг “Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунида белгиланган пеня ва бошқа тўловларни тўлаш мажбуриятидан озод қилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.4. Ушбу Шартномада алоҳида кўрсатилмаган бошқа ҳолларда ҳам “Томонлар” шартнома шартларини лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг амалдаги қонунчилигида белгиланган доирада жавобгар ҳисобланадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. Маҳфийлик",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.1. Томонлар мазкур шартноманинг амал қилиш муддати давомида олинган маълумотларнинг махфийлигини сақлаш мажбуриятини оладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.2. “Инвестор” хизмат кўрсатиши билан боғлиқ ҳолда “Жамият”нинг ўзига маълум бўлган тижорат сирларини ҳимоя қилиш усулини Ўзбекистон Республикасининг “Тижорат сири тўғрисида” ги Қонунидан келиб чиққан ҳолда мустақил равишда танлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.3. “Жамият” тижорат сирига оид муълумотларини ҳимоя қилиш мақсадида техник воситалар ва маъмурий чоралардан фойдаланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.4. “Инвестор” мазкур шартнома амал қилиш муддати давомида “Жамият”нинг тижорат сирига оид муълумотларини ҳимоя қилиш ишларини бирор бир сабаб билан тўхтатиб қўйишга ҳақли эмас.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7.5. Тижорат сирини ташкил этувчи маълумот деб ҳисобланмайдиган маълумотлар рўйхати Ўзбекистон Республикасининг мазкур соҳани тартибга солувчи қонунчилик ҳужжатларига асосан аниқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. Низоларни кўриб чиқиш",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.1. Мазкур шартномадан келиб чиқадиган ва у билан боғлиқ бўлган барча низолар музокаралар йўли билан ҳал қилинади. Томонлар ушбу шартномани бажаришга бевосита ёки билвосита таъсир кўрсатиши мумкин бўлган тўсиқларни бартараф этиш учун зарур бўлган барча чораларни кўришга мажбурлар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.2. Мазкур шартномадан келиб чиқадиган низолар бўйича томонлардан бири судга даъво ариза киритишидан олдин, албатта иккинчи томонга ўз эътирозларини ёзма тарзда тақдим этиши лозим. Иккинчи томон эътирознома келиб тушган кундан бошлаб ўттиз кунлик муддатда эътирозномага жавоб бермаса ёки эътирозномада келтирилган ҳолатларни қаноатлантиришни қисман ёхуд тўлиқ рад қилса, эътирознома киритган томон судга даъво ариза киритишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8.3. Мазкур шартномадан келиб чиқадиган низолар юзасидан “Томонлар” келишувга эришолмаса, мазкур низолар иқтисодий ишлар бўйича Тошкент туманлараро суди томонидан кўриб чиқилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Шартноманинг амал қилиш муддати",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.1. Шартнома “Томонлар” имзолаган кундан бошлаб кучга киради ҳамда {{39}} амал қилади. Агар шартноманинг амал қилиш муддати тугашига 30 (ўттиз) календарь кун қолганида, томонларнинг ҳеч бири ушбу шартномани бекор қилиш истагини ёзма равишда билдирмаса, ушбу шартнома узайтириш тартиби сақланиб қолган ҳолда ва худди шу шартларда, яна бир йил муддатга узайтирилган ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.2. Томонлардан бири шартномани бекор қилиш тўғрисида камида 30 (ўттиз) календарь кун олдин бошқа томонни ёзма равишда хабардор қилган ҳолда уни бажаришдан бош тортиши ва уни бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.3. Ушбу Шартномага киритилган барча ўзгартириш ва қўшимчалар, агар улар ёзма равишда тузилган ва томонларнинг ваколатли вакиллари томонидан имзоланган бўлса, ҳақиқий ҳисобланади. Ушбу Шартноманинг барча иловалари унинг ажралмас қисми ҳисобланиб, шартнома билан бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.4. Ушбу шартнома бўйича “Томонлар” бир-бирига юборадиган ҳужжатлар, уларни юборган томонни аниқлаш имконини берадиган тарзда юборилиши лозим. Электрон кўринишда ёки факсимил орқали юборилган ҳужжатлар, уни олган томон ушбу ҳужжатлар олинганлиги тўғрисида бошқа томонни хабардор қилгандан кейин қабул қилинган ҳисобланади ва юридик кучга эга бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9.5. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади. Шартноманинг иккала нусхаси ҳам бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "X. Томонларнинг банк реквизитлари ва юридик манзиллари:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Жамият:</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестор:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 2=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг манзили (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 2=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг манзили (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 3=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 3=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳ.Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 4=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг СТИР рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 4=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг СТИР рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 5=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг МФО рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 5=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">МФО: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг МФО рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 6=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 6=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">ОКЭД: </span><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 7=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон: </span><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг телефон рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 7=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон: </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг телефон рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 8=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилот раҳбарининг лавозими </span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 8=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилот раҳбарининг лавозими </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 9=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 9=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 9=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Жамият:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Инвестор:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{16}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ.Р: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ.Р: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МФО: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКЭД: {{13}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ОКЭД: {{23}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{14}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{24}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{7}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{8}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{18}}"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой (туман, шаҳар)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Жамият ташкилотнинг номи ва ташкилий-ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Жамият ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Жамият ташкилот раҳбарининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Жамият ташкилотнинг манзили (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Жамият ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Жамият ташкилотнинг СТИР рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Жамият ташкилотнинг МФО рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Жамият ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Жамият ташкилотнинг телефон рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Инвестор ташкилотнинг номи ва ташкилий-ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан директори, раиси, бошқаёрувчиси",
+      "id": "17",
+      "label": "Инвестор ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Инвестор ташкилот раҳбарининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Инвестор ташкилотнинг манзили (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Инвестор ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Инвестор ташкилотнинг СТИР рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Инвестор ташкилотнинг МФО рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Инвестор ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Инвестор ташкилотнинг телефон рақами (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Тарафларнинг келишувига асосан инвестиция киритиладиган соҳа",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Киритиладиган инвестиция тури (номи)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Киритиладиган инвестиция миқдори (минг сўмда)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Инвестицияни киритиш муддатлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Инвестицияни қайтариш муддатлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Инвесторнинг мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Инвесторнинг ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Жамиятнинг мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Жамиятнинг ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Шартноманинг амал қилиш муддати",
+      "options": []
+    }
+  ],
+  "full_text": "ШАРТНОМА\n(Инвестиция киритиш тўғрисида)\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \nЎзбекистон Республикасининг “Инвестициялар ва инвестиция фаолияти тўғрисида”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида” ги Қонунларидан келиб чиққан ҳолда Устав асосида фаолият юритувчи {{6}} (келгусида “Жамият” деб юритилади) раиси {{8}} бир томондан ҳамда {{16}} раҳбари {{17}} (келгусида “Инвестор” деб юритилади) иккинчи томондан (биргаликда “Тарафлар” деб юритилади) қуйидагилар ҳақида шартнома туздилар:\n \n1. Атамалар ва уларга таърифлар\n1.1. Шартномада қуйидаги таърифларни ўзида ифодаловчи асосий атамалар қўлланади:\nШартнома — ушбу Инвестиция шартномаси ва унинг шартларига мувофиқ унга киритилган ҳар қандай ўзгартириш ва қўшимчалар, шунингдек, унга барча иловалар;\nИнвестициялар — Инвестор томонидан Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестициялар;\nРеинвестициялар —инвестициялардан олинган, тадбиркорлик фаолияти ва бошқа фаолият турлари объектларига киритиладиган ҳар қандай даромад, шу жумладан фойда, фоизлар, дивидендлар, роялти, лицензия ва воситачилик ҳақлари, техник ёрдам, техник хизматлар учун тўловлар ва ҳақларнинг бошқа турлари;\nИнвестиция фаолияти — инвестицияларни киритиш бўйича Инвесторнинг ҳаракатлари\nИнвестиция лойиҳаси — Жамият томонидан амалга оширилаётган, инвестор томонидан инвестиция киритилаётган лойиҳа ёки лойиҳанинг бир қисми;\nИнвестор — Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестицияларни киритувчи жисмоний шахс;\nТомон — мазмунга қараб Жамият ёки Инвестор;\nТомонлар — биргаликда номланувчи Жамият ва Инвестор;\nДавлат органлари — барча ҳокимият органлари, жумладан, қонунчилик, ижро ва суд ҳокимияти органлари, сайлов органлари, жойлардаги давлат бошқаруви органлари ва давлат ҳокимияти органлари, давлат ваколатларини амалга ошириш мақсадида Ўзбекистон Республикасининг қонунчилигига мувофиқ тузилган давлат корхоналари, муассасалари ва ташкилотлари; \n1.2. Шартноманинг 1.1 бандида келтирилган атамалар ва таърифлар мазкур шартнома бўйича тузиладиган қўшимча шартномаларда, шартномаларнинг иловаларида ҳам айнан шу мазмун ва таърифда қўлланади. \n \n2. Шартнома предмети ва инвестиция лойиҳасининг умумий тавсифи\n2.1. Ушбу Шартнома Жамиятнинг ҳамда Инвесторнинг инвестициялар киритиш ва Инвестиция лойиҳасини амалга оширишга нисбатан ҳуқуқларини, мажбуриятларини ва жавобгарлигини, киритиладиган инвестициялар миқдори, уларни киритиш шартлари ва тартибини, олинган фойдаларни ўзаро тақсимлаш тартибини белгилайди.\nТомонлар инвестиция фаолиятини амалга оширишда қонунийлик, ошкоралик, очиқлик ҳамда инвестиция фаолиятини амалга ошириш эркинлиги тамойиларига амал қиладилар. \n2.2 “Инвестор” “Жамият” томонидан амалга оширилаётган {{26}} мазкур шартноманинг 2.3. бандида кўрсатилган турдаги инвестицияларни ушбу бандда кўрсатилган муддатларда ва миқдорда киритади. “Жамият” эса инвестор томонидан киритилган инвестицияларни қабул қилиб олиб, улардан Ўзбекистон Республикасининг амалдаги қонунчилик ҳужжатлари талабларига риоя қилган ҳолда ўзи томонидан амалга оширилаётган {{26}} амалга оширишда фойдаланади. \n2.3. Инвестор томонидан киритиладиган инвестицияларнинг ҳажми ва инвестицияларни киритиш муддатлари қуйидагича:\n \n\n\n\nТ/р\n\n\nКиритиладиган инвестиция номи\n\n\nКиритиладиган инвестиция миқдори (минг сўмда)\n\n\nИнвестицияни киритиш муддатлари\n\n\nИнвестицияни қайтариш муддатлари\n\n\n\n\n1\n\n\n{{27}}\n\n\n{{28}}\n\n\n{{29}}\n\n\n{{30}}\n\n\n\n \n3. Инвестицияларни киритиш ва уларни қабул қилиб олиш тартиби\n3.1. “Инвестор” мазкур шартноманинг 2.3. бандида кўрсатилган пул маблағлари кўринишидаги инвестицияларни “Жамият” нинг ҳисоб рақамига ўтказиш ёки нақт пул кўринишида бериш тарзида киритади. Маблағлар киритилганлиги томонлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади.\n3.2. Бошқа турдаги моддий бойликлар ва уларга бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш тарафлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади. Далолатномада топшириладиган моддий бойликларнинг тури, русуми, асортименти, сони, ҳолати, ишлаб чиқарилган йили ва асосий параметрларига оид бошқа маълумотлар киритилади. \n3.3. “Инвестор” номоддий бойликлар ва уларга бўлган ҳуқуқлар, интеллектуал мулкка бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш жараёнида “Жамият”ни ўзининг ушбу мулкларга нисбатан ҳуқуқларини тасдиқловчи ҳужжатлар билан таништиради ҳамда ушбу ҳужжатлардан нусхалар беради. \n \n4. Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойдани тақсимлаш\n4.1 Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойда тарафлар иштирокида ҳар чоракда ҳисобланади. Кўрилган фойданинг миқдорини аниқлаш учун “Жамият” томонидан давлат органларига топширилган молия-хўжалик фаолиятига оид ҳисоботлар асос бўлади. Кўрилган фойданинг {{31}} “Инвестор”нинг, {{32}} эса “Жамият”нинг мулки ҳисобланади. Тарафларнинг келишувига асосан “Инвестор” фойданинг ўзига тегишли қисмини инвестиция лойиҳасида реинвестиция сифатида киритиши мумкин. \n4.2. “Жамият” мазкур шартноманинг 2.3. бандида белгиланган “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг {{33}} “Инвестор”нинг, {{34}} эса “Жамият”нинг мулки ҳисобланади. Фойдани тақсимлашнинг ушбу пропорцияси “Жамият” инвестицияни тўлиқ қайтаргунга қадар давом этади. \n4.3. Фойданинг “Инвестор”га бериладиган қисми тарафларнинг келишувига кўра унинг банкдаги ҳисоб рақамига пул ўтказиш йўли билан ёки нақд пул кўринишида берилиши мумкин. Ҳар қандай ҳолатда ҳам пул маблағларини бериш тарафлар ўртасида тузиладиган шартномага асосан расмийлаштирилади. \n \n5. Тарафларнинг ҳуқуқ ва мажбуриятлари\n5.1. Инвестор қуйидаги мажбуриятларни ўз зиммасига олади: \nинвестиция киритиши муносабати билан ўзи қабул қилган шартномавий мажбуриятларни бажариш;\nинвестицияларни ушбу шартномада белгиланган ҳажмларда ва муддатларда (тўлиқ ва ўз вақтида) киритилишини таъминлаш; \nкиритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлаш;\nшартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарларнинг ўрнини қоплаш;\nинвестиция киритиши муносабати билан “Жамият”нинг ўзига маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмаслик;\n“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятига аралашмаслик;\nкиритилган инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ёки даъволари вужудга келган ҳолларда бу ҳақида “Жамият”га зудлик билан хабар бериш; \nўзининг яшаш манзили ёки почта манзили ўзгарганда бу ҳақида “Жамият”га хабар бериш;\n{{35}}\n5.2. Инвестор қуйидаги ҳуқуқларга эга:\nЎзбекистон Республикасининг қонунчилигига зид бўлмаган инвестиция фаолиятини эркин амалга ошириш;\nКиритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Жамият”дан маълумотлар олиб бориш;\nИнвестиция лойиҳасини янада самаралироқ амалга ошириш юзасидан ўзининг тавсия ва таклифларини билдириб бориш;\n“Жамият”дан инвестицияни қайтариш графигига амал қилишни талаб қилиш;\nОлинган фойдадан ўзига берилиши лозим бўлган қисм шартномада белгиланган миқдорда ва муддатда берилишини талаб қилиш;\nИнвестиция киритиш жараёнида Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;\n{{36}}\n5.3. Жамият қуйидаги мажбуриятларни ўз зиммасига олади:\nЎзбекистон Республикасининг қонунчилигига зид бўлмаган тадбиркорлик соҳасини эркин танлаш ва тадбиркорлик фаолиятини амалга ошириш;\n“Инвестор”нинг сўровига асосан киритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Инвестор”га маълумотлар бериб бориш;\nИнвестицияни қайтариш графигига риоя қилган ҳолда инвестицияни қайтариш мажбуриятларини бажариб бориш;\nФаолиятини олиб бориш давомида Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;\nФаолияти давомида “Ивестор”га ва у томонидан киритилган инвестицияларга қастдан зарар етказувчи ҳаракатларни амалга оширмаслик;\nИнвестиция лойиҳаси бўйича юзага келган фавқулотда ҳолатлар, форс-мажор ҳолатлари тўғрисида “Инвестор”га зудлик билан хабар бериш;\n{{37}}\n5.4. “Жамият” қуйидаги ҳуқуқларга эга:\n“Инвестор”дан ўзи қабул қилган шартномавий мажбуриятларни бажаришни талаб қилиш;\n“Инвестор”дан ушбу шартномада белгиланган ҳажмларда ва муддатларда инвестицияларни тўлақонли ва ўз вақтидаги киритилишини талаб қилиш; \n“Инвестор”дан киритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлашни талаб қилиш;\nшартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарлар қопланишини талаб қилиш;\n“Инвестор”дан инвестиция киритиши муносабати билан унга маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмасликни талаб қилиш;\n“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятини мустақил ҳолда юритиш;\n{{38}}\n \n6. Тарафларнинг жавобгарлиги\n6.1. “Жамият” “Инвестор” томонидан киритилган инвестицияларни мақсадсиз сарфлаганлик, инвестицияларни қайтармаганлик (шу жумладан инвестицияларни қайтариш графигига амал қилмаганлик учун жавобгарликни ўз зиммасига олади. \n6.2. Инвестор инвестицияларни ўз вақтида ёки лозим миқдорда киритмаганлик, учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари мавжуд бўлган мол-мулкларни (ҳуқуқларни) инвестиция сифатида киритганлик ҳамда “Жамият”нинг мазкур шартномага асосан ўзига маълум бўлган сирларини учинчи шахсларга ошкор қилганлиги учун жавобгарликни ўз зиммасига олади.\n6.3. Иккинчи томонга зарар етказган томон етказилган зарарни қоплаши уни Ўзбекистон Республикасининг “Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунида белгиланган пеня ва бошқа тўловларни тўлаш мажбуриятидан озод қилмайди. \n6.4. Ушбу Шартномада алоҳида кўрсатилмаган бошқа ҳолларда ҳам “Томонлар” шартнома шартларини лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг амалдаги қонунчилигида белгиланган доирада жавобгар ҳисобланадилар.\n7. Маҳфийлик\n7.1. Томонлар мазкур шартноманинг амал қилиш муддати давомида олинган маълумотларнинг махфийлигини сақлаш мажбуриятини оладилар.\n7.2. “Инвестор” хизмат кўрсатиши билан боғлиқ ҳолда “Жамият”нинг ўзига маълум бўлган тижорат сирларини ҳимоя қилиш усулини Ўзбекистон Республикасининг “Тижорат сири тўғрисида” ги Қонунидан келиб чиққан ҳолда мустақил равишда танлайди.\n7.3. “Жамият” тижорат сирига оид муълумотларини ҳимоя қилиш мақсадида техник воситалар ва маъмурий чоралардан фойдаланади. \n7.4. “Инвестор” мазкур шартнома амал қилиш муддати давомида “Жамият”нинг тижорат сирига оид муълумотларини ҳимоя қилиш ишларини бирор бир сабаб билан тўхтатиб қўйишга ҳақли эмас.\n7.5. Тижорат сирини ташкил этувчи маълумот деб ҳисобланмайдиган маълумотлар рўйхати Ўзбекистон Республикасининг мазкур соҳани тартибга солувчи қонунчилик ҳужжатларига асосан аниқланади. \n \n8. Низоларни кўриб чиқиш\n8.1. Мазкур шартномадан келиб чиқадиган ва у билан боғлиқ бўлган барча низолар музокаралар йўли билан ҳал қилинади. Томонлар ушбу шартномани бажаришга бевосита ёки билвосита таъсир кўрсатиши мумкин бўлган тўсиқларни бартараф этиш учун зарур бўлган барча чораларни кўришга мажбурлар.\n8.2. Мазкур шартномадан келиб чиқадиган низолар бўйича томонлардан бири судга даъво ариза киритишидан олдин, албатта иккинчи томонга ўз эътирозларини ёзма тарзда тақдим этиши лозим. Иккинчи томон эътирознома келиб тушган кундан бошлаб ўттиз кунлик муддатда эътирозномага жавоб бермаса ёки эътирозномада келтирилган ҳолатларни қаноатлантиришни қисман ёхуд тўлиқ рад қилса, эътирознома киритган томон судга даъво ариза киритишга ҳақли. \n8.3. Мазкур шартномадан келиб чиқадиган низолар юзасидан “Томонлар” келишувга эришолмаса, мазкур низолар иқтисодий ишлар бўйича Тошкент туманлараро суди томонидан кўриб чиқилади.\n \n\nШартноманинг амал қилиш муддати\n9.1. Шартнома “Томонлар” имзолаган кундан бошлаб кучга киради ҳамда {{39}} амал қилади. Агар шартноманинг амал қилиш муддати тугашига 30 (ўттиз) календарь кун қолганида, томонларнинг ҳеч бири ушбу шартномани бекор қилиш истагини ёзма равишда билдирмаса, ушбу шартнома узайтириш тартиби сақланиб қолган ҳолда ва худди шу шартларда, яна бир йил муддатга узайтирилган ҳисобланади.\n9.2. Томонлардан бири шартномани бекор қилиш тўғрисида камида 30 (ўттиз) календарь кун олдин бошқа томонни ёзма равишда хабардор қилган ҳолда уни бажаришдан бош тортиши ва уни бекор қилиниши мумкин.\n9.3. Ушбу Шартномага киритилган барча ўзгартириш ва қўшимчалар, агар улар ёзма равишда тузилган ва томонларнинг ваколатли вакиллари томонидан имзоланган бўлса, ҳақиқий ҳисобланади. Ушбу Шартноманинг барча иловалари унинг ажралмас қисми ҳисобланиб, шартнома билан бир хил юридик кучга эга. \n9.4. Ушбу шартнома бўйича “Томонлар” бир-бирига юборадиган ҳужжатлар, уларни юборган томонни аниқлаш имконини берадиган тарзда юборилиши лозим. Электрон кўринишда ёки факсимил орқали юборилган ҳужжатлар, уни олган томон ушбу ҳужжатлар олинганлиги тўғрисида бошқа томонни хабардор қилгандан кейин қабул қилинган ҳисобланади ва юридик кучга эга бўлади. \n9.5. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади. Шартноманинг иккала нусхаси ҳам бир хил юридик кучга эга. \n \n \nX. Томонларнинг банк реквизитлари ва юридик манзиллари:\n \n\n\n\nЖамият:\n\n\n \n\n\nИнвестор:\n\n\n\n\n{{6}}\n\n\n \n\n\n{{16}}\n\n\n\n\n{{9}}\n\n\n \n\n\nМанзил: {{19}}\n\n\n\n\nҲ.Р: {{10}}\n \n\n\n \n\n\nҲ.Р: {{20}}\n\n\n\n\nСТИР: {{11}}\n\n\n \n\n\nСТИР: {{21}}\n\n\n\n\nМФО: {{12}}\n\n\n \n\n\nМФО: {{22}}\n\n\n\n\nОКЭД: {{13}}\n\n\n \n\n\nОКЭД: {{23}}\n\n\n\n\nТелефон: {{14}}\n\n\n \n\n\nТелефон: {{24}}\n\n\n\n\n{{7}}\n\n\n \n\n\n{{17}}\n\n\n\n\n{{8}}\n\n\n \n\n\n{{18}}",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">(Инвестиция киритиш тўғрисида)</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> Шартнома тузилган вақт</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-сон</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой (туман, шаҳар)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ўзбекистон Республикасининг “Инвестициялар ва инвестиция фаолияти тўғрисида”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида” ги <span class=\"leading\"></span>Қонунлари</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">дан </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">келиб чиққан ҳолда Устав асосида фаолият юритувчи </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> (келгусида “Жамият” деб юритилади) раиси </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилот раҳбарининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> бир томондан ҳамда </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> раҳбари </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> (келгусида “Инвестор” деб юритилади) иккинчи томондан (биргаликда “Тарафлар” деб юритилади) қуйидагилар ҳақида шартнома туздилар:</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">1. Атамалар ва уларга таърифлар</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1.1. Шартномада қуйидаги таърифларни ўзида ифодаловчи асосий атамалар қўлланади:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Шартнома</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — ушбу Инвестиция шартномаси ва унинг шартларига мувофиқ унга киритилган ҳар қандай ўзгартириш ва қўшимчалар, шунингдек, унга барча иловалар;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестициялар</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — Инвестор томонидан Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестициялар;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Реинвестициялар </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">—<span class=\"leading\"></span>инвестициялардан олинган, тадбиркорлик фаолияти ва бошқа фаолият турлари объектларига киритиладиган ҳар қандай даромад, шу жумладан фойда, фоизлар, дивидендлар, роялти, лицензия ва воситачилик ҳақлари, техник ёрдам, техник хизматлар учун тўловлар ва ҳақларнинг бошқа турлари;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестиция фаолияти</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — инвестицияларни киритиш бўйича Инвесторнинг ҳаракатлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестиция лойиҳаси</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — Жамият томонидан амалга оширилаётган, инвестор томонидан инвестиция киритилаётган лойиҳа ёки лойиҳанинг бир қисми;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"tab\" style=\"width: 47.2px; display: inline-block\"></span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестор</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — Инвестиция лойиҳасига киритиладиган ёки жалб қилинадиган моддий ва номоддий бойликларнинг барча турлари ва уларга бўлган ҳуқуқлар, жумладан, интеллектуал мулкка бўлган ҳуқуқлар, шунингдек, реинвестицияларни киритувчи жисмоний шахс;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Томон</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — мазмунга қараб Жамият ёки Инвестор;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Томонлар</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — биргаликда номланувчи Жамият ва Инвестор;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Давлат органлари</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> — барча ҳокимият органлари, жумладан, қонунчилик, ижро ва суд ҳокимияти органлари, сайлов органлари, жойлардаги давлат бошқаруви органлари ва давлат ҳокимияти органлари, давлат ваколатларини амалга ошириш мақсадида Ўзбекистон Республикасининг қонунчилигига мувофиқ тузилган давлат корхоналари, муассасалари ва ташкилотлари; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1.2. Шартноманинг 1.1 бандида келтирилган атамалар ва таърифлар мазкур шартнома бўйича тузиладиган қўшимча шартномаларда, шартномаларнинг иловаларида ҳам айнан шу мазмун ва таърифда қўлланади. <span class=\"leading\"></span></span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">2. Шартнома предмети ва инвестиция лойиҳасининг умумий тавсифи</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.1. Ушбу Шартнома Жамиятнинг ҳамда Инвесторнинг инвестициялар киритиш ва Инвестиция лойиҳасини амалга оширишга нисбатан ҳуқуқларини, мажбуриятларини ва жавобгарлигини, киритиладиган инвестициялар миқдори, уларни киритиш шартлари ва тартибини, олинган фойдаларни ўзаро тақсимлаш тартибини <span class=\"leading\"></span>белгилайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Томонлар инвестиция фаолиятини амалга оширишда қонунийлик, ошкоралик, очиқлик ҳамда инвестиция фаолиятини амалга ошириш эркинлиги тамойиларига амал қиладилар. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.2 “Инвестор” “Жамият” томонидан амалга оширилаётган </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Тарафларнинг келишувига асосан инвестиция киритиладиган соҳа</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #ff0000;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">мазкур шартноманинг 2.3. бандида кўрсатилган турдаги инвестицияларни ушбу бандда кўрсатилган муддатларда ва миқдорда киритади. “Жамият” эса инвестор томонидан киритилган инвестицияларни қабул қилиб олиб, улардан Ўзбекистон Республикасининг амалдаги қонунчилик ҳужжатлари талабларига риоя қилган ҳолда ўзи томонидан амалга оширилаётган </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Тарафларнинг келишувига асосан инвестиция киритиладиган соҳа</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> амалга оширишда фойдаланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2.3. Инвестор томонидан киритиладиган инвестицияларнинг ҳажми ва инвестицияларни киритиш муддатлари қуйидагича:</span></p>\n<p>&nbsp;</p>\n<table class=\"a3\" style=\"border: 0px solid; border-spacing: 0; \">\n<tbody><tr>\n<td style=\" width: 42.349030470914px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Т/р</span></p>\n</td>\n<td style=\" width: 166.6703601108px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Киритиладиган инвестиция номи</span></p>\n</td>\n<td style=\" width: 149.11911357341px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Киритиладиган инвестиция миқдори (минг сўмда)</span></p>\n</td>\n<td style=\" width: 139.01385041551px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестицияни киритиш муддатлари</span></p>\n</td>\n<td style=\" width: 139.08033240997px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестицияни қайтариш муддатлари</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 42.349030470914px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1</span></p>\n</td>\n<td style=\" width: 166.6703601108px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Киритиладиган инвестиция тури (номи)</span></p>\n</td>\n<td style=\" width: 149.11911357341px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Киритиладиган инвестиция миқдори (минг сўмда)</span></p>\n</td>\n<td style=\" width: 139.01385041551px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестицияни киритиш муддатлари</span></p>\n</td>\n<td style=\" width: 139.08033240997px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестицияни қайтариш муддатлари</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">3. Инвестицияларни <span class=\"leading\"></span>киритиш ва уларни қабул қилиб олиш тартиби</span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">3.1. “Инвестор” мазкур шартноманинг 2.3. бандида кўрсатилган пул маблағлари кўринишидаги инвестицияларни “Жамият” нинг ҳисоб рақамига ўтказиш ёки нақт пул кўринишида бериш тарзида киритади. Маблағлар киритилганлиги томонлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади.</span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">3.2. Бошқа турдаги моддий бойликлар ва уларга бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш тарафлар ўртасида тузиладиган топшириш-қабул қилиш далолатномасига асосан расмийлаштирилади. Далолатномада топшириладиган моддий бойликларнинг тури, русуми, асортименти, сони, ҳолати, ишлаб чиқарилган йили ва асосий параметрларига оид бошқа маълумотлар киритилади. <span class=\"leading\"></span></span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">3.3. “Инвестор” номоддий бойликлар ва уларга бўлган ҳуқуқлар, интеллектуал мулкка бўлган ҳуқуқлар кўринишидаги инвестицияларни киритиш жараёнида “Жамият”ни ўзининг ушбу мулкларга нисбатан ҳуқуқларини тасдиқловчи ҳужжатлар билан таништиради ҳамда ушбу ҳужжатлардан нусхалар беради. </span></p>\n<p>&nbsp;</p>\n<p class=\"a9\" style=\" text-align: center; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; font-weight: bold;\">4. Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойдани тақсимлаш</span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">4.1 Инвестиция лойиҳасини амалга ошириш натижасида кўрилган фойда тарафлар иштирокида ҳар чоракда ҳисобланади. Кўрилган фойданинг миқдорини аниқлаш учун “Жамият” томонидан давлат органларига топширилган молия-хўжалик фаолиятига оид ҳисоботлар асос бўлади. Кўрилган фойданинг </span><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади</span><span style=\"font-size: 14pt; color: #ff0000;\"> </span><span style=\"font-size: 14pt;\">“Инвестор”нинг, </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади</span><span style=\"font-size: 14pt;\"> эса “Жамият”нинг мулки ҳисобланади. Тарафларнинг келишувига асосан “Инвестор” фойданинг ўзига тегишли қисмини инвестиция лойиҳасида реинвестиция сифатида киритиши мумкин. <span class=\"leading\"></span></span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">4.2. “Жамият” мазкур шартноманинг 2.3. бандида белгиланган “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади</span><span style=\"font-size: 14pt; color: #ff0000;\"> </span><span style=\"font-size: 14pt;\">“Инвестор”нинг, </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади</span><span style=\"font-size: 14pt;\"> эса “Жамият”нинг мулки ҳисобланади. Фойдани тақсимлашнинг ушбу пропорцияси “Жамият” инвестицияни тўлиқ қайтаргунга қадар давом этади. </span></p>\n<p class=\"a9\" style=\" text-align: justify; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt;\">4.3. Фойданинг “Инвестор”га бериладиган қисми тарафларнинг келишувига кўра унинг банкдаги ҳисоб рақамига пул ўтказиш йўли билан ёки нақд пул кўринишида берилиши мумкин. Ҳар қандай ҳолатда ҳам пул маблағларини бериш тарафлар ўртасида тузиладиган шартномага асосан расмийлаштирилади. <span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p>&nbsp;</p>\n<p class=\"a9\" style=\" text-align: center; margin-top: 0pt; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-size: 14pt; font-weight: bold;\">5. Тарафларнинг ҳуқуқ ва мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.1. Инвестор қуйидаги мажбуриятларни ўз зиммасига олади: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">инвестиция киритиши муносабати билан ўзи қабул қилган шартномавий мажбуриятларни бажариш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">инвестицияларни ушбу шартномада белгиланган ҳажмларда ва муддатларда (тўлиқ ва ўз вақтида) киритилишини таъминлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">киритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлаш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">шартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарларнинг ўрнини қоплаш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">инвестиция киритиши муносабати билан “Жамият”нинг ўзига маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмаслик;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятига аралашмаслик;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">киритилган инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ёки даъволари вужудга келган ҳолларда бу ҳақида “Жамият”га зудлик билан хабар бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">ўзининг яшаш манзили ёки почта манзили ўзгарганда бу ҳақида “Жамият”га хабар бериш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвесторнинг мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.2. Инвестор қуйидаги ҳуқуқларга эга:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Ўзбекистон Республикасининг қонунчилигига зид бўлмаган инвестиция фаолиятини эркин амалга ошириш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Киритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Жамият”дан маълумотлар олиб бориш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Инвестиция лойиҳасини янада самаралироқ амалга ошириш юзасидан ўзининг тавсия ва таклифларини билдириб бориш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Жамият”дан инвестицияни қайтариш графигига амал қилишни талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Олинган фойдадан ўзига берилиши лозим бўлган қисм шартномада белгиланган миқдорда ва муддатда берилишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестиция киритиш жараёнида Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвесторнинг ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.3. Жамият қуйидаги мажбуриятларни ўз зиммасига олади:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Ўзбекистон Республикасининг қонунчилигига зид бўлмаган тадбиркорлик соҳасини эркин танлаш ва тадбиркорлик фаолиятини амалга ошириш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Инвестор”нинг сўровига асосан киритилган инвестициялардан мақсадли фойдаланилиши, амалга оширилаётган инвестиция лойиҳаси, олинган даромад, фойда ва харажатлар тўғрисида “Инвестор”га маълумотлар бериб бориш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Инвестицияни қайтариш графигига риоя қилган ҳолда инвестицияни қайтариш мажбуриятларини бажариб бориш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Фаолиятини олиб бориш давомида </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ўзбекистон Республикаси қонунчилигига, жумладан, меҳнатни муҳофаза қилиш, атроф муҳитни муҳофаза қилиш, табиий ресурслардан оқилона фойдаланиш, меҳнат ҳақидаги қонунларга ва хавфсизлик техникаси соҳасидаги қонунчиликка риоя қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Фаолияти давомида “Ивестор”га ва у томонидан киритилган инвестицияларга қастдан зарар етказувчи ҳаракатларни амалга оширмаслик;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестиция лойиҳаси бўйича юзага келган фавқулотда ҳолатлар, форс-мажор ҳолатлари тўғрисида “Инвестор”га зудлик билан хабар бериш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамиятнинг мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5.4. “Жамият” қуйидаги ҳуқуқларга эга:</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Инвестор”дан ўзи қабул қилган шартномавий мажбуриятларни бажаришни талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Инвестор”дан</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> <span class=\"leading\"></span>ушбу шартномада белгиланган ҳажмларда ва муддатларда инвестицияларни тўлақонли ва ўз вақтидаги киритилишини талаб қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Инвестор”дан</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> киритилаётган инвестициялар ўзига тегишли эканлигини, инвестициялар бўйича учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари йўқлигини кафолатлашни талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">шартнома шартларини бажармаганлиги ёки лозим даражада бажармаганлиги сабабли “Жамият” га етказилган зарарлар қопланишини талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Инвестор”дан инвестиция киритиши муносабати билан унга маълум бўлган тижорат сирларини учинчи шахсларга ошкор қилмасликни талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">“Жамият”нинг кадрларни ишга қабул қилиш, ишдан бўшатиш, маҳсулотларни ишлаб чиқариш, сақлаш, реализация қилиш ҳамда молия-хўжалик фаолиятини мустақил ҳолда юритиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамиятнинг ҳуқуқлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">6. Тарафларнинг жавобгарлиги</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.1. “Жамият” “Инвестор” томонидан киритилган инвестицияларни мақсадсиз сарфлаганлик, инвестицияларни қайтармаганлик (шу жумладан инвестицияларни қайтариш графигига амал қилмаганлик учун жавобгарликни ўз зиммасига олади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.2. Инвестор инвестицияларни ўз вақтида ёки лозим миқдорда киритмаганлик, учинчи шахсларнинг ҳуқуқлари ва мулкий низо (даъво)лари мавжуд бўлган мол-мулкларни (ҳуқуқларни) инвестиция сифатида киритганлик ҳамда “Жамият”нинг мазкур шартномага асосан ўзига маълум бўлган <span class=\"leading\"></span>сирларини учинчи шахсларга ошкор қилганлиги учун жавобгарликни ўз зиммасига олади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.3. Иккинчи томонга зарар етказган томон етказилган зарарни қоплаши уни </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; color: #000000;\">Ўзбекистон Республикасининг </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">“Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунида белгиланган пеня ва бошқа тўловларни тўлаш мажбуриятидан озод қилмайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6.4. Ушбу Шартномада алоҳида кўрсатилмаган бошқа ҳолларда ҳам “Томонлар” шартнома шартларини лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг амалдаги қонунчилигида белгиланган доирада жавобгар ҳисобланадилар.</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">7. Маҳфийлик</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.1. Томонлар мазкур шартноманинг амал қилиш муддати давомида олинган маълумотларнинг махфийлигини сақлаш мажбуриятини оладилар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.2. “Инвестор” хизмат кўрсатиши билан боғлиқ ҳолда “Жамият”нинг ўзига маълум бўлган тижорат сирларини ҳимоя қилиш усулини Ўзбекистон Республикасининг “Тижорат сири тўғрисида” ги Қонунидан келиб чиққан ҳолда мустақил равишда танлайди.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.3. “Жамият” тижорат сирига оид муълумотларини ҳимоя қилиш мақсадида техник воситалар ва маъмурий чоралардан фойдаланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.4. “Инвестор” мазкур шартнома амал қилиш муддати давомида <span class=\"leading\"></span>“Жамият”нинг тижорат сирига оид муълумотларини ҳимоя қилиш ишларини бирор бир сабаб билан тўхтатиб қўйишга ҳақли эмас.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7.5. Тижорат сирини ташкил этувчи маълумот деб ҳисобланмайдиган маълумотлар рўйхати Ўзбекистон Республикасининг мазкур соҳани тартибга солувчи қонунчилик ҳужжатларига асосан аниқланади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">8. Низоларни кўриб чиқиш</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.1. Мазкур шартномадан келиб чиқадиган ва у билан боғлиқ бўлган барча низолар музокаралар йўли билан ҳал қилинади. Томонлар ушбу шартномани бажаришга бевосита ёки билвосита таъсир кўрсатиши мумкин бўлган тўсиқларни бартараф этиш учун зарур бўлган барча чораларни кўришга мажбурлар.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.2. Мазкур шартномадан келиб чиқадиган низолар бўйича томонлардан бири судга даъво ариза киритишидан олдин, албатта иккинчи томонга ўз эътирозларини ёзма тарзда тақдим этиши лозим. Иккинчи томон эътирознома келиб тушган кундан бошлаб ўттиз кунлик муддатда эътирозномага жавоб бермаса ёки эътирозномада келтирилган ҳолатларни қаноатлантиришни қисман ёхуд тўлиқ рад қилса, эътирознома киритган томон судга даъво ариза киритишга ҳақли. <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8.3. Мазкур шартномадан келиб чиқадиган низолар юзасидан “Томонлар” келишувга эришолмаса, мазкур низолар иқтисодий ишлар бўйича Тошкент туманлараро суди томонидан кўриб чиқилади.</span></p>\n<p>&nbsp;</p>\n\n<p class=\"a4\" style=\" text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Шартноманинг амал қилиш муддати</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9.1. Шартнома “Томонлар” имзолаган кундан бошлаб кучга киради ҳамда </span><span class=\"structures structure-39\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартноманинг амал қилиш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> амал қилади. Агар шартноманинг амал қилиш муддати тугашига 30 (ўттиз) календарь кун қолганида, томонларнинг ҳеч бири ушбу шартномани бекор қилиш истагини ёзма равишда билдирмаса, ушбу шартнома узайтириш тартиби сақланиб қолган ҳолда ва худди шу шартларда, яна бир йил муддатга узайтирилган ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9.2. Томонлардан бири шартномани бекор қилиш тўғрисида <span class=\"leading\"></span>камида 30 (ўттиз) календарь кун олдин бошқа томонни ёзма равишда хабардор қилган ҳолда уни бажаришдан бош тортиши ва уни бекор қилиниши мумкин.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9.3. Ушбу Шартномага киритилган барча ўзгартириш ва қўшимчалар, агар улар ёзма равишда тузилган ва томонларнинг ваколатли вакиллари томонидан имзоланган бўлса, ҳақиқий ҳисобланади. Ушбу Шартноманинг барча иловалари унинг ажралмас қисми ҳисобланиб, шартнома билан бир хил юридик кучга эга. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9.4. Ушбу шартнома бўйича “Томонлар” бир-бирига юборадиган ҳужжатлар, уларни юборган томонни аниқлаш имконини берадиган тарзда юборилиши лозим. Электрон кўринишда ёки факсимил орқали юборилган ҳужжатлар, уни олган томон ушбу ҳужжатлар олинганлиги тўғрисида бошқа томонни хабардор қилгандан кейин қабул қилинган ҳисобланади ва юридик кучга эга бўлади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9.5. Мазкур шартнома бир хил юридик кучга эга бўлган икки нусҳада тузилиб, тарафларда бир нусҳадан сақланади. Шартноманинг иккала нусхаси ҳам бир хил юридик кучга эга. </span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">X. Томонларнинг банк реквизитлари ва юридик манзиллари:</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Жамият:</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 0=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Инвестор:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 1=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг номи ва ташкилий-ҳуқуқий шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 2=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг манзили (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 2=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Манзил: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг манзили (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 3=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳ.Р: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 3=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳ.Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 4=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг СТИР рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 4=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг СТИР рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 5=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">МФО: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг МФО рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 5=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">МФО: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг МФО рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 6=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">ОКЭД: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 6=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">ОКЭД: </span><span class=\"structures structure-23\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 7=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон: </span><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилотнинг телефон рақами (қўлда тўлдирилади)</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 7=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон: </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилотнинг телефон рақами (қўлда тўлдирилади)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 8=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилот раҳбарининг лавозими </span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 8=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилот раҳбарининг лавозими </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 235.67867036011px;\" 9=\"\">\n<p class=\"a5\" style=\" text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Жамият ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 169.59556786704px;\" 9=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 263.86703601108px;\" 9=\"\">\n<p style=\"text-align: justify; text-indent: 28.333333333333px;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Инвестор ташкилот раҳбарининг Ф.И.О.си</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1800",
+  "title": "Шартнома (Инвестиция киритиш тўғрисида)",
+  "retrieved": "2026-10-14",
+  "id": "1800",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой (туман, шаҳар)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Жамият ташкилотнинг номи ва ташкилий-ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқарувчиси",
+      "id": "7",
+      "label": "Жамият ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Жамият ташкилот раҳбарининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Жамият ташкилотнинг манзили (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Жамият ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Жамият ташкилотнинг СТИР рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Жамият ташкилотнинг МФО рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Жамият ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Жамият ташкилотнинг телефон рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Инвестор ташкилотнинг номи ва ташкилий-ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан директори, раиси, бошқаёрувчиси",
+      "id": "17",
+      "label": "Инвестор ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Инвестор ташкилот раҳбарининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Инвестор ташкилотнинг манзили (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Инвестор ташкилотнинг ҳисоб рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Инвестор ташкилотнинг СТИР рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Инвестор ташкилотнинг МФО рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Инвестор ташкилотнинг ОКЭД рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Инвестор ташкилотнинг телефон рақами (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Тарафларнинг келишувига асосан инвестиция киритиладиган соҳа",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Киритиладиган инвестиция тури (номи)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Киритиладиган инвестиция миқдори (минг сўмда)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Инвестицияни киритиш муддатлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Инвестицияни қайтариш муддатлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Инвестор”нинг мулки ҳисобланади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "“Жамият” “Инвестор” томонидан киритилган инвестицияни қайтариш графигига амал қилмаган тақдирда инвестицияни қайтариш муддати ўтганидан сўнг олинган фойданинг қанча фоизи “Жамият”нинг мулки ҳисобланади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Инвесторнинг мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Инвесторнинг ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Жамиятнинг мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Жамиятнинг ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Шартноманинг амал қилиш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

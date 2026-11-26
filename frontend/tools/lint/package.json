@@ -1,0 +1,17 @@
+{
+  "name": "ihujjat-frontend-lint",
+  "private": true,
+  "description": "ESLint toolchain. Alohida, chunki loyiha TypeScript 7 (native, JS API yo‘q) ishlatadi, typescript-eslint esa TypeScript 5 API talab qiladi.",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint --max-warnings=0 \"../../src/**/*.{ts,tsx}\" ../../vite.config.ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.17.0",
+    "eslint": "9.17.0",
+    "eslint-plugin-react-hooks": "5.1.0",
+    "globals": "15.14.0",
+    "typescript": "5.7.3",
+    "typescript-eslint": "8.18.2"
+  }
+}

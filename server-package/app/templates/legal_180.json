@@ -1,0 +1,747 @@
+{
+  "blocks": [
+    {
+      "bold": false,
+      "center": true,
+      "text": "Шартнома № {{4}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "(Хақдан воз кечиш ва қарзни ўтказиш хақида)",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{2}}.{{3}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{5}} номидан {{7}} келгусида «Топширувчи» деб номланувчи бир томондан, {{8}}номидан {{9}},келгусида «Қабул қилувчи» деб номланувчи иккинчи томондан ва {{10}} номидан {{11}} келгусида «Қарздор» деб номланувчи учинчи томондан Ўзбекистон Республикасинианг Фуқаролик Кодексининг 318-323 - моддалари тартибида қуйидаги мазмунда шартнома тузадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. ШАРТНОМА МАЗМУНИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. «Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор»нинг «Қабул қилувчи»дан бўлган қарзи ҳисобига воз кечади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. «Қабул қилувчи» эса «Топширувчи» дан бўлган қарзини «Қарздор» дан бўлган ҳакки ҳисобига ҳисоб-китоб килади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. «Қарздор» «Қабул қилувчи» дан бўлган қарзини «Топширувчи» нинг «Қабул қилувчи» дан бўлган ҳакки ҳисобига ҳисоб-китоб қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.4. Томонлар шартнома шартларини бажаришдан олдин, ўзаро солиштирув далолатномаларини мазкур шартномага илова қилишлари шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.5. Шартноманинг умумий суммаси {{13}} сўмни ташкил этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. «Топширувчи» нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.1. «Топширувчи» ушбу шартнома билан ўзига юклатилган мажбуриятларни ўз вақтида бажаришни ўз зиммасига олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.2. «Топширувчи» «Қабул қилувчи»га ундан бўлган ҳаққини «Қарздор» нинг фойдасига уни «Қабул қилувчи» дан бўлган қарзи ҳисобига воз кечади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.3. «Топширувчи» ушбу шартнома имзолангандан кейин, тегишли бухгалтерия ҳужжатлари ва ушбу шартномага асосан, ҳисоботларга ўзгартиришлар киритади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.4. «Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор» нинг фойдасига воз кечишини хақиқийлиги юзасидан «Қабул қилувчи» нинг олдида жавобгар бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "«Қабул қилувчи» нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.1. «Топширувчи» ўз хақидан «Қарздор» нинг фойдасига воз кечиши эвазига унинг хаққини «Қарздор» нинг қарзи ҳисобига қабул қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.2. Мазкур шартнома имзолангандан кейин тегишли бухгалтерия ҳужжатлари ва ҳисоботларга ўзгартиришлар киритади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. «Қарздор» нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.1. «Қарздор» ушбу шартнома билан ўзига юклатилган барча мажбуриятларни бажаришни кафолатлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.2. Барча юридик ҳаракатлари юзасидан «Қабул қилувчи» олдида ўзи жавобгар бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3.3. «Қарздор» хам ушбу шартнома имзолангандан кейин, ўзининг бухгалтерия ҳужжатлари ва хисоботига тегишли ўзгартиришлар киритади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Томонлар ўз мажбуриятларини лозим даражада бажармасалар ёки бажаришни кечиктириб юборсалар, Ўзбекистон Республикаси Фуқаролик Кодекси ва «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-хуқуқий базаси тўғрисида» ги Қонуннинг V-бўлими талаблари билан жавобгар бўладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Ушбу шартномани имзолашга тайёрлаш жараёнида томонлар мазкур шартноманинг 3.1.-бандида қайд килинган Қонуннинг 21-моддаси талабларига риоя қилишлари шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ФОРС-МАЖОР ҲОЛАТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Шартнома муддати давомида форс-мажор холатлари, яъни фавқулодда ходисалар (табиий офатлар, ёнғин, жамоат тартибсизликлари ва хоказо хамда хокимят қарорига биноан фаолият чекланиши) юз берган холларда томонлар шартнома бўйича ўз мажбуриятларини бажаришдан соқит қилинадилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Юзага келган форс-мажор холатлар бўйича томонлар бир-бирларини қонунда белгиланган муддатда зудлик билан хабардор қилишлари шарт.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Агар бартараф қилиб бўлмайдиган куч уч ой узлуксиз давом этса, тарафлар бир-бирини ёзма равишда огохлантириб, шартноманинг ижросини бекор қилиши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ ВА ШАРТНОМАНИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "АМАЛ ҚИЛИШ МУДДАТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1 Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлиқ пайдо бўладиган барча низолар ёхуд келишмовчиликлар тарафлар ўртасида музокара йўли билан ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Агар келишмовчиликларни музокара йўли билан ҳал қилиб бўлмаса, улар қонун ҳужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Шартнома томонлар имзолаган вақтдан эътиборан қонуний кучга киради ва томонларнинг тегишли бухгалтерия хужжатлари ҳамда ҳисоботларига ўзгартиришлар киритилгунга қадар амалда бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. ШАРТНОМАГА ҚЎШИМЧА ВА ЎЗГАРТИРИШ КИРИТИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Ушбу шартномага киритилган барча ўзгартириш ва қўшимчалар фақат тарафлар томонидан ёзма равишда тузилиб, имзо қўйилгандан кейингина юридик кучга эга бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Шартномани тарафларнинг ўзаро келишувига асосан ёки Ўзбекистон Республикаси Фуқаролик Кодексига ҳамда амалдаги қонун ҳужжатлари нормаларига биноан келтирилган зарарни тўлаган ҳолда муддатидан илгари бекор қилиш мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. ҚЎШИМЧА ШАРТЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{14}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "8. ТОМОНЛАРНИНГ МАНЗИЛИ ВА БАНК РЕКВИЗИТЛАРИ.",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">ТОПШИРУВЧИ</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-16\" style=\"\">Топширувчи ташкилот номи</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"\">Топширувчи ташкилот манзили</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-18\" style=\"\">Топширувчи ташкилот ҳисоб рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-19\" style=\"\">Топширувчи ташкилот банкнинг коди МФО</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-20\" style=\"\">Топширувчи ташкилот СТИР рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-21\" style=\"\">Топширувчи ташкилот телефон рақами</span></p>\n<p style=\"text-align: justify;\"><span style=\"color: #ff0000;\"> </span>___________________________</p>\n</td>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">ҚАБУЛ ҚИЛУВЧИ</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-23\" style=\"\">Қабул қилувчи ташкилот номи</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"\">Қабул қилувчи ташкилот манзили</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-25\" style=\"\">Қабул қилувчи ташкилот ҳисоб рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"\">Қабул қилувчи ташкилот банкнинг коди МФО</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-27\" style=\"\">Қабул қилувчи ташкилот СТИР рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-28\" style=\"\">Қабул қилувчи ташкилот телефон рақами</span></p>\n<p style=\"text-align: justify;\"> ______________________________</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ТОПШИРУВЧИ\n{{16}}\n{{17}}\n{{18}}\n{{19}}\n{{20}}\n{{21}}\n ___________________________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ҚАБУЛ ҚИЛУВЧИ\n{{23}}\n{{24}}\n{{25}}\n{{26}}\n{{27}}\n{{28}}\n ______________________________"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "«ҚАРЗДОР»",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{33}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{34}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{35}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{36}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "_____________________________",
+      "type": "paragraph"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "(йил, ой, кун киритилади)",
+      "id": "2",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "туман ёки шаҳар номи киритилади",
+      "id": "3",
+      "label": "Шартнома тузилган ҳудуд",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "5",
+      "label": "Топширувчи ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Топширувчи ташкилот рахбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Қабул қилувчи ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Қабул қилувчи ташкилот рахбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Қарздор ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Қарздор ташкилот рахбарининг Ф.И.О.",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Шартнома умумий суммаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Қўшимча шартлар",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Топширувчи ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Топширувчи ташкилот манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Топширувчи ташкилот ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Топширувчи ташкилот банкнинг коди МФО",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Топширувчи ташкилот СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Топширувчи ташкилот телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Қабул қилувчи ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Қабул қилувчи ташкилот манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Қабул қилувчи ташкилот ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Қабул қилувчи ташкилот банкнинг коди МФО",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Қабул қилувчи ташкилот СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Қабул қилувчи ташкилот телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Қабул қилувчи ашкилот рахбарининг имзоси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Қарздор ташкилот номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Қарздор ташкилот манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Қарздор ташкилот ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Қарздор ташкилот банкнинг коди МФО",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Қарздор ташкилот СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Қарздор ташкилот телефон рақами",
+      "options": []
+    }
+  ],
+  "full_text": "Шартнома № {{4}}\n(Хақдан воз кечиш ва қарзни ўтказиш хақида)\n {{2}}.{{3}}\n\n{{5}} номидан {{7}} келгусида «Топширувчи» деб номланувчи бир томондан, {{8}}номидан {{9}},келгусида «Қабул қилувчи» деб номланувчи иккинчи томондан ва {{10}} номидан {{11}} келгусида «Қарздор» деб номланувчи учинчи томондан Ўзбекистон Республикасинианг Фуқаролик Кодексининг 318-323 - моддалари тартибида қуйидаги мазмунда шартнома тузадилар.\n\n1. ШАРТНОМА МАЗМУНИ\n\n1.1. «Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор»нинг «Қабул қилувчи»дан бўлган қарзи ҳисобига воз кечади.\n1.2. «Қабул қилувчи» эса «Топширувчи» дан бўлган қарзини «Қарздор» дан бўлган ҳакки ҳисобига ҳисоб-китоб килади.\n1.3. «Қарздор» «Қабул қилувчи» дан бўлган қарзини «Топширувчи» нинг «Қабул қилувчи» дан бўлган ҳакки ҳисобига ҳисоб-китоб қилади.\n1.4. Томонлар шартнома шартларини бажаришдан олдин, ўзаро солиштирув далолатномаларини мазкур шартномага илова қилишлари шарт.\n1.5. Шартноманинг умумий суммаси {{13}} сўмни ташкил этади.\n\n2. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ\n\n2.1. «Топширувчи» нинг мажбуриятлари:\n2.1.1. «Топширувчи» ушбу шартнома билан ўзига юклатилган мажбуриятларни ўз вақтида бажаришни ўз зиммасига олади.\n2.1.2. «Топширувчи» «Қабул қилувчи»га ундан бўлган ҳаққини «Қарздор» нинг фойдасига уни «Қабул қилувчи» дан бўлган қарзи ҳисобига воз кечади.\n2.1.3. «Топширувчи» ушбу шартнома имзолангандан кейин, тегишли бухгалтерия ҳужжатлари ва ушбу шартномага асосан, ҳисоботларга ўзгартиришлар киритади.\n2.1.4. «Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор» нинг фойдасига воз кечишини хақиқийлиги юзасидан «Қабул қилувчи» нинг олдида жавобгар бўлади.\n\n«Қабул қилувчи» нинг мажбуриятлари:\n2.2.1. «Топширувчи» ўз хақидан «Қарздор» нинг фойдасига воз кечиши эвазига унинг хаққини «Қарздор» нинг қарзи ҳисобига қабул қилади.\n2.2.2. Мазкур шартнома имзолангандан кейин тегишли бухгалтерия ҳужжатлари ва ҳисоботларга ўзгартиришлар киритади.\n2.3. «Қарздор» нинг мажбуриятлари:\n2.3.1. «Қарздор» ушбу шартнома билан ўзига юклатилган барча мажбуриятларни бажаришни кафолатлайди.\n2.3.2. Барча юридик ҳаракатлари юзасидан «Қабул қилувчи» олдида ўзи жавобгар бўлади.\n2.3.3. «Қарздор» хам ушбу шартнома имзолангандан кейин, ўзининг бухгалтерия ҳужжатлари ва хисоботига тегишли ўзгартиришлар киритади.\n \n3. ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ\n\n3.1. Томонлар ўз мажбуриятларини лозим даражада бажармасалар ёки бажаришни кечиктириб юборсалар, Ўзбекистон Республикаси Фуқаролик Кодекси ва «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-хуқуқий базаси тўғрисида» ги Қонуннинг V-бўлими талаблари билан жавобгар бўладилар.\n3.2. Ушбу шартномани имзолашга тайёрлаш жараёнида томонлар мазкур шартноманинг 3.1.-бандида қайд килинган Қонуннинг 21-моддаси талабларига риоя қилишлари шарт.\n \n4. ФОРС-МАЖОР ҲОЛАТЛАРИ\n \n4.1. Шартнома муддати давомида форс-мажор холатлари, яъни фавқулодда ходисалар (табиий офатлар, ёнғин, жамоат тартибсизликлари ва хоказо хамда хокимят қарорига биноан фаолият чекланиши) юз берган холларда томонлар шартнома бўйича ўз мажбуриятларини бажаришдан соқит қилинадилар.\n4.2. Юзага келган форс-мажор холатлар бўйича томонлар бир-бирларини қонунда белгиланган муддатда зудлик билан хабардор қилишлари шарт.\n4.3. Агар бартараф қилиб бўлмайдиган куч уч ой узлуксиз давом этса, тарафлар бир-бирини ёзма равишда огохлантириб, шартноманинг ижросини бекор қилиши мумкин. \n \n5. НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ ВА ШАРТНОМАНИ\nАМАЛ ҚИЛИШ МУДДАТИ\n\n5.1 Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлиқ пайдо бўладиган барча низолар ёхуд келишмовчиликлар тарафлар ўртасида музокара йўли билан ҳал қилинади.\n5.2. Агар келишмовчиликларни музокара йўли билан ҳал қилиб бўлмаса, улар қонун ҳужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.\n5.3. Шартнома томонлар имзолаган вақтдан эътиборан қонуний кучга киради ва томонларнинг тегишли бухгалтерия хужжатлари ҳамда ҳисоботларига ўзгартиришлар киритилгунга қадар амалда бўлади.\n \n6. ШАРТНОМАГА ҚЎШИМЧА ВА ЎЗГАРТИРИШ КИРИТИШ ТАРТИБИ\n\n6.1. Ушбу шартномага киритилган барча ўзгартириш ва қўшимчалар фақат тарафлар томонидан ёзма равишда тузилиб, имзо қўйилгандан кейингина юридик кучга эга бўлади.\n6.2. Шартномани тарафларнинг ўзаро келишувига асосан ёки Ўзбекистон Республикаси Фуқаролик Кодексига ҳамда амалдаги қонун ҳужжатлари нормаларига биноан келтирилган зарарни тўлаган ҳолда муддатидан илгари бекор қилиш мумкин.\n\n7. ҚЎШИМЧА ШАРТЛАР\n\n{{14}}\n\n8. ТОМОНЛАРНИНГ МАНЗИЛИ ВА БАНК РЕКВИЗИТЛАРИ.\n\n\n\n\nТОПШИРУВЧИ\n{{16}}\n{{17}}\n{{18}}\n{{19}}\n{{20}}\n{{21}}\n ___________________________\n\n\n\nҚАБУЛ ҚИЛУВЧИ\n{{23}}\n{{24}}\n{{25}}\n{{26}}\n{{27}}\n{{28}}\n ______________________________\n\n\n\n \n \n«ҚАРЗДОР»\n{{31}}\n{{32}}\n{{33}}\n{{34}}\n{{35}}\n{{36}}\n_____________________________",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 38px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p class=\"customClass1\" style=\" text-align: center;\"><span style=\"font-size: 14pt;\">Шартнома № </span><span class=\"structures structure-4\" style=\"font-size: 14pt;\">Шартнома рақами</span></p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-style: italic;\">(Хақдан воз кечиш ва қарзни ўтказиш хақида)</span></p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-size: 12pt;\"> </span><span class=\"structures structure-2\" style=\"font-size: 12pt;\">Шартнома тузилган сана</span><span style=\"font-size: 12pt;\">.<span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-size: 12pt;\">Шартнома тузилган ҳудуд</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 33.466666666667px;\"></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 47px;\"><span class=\"structures structure-5\" style=\"font-size: 12pt;\">Топширувчи ташкилот номи</span><span style=\"font-size: 12pt;\"> номидан </span><span class=\"structures structure-7\" style=\"font-size: 12pt;\">Топширувчи ташкилот раҳбарининг Ф.И.О.</span><span style=\"font-size: 12pt;\"> келгусида «Топширувчи» деб номланувчи бир томондан, </span><span class=\"structures structure-8\" style=\"font-size: 12pt;\">Қабул қилувчи ташкилот номи</span><span style=\"font-size: 12pt;\">номидан </span><span class=\"structures structure-9\" style=\"font-size: 12pt;\">Қабул қилувчи ташкилот раҳбарининг Ф.И.О.</span><span style=\"font-size: 12pt;\">,<span class=\"leading\"></span>келгусида «Қабул қилувчи» деб номланувчи иккинчи томондан ва </span><span class=\"structures structure-10\" style=\"font-size: 12pt;\">Қарздор ташкилот номи</span><span style=\"font-size: 12pt;\"> номидан </span><span class=\"structures structure-11\" style=\"font-size: 12pt;\">Қарздор ташкилот раҳбарининг Ф.И.О.</span><span style=\"font-size: 12pt;\"> келгусида «Қарздор» деб номланувчи учинчи томондан Ўзбекистон Республикасинианг Фуқаролик Кодексининг 318-323 - моддалари тартибида қуйидаги мазмунда шартнома тузадилар.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 27px;\"></p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">1.&nbsp;ШАРТНОМА МАЗМУНИ</span></p>\n<p class=\"a3\" style=\" text-align: center;\"></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 41.6px;\"><span style=\"font-size: 12pt;\">1.1.&nbsp;«Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор»нинг «Қабул қилувчи»дан бўлган қарзи </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">ҳисобига</span><span style=\"font-size: 12pt;\"> воз кечади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 41.6px;\"><span style=\"font-size: 12pt;\">1.2.&nbsp;«Қабул қилувчи» эса «Топширувчи» дан бўлган қарзини «Қарздор» дан бўлган ҳакки ҳисобига ҳисоб-китоб килади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 41.6px;\"><span style=\"font-size: 12pt;\">1.3.&nbsp;«Қарздор» «Қабул қилувчи» дан бўлган қарзини «Топширувчи» нинг «Қабул қилувчи» дан бўлган ҳакки ҳисобига ҳисоб-китоб қилади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 41.6px;\"><span style=\"font-size: 12pt;\">1.4.&nbsp;Томонлар шартнома шартларини бажаришдан олдин, ўзаро солиштирув далолатномаларини мазкур шартномага илова қилишлари шарт.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 41.6px;\"><span style=\"font-size: 12pt;\">1.5.&nbsp;Шартноманинг умумий суммаси </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома умумий суммаси</span><span style=\"font-size: 12pt;\"> сўмни ташкил этади.</span></p>\n<p class=\"a3\" style=\" text-align: justify; text-indent: 27.4px;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">2.&nbsp;ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: justify; text-indent: 38px;\">2.1.&nbsp;«Топширувчи» нинг мажбуриятлари:</p>\n<p style=\"text-align: justify; text-indent: 38px;\">2.1.1.&nbsp;«Топширувчи» ушбу шартнома билан ўзига юклатилган мажбуриятларни ўз вақтида бажаришни ўз зиммасига олади.</p>\n<p style=\"text-align: justify; text-indent: 38px;\">2.1.2.&nbsp;«Топширувчи» «Қабул қилувчи»га ундан бўлган ҳаққини «Қарздор» нинг фойдасига уни «Қабул қилувчи» дан бўлган қарзи ҳисобига воз кечади.</p>\n<p style=\"text-align: justify; text-indent: 38px;\">2.1.3.&nbsp;«Топширувчи» ушбу шартнома имзолангандан кейин, тегишли бухгалтерия ҳужжатлари ва ушбу шартномага асосан, ҳисоботларга ўзгартиришлар киритади.</p>\n<p style=\"text-align: justify; text-indent: 38px;\">2.1.4.&nbsp;«Топширувчи» «Қабул қилувчи» дан бўлган ҳаққидан «Қарздор» нинг фойдасига воз кечишини хақиқийлиги юзасидан «Қабул қилувчи» нинг олдида жавобгар бўлади.</p>\n\n<p class=\"a8\" style=\" text-align: justify; text-indent: 42.4px;\"><span style=\"font-size: 12pt;\">«Қабул қилувчи» нинг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.2.1.&nbsp;«Топширувчи» ўз хақидан «Қарздор» нинг фойдасига воз кечиши эвазига унинг хаққини «Қарздор» нинг қарзи ҳисобига қабул қилади.</p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.2.2.&nbsp;Мазкур шартнома имзолангандан кейин тегишли бухгалтерия ҳужжатлари ва ҳисоботларга ўзгартиришлар киритади.</p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.3.&nbsp;«Қарздор» нинг мажбуриятлари:</p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.3.1.&nbsp;«Қарздор» ушбу шартнома билан ўзига юклатилган барча мажбуриятларни бажаришни кафолатлайди.</p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.3.2.&nbsp;Барча юридик ҳаракатлари юзасидан «Қабул қилувчи» олдида ўзи жавобгар бўлади.</p>\n<p style=\"text-align: justify; text-indent: 42.4px;\">2.3.3.&nbsp;«Қарздор» хам ушбу шартнома имзолангандан кейин, ўзининг бухгалтерия ҳужжатлари ва хисоботига тегишли ўзгартиришлар киритади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">3.&nbsp;ТОМОНЛАРНИНГ ЖАВОБГАРЛИГИ</span></p>\n<p style=\"text-align: center; text-indent: 32px;\"></p>\n<p style=\"text-align: justify; text-indent: 47.8px;\">3.1.&nbsp;Томонлар ўз мажбуриятларини лозим даражада бажармасалар ёки бажаришни кечиктириб юборсалар, Ўзбекистон Республикаси Фуқаролик Кодекси ва «Хўжалик юритувчи субъектлар фаолиятининг шартномавий-хуқуқий базаси тўғрисида» ги Қонуннинг V-бўлими талаблари билан жавобгар бўладилар.</p>\n<p style=\"text-align: justify; text-indent: 27.4px;\">3.2.&nbsp;Ушбу шартномани имзолашга тайёрлаш жараёнида томонлар мазкур шартноманинг 3.1.-бандида қайд килинган Қонуннинг 21-моддаси талабларига риоя қилишлари шарт.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">4.&nbsp;ФОРС-МАЖОР ҲОЛАТЛАРИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">4.1. <span class=\"leading\"></span>Шартнома муддати давомида форс-мажор холатлари, яъни фавқулодда ходисалар (табиий офатлар, ёнғин, жамоат тартибсизликлари ва хоказо хамда хокимят қарорига биноан фаолият чекланиши) юз берган холларда томонлар шартнома бўйича ўз мажбуриятларини бажаришдан соқит қилинадилар.</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">4.2. Юзага келган форс-мажор холатлар бўйича томонлар бир-бирларини қонунда белгиланган муддатда зудлик билан хабардор қилишлари шарт.</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">4.3. Агар бартараф қилиб бўлмайдиган куч уч ой узлуксиз давом этса, тарафлар бир-бирини ёзма равишда огохлантириб, шартноманинг ижросини бекор қилиши мумкин. </p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; text-indent: 32px;\"><span style=\"font-weight: bold;\">5.&nbsp;НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ ВА ШАРТНОМАНИ</span></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">АМАЛ ҚИЛИШ МУДДАТИ</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">5.1 Тарафлар ўртасида ушбу шартнома бўйича ёки у билан боғлиқ пайдо бўладиган барча низолар ёхуд келишмовчиликлар тарафлар ўртасида музокара йўли билан ҳал қилинади.</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">5.2. Агар келишмовчиликларни музокара йўли билан ҳал қилиб бўлмаса, улар қонун ҳужжатларида белгиланган тартибда иқтисодий суди орқали хал қилинади.</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">5.3. Шартнома томонлар имзолаган вақтдан эътиборан қонуний кучга киради ва томонларнинг тегишли бухгалтерия хужжатлари ҳамда ҳисоботларига ўзгартиришлар киритилгунга қадар амалда бўлади.</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">6.</span>&nbsp;<span style=\"font-weight: bold;\">ШАРТНОМАГА ҚЎШИМЧА ВА ЎЗГАРТИРИШ КИРИТИШ</span> <span style=\"font-weight: bold;\">ТАРТИБИ</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">6.1.&nbsp;Ушбу шартномага киритилган барча ўзгартириш ва қўшимчалар фақат тарафлар томонидан ёзма равишда тузилиб, имзо қўйилгандан кейингина юридик кучга эга бўлади.</p>\n<p style=\"text-align: justify; text-indent: 48.4px;\">6.2.&nbsp;Шартномани тарафларнинг ўзаро келишувига асосан ёки Ўзбекистон Республикаси Фуқаролик Кодексига ҳамда амалдаги қонун ҳужжатлари нормаларига биноан келтирилган зарарни тўлаган ҳолда муддатидан илгари бекор қилиш мумкин.</p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">7.&nbsp;ҚЎШИМЧА ШАРТЛАР</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-indent: 26.6px;\"><span class=\"structures structure-14\" style=\"\">Қўшимча шартлар</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">8. ТОМОНЛАРНИНГ МАНЗИЛИ ВА БАНК</span> <span style=\"font-weight: bold;\">РЕКВИЗИТЛАРИ.</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">ТОПШИРУВЧИ</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-16\" style=\"\">Топширувчи ташкилот номи</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"\">Топширувчи ташкилот манзили</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-18\" style=\"\">Топширувчи ташкилот ҳисоб рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-19\" style=\"\">Топширувчи ташкилот банкнинг коди МФО</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-20\" style=\"\">Топширувчи ташкилот СТИР рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-21\" style=\"\">Топширувчи ташкилот телефон рақами</span></p>\n<p style=\"text-align: justify;\"><span style=\"color: #ff0000;\"> </span>___________________________</p>\n</td>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-weight: bold;\">ҚАБУЛ ҚИЛУВЧИ</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-23\" style=\"\">Қабул қилувчи ташкилот номи</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-24\" style=\"\">Қабул қилувчи ташкилот манзили</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-25\" style=\"\">Қабул қилувчи ташкилот ҳисоб рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-26\" style=\"\">Қабул қилувчи ташкилот банкнинг коди МФО</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-27\" style=\"\">Қабул қилувчи ташкилот СТИР рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-28\" style=\"\">Қабул қилувчи ташкилот телефон рақами</span></p>\n<p style=\"text-align: justify;\"> ______________________________</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; text-indent: 104px;\"><span style=\"font-weight: bold;\">«ҚАРЗДОР»</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-31\" style=\"\">Қарздор ташкилот номи</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-32\" style=\"\">Қарздор ташкилот манзили</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-33\" style=\"\">Қарздор ташкилот ҳисоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-34\" style=\"\">Қарздор ташкилот банкнинг коди МФО</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-35\" style=\"\">Қарздор ташкилот СТИР рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-36\" style=\"\">Қарздор ташкилот телефон рақами</span></p>\n<p style=\"text-align: center;\">_____________________________</p>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/180",
+  "title": "Хақдан воз кечиш ва қарзни ўтказиш хақида шартнома",
+  "retrieved": "2026-10-14",
+  "id": "180",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(йил, ой, кун киритилади)",
+      "id": "2",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "туман ёки шаҳар номи киритилади",
+      "id": "3",
+      "label": "Шартнома тузилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "5",
+      "label": "Топширувчи ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Топширувчи ташкилот рахбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Қабул қилувчи ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Қабул қилувчи ташкилот рахбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Қарздор ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Қарздор ташкилот рахбарининг Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Шартнома умумий суммаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Қўшимча шартлар",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Топширувчи ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Топширувчи ташкилот манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Топширувчи ташкилот ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Топширувчи ташкилот банкнинг коди МФО",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Топширувчи ташкилот СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Топширувчи ташкилот телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Қабул қилувчи ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Қабул қилувчи ташкилот манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Қабул қилувчи ташкилот ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Қабул қилувчи ташкилот банкнинг коди МФО",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Қабул қилувчи ташкилот СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Қабул қилувчи ташкилот телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Қабул қилувчи ашкилот рахбарининг имзоси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Қарздор ташкилот номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Қарздор ташкилот манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Қарздор ташкилот ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Қарздор ташкилот банкнинг коди МФО",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Қарздор ташкилот СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Қарздор ташкилот телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

@@ -1,0 +1,910 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "Бинолар ва иншоотлар ижараси",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "№{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ўзбекистон Республикасининг Фуқаролик Кодекси, “Ижара тўғрисидаги”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунларига мувофиқ, келгусида “Ижарага берувчи” деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}} бир томондан ва келгусида “Ижарага олувчи” деб аталувчи юридик шахс {{15}} {{16}} {{17}} иккинчи томондан, қуйидагилар ҳақида шартнома туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "Шартноманинг предмети",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. “Ижарага берувчи” мазкур ижара шатномасига асосан “Ижарага олувчи”га {{24}} манзилида жойлашган {{25}} кв.мдан иборат бўлган {{26}} ни (кейинги ўринларда “Ижара объекти” деб аталувчи) ҳамда “Ижара объекти” дан фойдаланиш учун зарур бўлган, унга туташ бўлган {{27}} кв.м ҳудудни {{28}} йилдан {{29}} йилгача бўлган муддатга вақтинча эгалик қилиш ва фойдаланиш учун ижарага беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. “Ижарага олувчи” эса Ижара объекти ва ҳудуддан {{30}} мақсадида фойдаланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.3. ”Ижарага берувчи” ижарага берилаётган объектни шартнома имзоланганидан сўнг {{31}} кун ичида қабул қилиш-топшириш далолатномаси орқали “Ижарага олувчи”га топширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. Ижара ҳақининг миқдори ва тўлов муддатлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Томонларнинг келишувига асосан бир ойлик ижара ҳақи {{32}} сўм этиб белгиланган.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Ижара учун тўловлар ҳар ойнинг {{33}} санасигача {{34}} йўли билан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Ижара ҳақи ставкасига “Ижара объекти” дан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар {{35}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6. Заруратга асосан “Ижара объекти”ни таъмирлаш {{36}} ҳисобидан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. Тарафларнинг ҳуқуқ ва мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Ижарага берувчи” нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.1. “Ижара объекти” ва унга туташ майдонларнинг “Ижарага олувчи” томонидан мақсадга мувофиқ фойдаланилаётганини, уни озода сақланиши, ёнғинга қарши ва санитария қоидаларига амал қилинишини кўздан кечириб бориш, заруратга асосан далолатнома ёки бошқа ҳужжатлар тузиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.2. Ижара ҳақини тегишли муддатларда тўланишини талаб қилиш, “Ижарага олувчи” билан биргаликда ҳисоб китобларни солиштириш далолатномаларини тузиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1.3. Шартнома шартларини ўзаро ёки суд орқали тузиш, ўзгартириш ва бекор қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{37}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Ижарага берувчи”нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.1. “Ижара объекти” низосиз эканлиги ва ўзига тегишли эканлигини тегишли ҳужжатлар билан асослаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2.2. Ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида {{38}} кун олдин “Ижарага олувчи”га маълум қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{39}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Ижарага олувчи” нинг ҳуқуқлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.1. Ижара объектидан ушбу шартномада белгиланган муддатда ва тегишли мақсадга мувофиқ фойдаланиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3.2. Шартномани бажариш, ўзгартириш ва бекор қилиш билан боғлиқ бўлган маълумотномалар ва бошқа хужжатларни талаб қилиш ва олиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{40}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Ижарага олувчи” нинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.1. Ижара объектидан мақсадга мувофиқ фойдаланиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.2. Бинодан, асбоб ускуналар ва инвентардан тегишли равишда фойдаланиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.3. Бино ва унинг худудини озода сақлаши, барча санитар, ёнғинга қарши ва электр энергиядан фойдаланиш қоидаларига амал қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.4. Ижара объектини хавфсизлигини таъминлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.5. Ижара шартномаси муддати тугагач, “Ижара объекти”ни, инвентарларни, асбоб ускуналари ва бошқа мулкларни “Ижарага берувчи”га тўлиқ равишда топшириш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4.6. “Ижарага берувчи” нинг ёзма розилигисиз ижара объекти билан боғлиқ ҳуқуқ ва мажбуриятларни учинчи шахсларга бермаслик, шунингдек “Ижара объекти”ни субижарага бермаслик.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{41}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. Мажбуриятларни бажармаганлик учун жавобгарлик",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Тарафлар учун ушбу шартномада белгиланмаган жавобгарлик масаласи Ўзбекистон Республикаси “Фуқаролик кодекси” ва “Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонуни билан тартибга солинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. Шартномани ўзгартириш ва бекор қилиш асослари.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Ушбу шартнома тарафларнинг келишувига мувофиқ, ўзгартирилиши ёки бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Шартнома қуйидаги ҳолларда суд тартибида бир томонлама ўзгартирилади ёки бекор қилинади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "-Эгалланган майдонлардан шартноманинг 1.2. ва 2.2 бандида кўрсатилган мавқсадларга номуофиқ равишда фойдаланиш ҳоллари аниқланганда;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "-Бино ва хоналарни ёнғинга қарши ва санитария қоидаларига зид равишда фойдаланилаётганлиги ҳамда хавфсизликни таъминлаш чоралари кўрилмаганлиги аниқланса ва бу ҳолатлар тегишли хизматлар томонидан тузилган далолатнома билан тасдиқланганда ёҳуд Қонунда кўрсатилган бошқа ҳолларда.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Суд қарори асосида.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. Шартномани кучга кириши ва низоларни ҳал қилиш тартиби.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Мазкур шартнома 1.1. бандида белгиланган муддат давомида юридик кучга эга бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Мазкур шартнома {{42}} нусхадан иборат бўлиб, уларнинг ҳар бири бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.3. Ушбу шартнома бўйича келиб чиққан низолар тарафларнинг келишувига мувофиқ ёки суд тартибида ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. Томонларнинг манзиллари ва банк реквизитлари:",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td colspan=\"2\" style=\" width: 689.68421052632px;\" 0=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">&nbsp;ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 349.49584487535px;\" 1=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага олувчи:</span></p>\n</td>\n<td style=\" width: 340.18836565097px;\" 1=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага берувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 349.49584487535px;\" 2=\"\">\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг манзили</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг ҳисоб рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг СТИР рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг МФО рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг ОКЭД рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> (Имзо)</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\" width: 340.18836565097px;\" 2=\"\">\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг манзили</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг ҳисоб рақами</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг СТИР рақами</span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг МФО рақами</span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг ОКЭД рақами </span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> (Имзо)</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ижарага олувчи:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ижарага берувчи:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{15}}\n{{18}}\n{{19}}\n{{20}}\n{{21}} {{22}}\n{{17}} (Имзо)\n\n\nМуҳр"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}\n{{9}}\n{{10}}\n{{11}}{{12}}{{13}}\n{{8}} (Имзо)\n\n\nМуҳр"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ижара майдони {{43}} шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди.",
+      "type": "paragraph"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Ижарага берувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Ижарага берувчи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Ижарага берувчи ташкилотнинг раҳбари Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Ижарага берувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Ижарага берувчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага берувчи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Ижарага берувчи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Ижарага олувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Ижарага олувчи ташкилот раҳбарининг лавозими",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Ижарага олувчи ташкилотнинг раҳбари Ф.И.О",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Ижарага олувчи ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Ижарага олувчи ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Ижарага олувчи ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Ижарага олувчи ташкилотнинг МФО рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Ижарага олувчи ташкилотнинг ОКЭД рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу бандга кўчмас мулк жойлашган туман (шаҳар), маҳалла, кўча номи, уй рақами",
+      "id": "24",
+      "label": "Ижарага берилаётган бино-иншоот (кейинги ўринларда “Ижара объекти”) жойлашган манзил",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Ижарага берилаётган “Ижара объекти”нинг ҳажми (кв.м)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу бандда нима ижарага берилаётганлиги ёзилади. Масалан бино ёки иншоот",
+      "id": "26",
+      "label": "Ижарага берилаётган обьект номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Ижарага берилаётган “Ижара объекти”дан фойдаланиш учун зарур бўлган, унга туташ бўлган ер майдонининг ҳажми (кв.м)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Ижара муносабати (ижарага бериш) бошланадиган муддат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Ижара муносабати (ижарага бериш) тугайдидиган муддат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан ишлаб чиқариш цехи, омборхона ёки бошқа мақсад",
+      "id": "30",
+      "label": "Ижарага олинган “Ижара объекти”дан фойдаланиш мақсади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Шартнома имзоланганидан сўнг “Ижара объекти” неча кун ичида “Ижара олувчи”га топширилади",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Бир ойлик ижара тўлови миқдори (қўлда тўлдирилади)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Ижара тўловини амалга ошириш (тўлаш) муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Ижара ҳақини тўлаш усули (нақт пулда, пул кўчириш йўли билан ва ҳоказо)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу саволга “киради” ёки “кирмайди” жавобларидан бири берилиши лозим.",
+      "id": "35",
+      "label": "Ижара ҳақи ставкасига бинодан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар кириш ёки кирмаслиги",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Ушбу саволга “ижарага берувчи” ёки “ижарага олувчи” жавобларидан бири берилиши лозим.",
+      "id": "36",
+      "label": "Заруратга асосан “Ижара объекти” ни таъмирлаш кимнинг ҳисобидан амалга оширилади?",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "37",
+      "label": "Ижарага берувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "“Ижарага берувчи” ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида неча кун олдин “Ижарага олувчи”ни огоҳлантиради",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Ижарага берувчининг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Ижарага олувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Ижарага олувчининг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "42",
+      "label": "Шартнома неча нусхада тузилганлиги",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "43",
+      "label": "Ижара майдони қайси шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди?",
+      "options": []
+    }
+  ],
+  "full_text": "Бинолар ва иншоотлар ижараси\nШАРТНОМАСИ\n\n\n\n\n{{3}} \n\n\n№{{2}}\n\n\n{{4}}\n\n\n\n\nЎзбекистон Республикасининг Фуқаролик Кодекси, “Ижара тўғрисидаги”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунларига мувофиқ, келгусида “Ижарага берувчи” деб аталувчи юридик шахс {{6}}нинг {{7}} {{8}} бир томондан ва келгусида “Ижарага олувчи” деб аталувчи юридик шахс {{15}} {{16}} {{17}} иккинчи томондан, қуйидагилар ҳақида шартнома туздилар:\n\n\nШартноманинг предмети\n\n1.1. “Ижарага берувчи” мазкур ижара шатномасига асосан “Ижарага олувчи”га {{24}} манзилида жойлашган {{25}} кв.мдан иборат бўлган {{26}} ни (кейинги ўринларда “Ижара объекти” деб аталувчи) ҳамда “Ижара объекти” дан фойдаланиш учун зарур бўлган, унга туташ бўлган {{27}} кв.м ҳудудни {{28}} йилдан {{29}} йилгача бўлган муддатга вақтинча эгалик қилиш ва фойдаланиш учун ижарага беради.\n1.2. “Ижарага олувчи” эса Ижара объекти ва ҳудуддан {{30}} мақсадида фойдаланади. \n1.3. ”Ижарага берувчи” ижарага берилаётган объектни шартнома имзоланганидан сўнг {{31}} кун ичида қабул қилиш-топшириш далолатномаси орқали “Ижарага олувчи”га топширади.\n\n2. Ижара ҳақининг миқдори ва тўлов муддатлари\n\n2.1. Томонларнинг келишувига асосан бир ойлик ижара ҳақи {{32}} сўм этиб белгиланган. \n2.2. Ижара учун тўловлар ҳар ойнинг {{33}} санасигача {{34}} йўли билан амалга оширилади. \n2.3. Ижара ҳақи ставкасига “Ижара объекти” дан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар {{35}}\n2.6. Заруратга асосан “Ижара объекти”ни таъмирлаш {{36}} ҳисобидан амалга оширилади.\n\n3. Тарафларнинг ҳуқуқ ва мажбуриятлари\n\n“Ижарага берувчи” нинг ҳуқуқлари:\n3.1.1. “Ижара объекти” ва унга туташ майдонларнинг “Ижарага олувчи” томонидан мақсадга мувофиқ фойдаланилаётганини, уни озода сақланиши, ёнғинга қарши ва санитария қоидаларига амал қилинишини кўздан кечириб бориш, заруратга асосан далолатнома ёки бошқа ҳужжатлар тузиш;\n3.1.2. Ижара ҳақини тегишли муддатларда тўланишини талаб қилиш, “Ижарага олувчи” билан биргаликда ҳисоб китобларни солиштириш далолатномаларини тузиш. \n3.1.3. Шартнома шартларини ўзаро ёки суд орқали тузиш, ўзгартириш ва бекор қилиш.\n{{37}}\n“Ижарага берувчи”нинг мажбуриятлари:\n3.2.1. “Ижара объекти” низосиз эканлиги ва ўзига тегишли эканлигини тегишли ҳужжатлар билан асослаш; \n3.2.2. Ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида {{38}} кун олдин “Ижарага олувчи”га маълум қилиш.\n{{39}}\n“Ижарага олувчи” нинг ҳуқуқлари:\n3.3.1. Ижара объектидан ушбу шартномада белгиланган муддатда ва тегишли мақсадга мувофиқ фойдаланиш;\n3.3.2. Шартномани бажариш, ўзгартириш ва бекор қилиш билан боғлиқ бўлган маълумотномалар ва бошқа хужжатларни талаб қилиш ва олиш.\n{{40}}\n\n“Ижарага олувчи” нинг мажбуриятлари:\n3.4.1. Ижара объектидан мақсадга мувофиқ фойдаланиш;\n3.4.2. Бинодан, асбоб ускуналар ва инвентардан тегишли равишда фойдаланиш;\n3.4.3. Бино ва унинг худудини озода сақлаши, барча санитар, ёнғинга қарши ва электр энергиядан фойдаланиш қоидаларига амал қилиш;\n3.4.4. Ижара объектини хавфсизлигини таъминлаш. \n3.4.5. Ижара шартномаси муддати тугагач, “Ижара объекти”ни, инвентарларни, асбоб ускуналари ва бошқа мулкларни “Ижарага берувчи”га тўлиқ равишда топшириш.\n3.4.6. “Ижарага берувчи” нинг ёзма розилигисиз ижара объекти билан боғлиқ ҳуқуқ ва мажбуриятларни учинчи шахсларга бермаслик, шунингдек “Ижара объекти”ни субижарага бермаслик.\n{{41}}\n\n4. Мажбуриятларни бажармаганлик учун жавобгарлик\n\n4.1. Тарафлар учун ушбу шартномада белгиланмаган жавобгарлик масаласи Ўзбекистон Республикаси “Фуқаролик кодекси” ва “Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонуни билан тартибга солинади.\n\n5. Шартномани ўзгартириш ва бекор қилиш асослари.\n\n5.1. Ушбу шартнома тарафларнинг келишувига мувофиқ, ўзгартирилиши ёки бекор қилиниши мумкин.\n5.2. Шартнома қуйидаги ҳолларда суд тартибида бир томонлама ўзгартирилади ёки бекор қилинади:\n-Эгалланган майдонлардан шартноманинг 1.2. ва 2.2 бандида кўрсатилган мавқсадларга номуофиқ равишда фойдаланиш ҳоллари аниқланганда; \n-Бино ва хоналарни ёнғинга қарши ва санитария қоидаларига зид равишда фойдаланилаётганлиги ҳамда хавфсизликни таъминлаш чоралари кўрилмаганлиги аниқланса ва бу ҳолатлар тегишли хизматлар томонидан тузилган далолатнома билан тасдиқланганда ёҳуд Қонунда кўрсатилган бошқа ҳолларда.\n5.3. Суд қарори асосида. \n\n6. Шартномани кучга кириши ва низоларни ҳал қилиш тартиби.\n\n6.1. Мазкур шартнома 1.1. бандида белгиланган муддат давомида юридик кучга эга бўлади.\n6.2. Мазкур шартнома {{42}} нусхадан иборат бўлиб, уларнинг ҳар бири бир хил юридик кучга эга.\n6.3. Ушбу шартнома бўйича келиб чиққан низолар тарафларнинг келишувига мувофиқ ёки суд тартибида ҳал қилинади.\n\n7. Томонларнинг манзиллари ва банк реквизитлари:\n\n\n\n\n\n ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:\n\n\n\n\nИжарага олувчи:\n\n\nИжарага берувчи:\n\n\n\n\n\n {{15}}\n{{18}}\n{{19}}\n{{20}}\n{{21}} {{22}}\n{{17}} (Имзо)\n\n\nМуҳр\n\n\n\n{{6}}\n{{9}}\n{{10}}\n{{11}}{{12}}{{13}}\n{{8}} (Имзо)\n\n\nМуҳр\n\n\n\n\n\nИжара майдони {{43}} шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди.",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Бинолар ва иншоотлар ижараси</span></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМАСИ</span></p>\n<p style=\"text-align: center;\"></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган вақт</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">№<span class=\"leading\"></span></span><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами</span></p>\n</td>\n<td style=\"border: 0; width: 212.07756232687px;\" 0=\"\">\n<p style=\"text-align: center;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-indent: 48px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ўзбекистон Республикасининг Фуқаролик Кодекси, “Ижара тўғрисидаги”ги ҳамда “Хўжалик юритувчи субъектлар фаолиятининг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонунларига мувофиқ, келгусида “Ижарага берувчи” деб аталувчи юридик шахс </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">нинг </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва келгусида “Ижарага олувчи” деб аталувчи юридик шахс </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилот раҳбарининг лавозими</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> иккинчи томондан, қуйидагилар ҳақида шартнома туздилар:</span></p>\n<p></p>\n\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Шартноманинг предмети</span></p>\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. “Ижарага берувчи” мазкур ижара шатномасига асосан “Ижарага олувчи”га </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган бино-иншоот (кейинги ўринларда “Ижара объекти”) жойлашган манзил </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> манзилида жойлашган </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган “Ижара объекти”нинг ҳажми (кв.м)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кв.мдан иборат бўлган </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган обьект номи </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ни (кейинги ўринларда “Ижара объекти” деб аталувчи) ҳамда “Ижара объекти” дан фойдаланиш учун зарур бўлган, унга туташ бўлган </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берилаётган “Ижара объекти”дан фойдаланиш учун зарур бўлган, унга туташ бўлган ер майдонининг ҳажми (кв.м)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кв.м ҳудудни </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара муносабати (ижарага бериш) бошланадиган муддат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йилдан </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара муносабати (ижарага бериш) тугайдидиган муддат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йилгача бўлган муддатга вақтинча эгалик қилиш ва фойдаланиш учун ижарага беради.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.2. “Ижарага олувчи” эса Ижара объекти ва ҳудуддан </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олинган “Ижара объекти”дан фойдаланиш мақсади</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> мақсадида фойдаланади. </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.3. ”Ижарага берувчи” ижарага берилаётган объектни шартнома имзоланганидан сўнг </span><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома имзоланганидан сўнг “Ижара объекти” неча кун ичида “Ижара олувчи”га топширилади</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кун ичида қабул қилиш-топшириш далолатномаси орқали “Ижарага олувчи”га топширади.</span></p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2. Ижара ҳақининг миқдори ва тўлов муддатлари</span></p>\n<p style=\"text-align: center;\"></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Томонларнинг келишувига асосан бир ойлик ижара ҳақи </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бир ойлик ижара тўлови миқдори (қўлда тўлдирилади)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўм этиб белгиланган. </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. Ижара учун тўловлар ҳар ойнинг </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара тўловини амалга ошириш (тўлаш) муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> санасигача </span><span class=\"structures structure-34\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара ҳақини тўлаш усули (нақт пулда, пул кўчириш йўли билан ва ҳоказо)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> йўли билан амалга оширилади. </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.3. Ижара ҳақи ставкасига “Ижара объекти” дан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар </span><span class=\"structures structure-35\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара ҳақи ставкасига бинодан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар кириш ёки кирмаслиги</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.6. Заруратга асосан “Ижара объекти”ни таъмирлаш </span><span class=\"structures structure-36\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Заруратга асосан “Ижара объекти” ни таъмирлаш кимнинг ҳисобидан амалга оширилади?</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> ҳисобидан амалга оширилади.</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">3. Тарафларнинг ҳуқуқ ва мажбуриятлари</span></p>\n<p style=\"text-align: center;\"></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">“</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага берувчи” нинг ҳуқуқлари:</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.1. “Ижара объекти” ва унга туташ майдонларнинг “Ижарага олувчи” томонидан мақсадга мувофиқ фойдаланилаётганини, уни озода сақланиши, ёнғинга қарши ва санитария қоидаларига амал қилинишини кўздан кечириб бориш, заруратга асосан далолатнома ёки бошқа ҳужжатлар тузиш;</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.2. Ижара ҳақини тегишли муддатларда тўланишини талаб қилиш, “Ижарага олувчи” билан биргаликда ҳисоб китобларни солиштириш далолатномаларини тузиш. </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1.3. Шартнома шартларини ўзаро ёки суд орқали тузиш, ўзгартириш ва бекор қилиш.</span></p>\n<p><span class=\"structures structure-37\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">“</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага берувчи”нинг мажбуриятлари:</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.1. “Ижара объекти” низосиз эканлиги ва ўзига тегишли эканлигини тегишли ҳужжатлар билан асослаш; </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2.2. Ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида </span><span class=\"structures structure-38\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">“Ижарага берувчи” ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида неча кун олдин “Ижарага олувчи”ни огоҳлантиради</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кун олдин “Ижарага олувчи”га маълум қилиш.</span></p>\n<p><span class=\"structures structure-39\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчининг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">“</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага олувчи” нинг ҳуқуқлари:</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.1. Ижара объектидан ушбу шартномада белгиланган муддатда ва тегишли мақсадга мувофиқ фойдаланиш;</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3.2. Шартномани бажариш, ўзгартириш ва бекор қилиш билан боғлиқ бўлган маълумотномалар ва бошқа хужжатларни талаб қилиш ва олиш.</span></p>\n<p><span class=\"structures structure-40\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари</span></p>\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">“</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага олувчи” нинг мажбуриятлари:</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.1. Ижара объектидан мақсадга мувофиқ фойдаланиш;</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.2. Бинодан, асбоб ускуналар ва инвентардан тегишли равишда фойдаланиш;</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.3. Бино ва унинг худудини озода сақлаши, барча санитар, ёнғинга қарши ва электр энергиядан фойдаланиш қоидаларига амал қилиш;</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.4. Ижара объектини хавфсизлигини таъминлаш. </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.5. Ижара шартномаси муддати тугагач, “Ижара объекти”ни, инвентарларни, асбоб ускуналари ва бошқа мулкларни “Ижарага берувчи”га тўлиқ равишда топшириш.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.4.6. “Ижарага берувчи” нинг ёзма розилигисиз ижара объекти билан боғлиқ ҳуқуқ ва мажбуриятларни учинчи шахсларга бермаслик, шунингдек “Ижара объекти”ни субижарага бермаслик.</span></p>\n<p><span class=\"structures structure-41\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчининг шартномада кўрсатилганидан бошқа мажбуриятлари</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">4. Мажбуриятларни бажармаганлик учун жавобгарлик</span></p>\n<p style=\"text-align: center;\"></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. Тарафлар учун ушбу шартномада белгиланмаган жавобгарлик масаласи Ўзбекистон Республикаси “Фуқаролик кодекси” ва “Хўжалик юритувчи субъктларнинг шартномавий-ҳуқуқий базаси тўғрисида”ги Қонуни билан тартибга солинади.</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">5. Шартномани ўзгартириш ва бекор қилиш асослари.</span></p>\n<p style=\"text-align: center;\"></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Ушбу шартнома тарафларнинг келишувига мувофиқ, ўзгартирилиши ёки бекор қилиниши мумкин.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. Шартнома қуйидаги ҳолларда суд тартибида бир томонлама ўзгартирилади ёки бекор қилинади:</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-<span class=\"leading\"></span>Эгалланган майдонлардан шартноманинг 1.2. ва 2.2 бандида кўрсатилган мавқсадларга номуофиқ равишда фойдаланиш ҳоллари аниқланганда; </span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-<span class=\"leading\"></span>Бино ва хоналарни ёнғинга қарши ва санитария қоидаларига зид равишда фойдаланилаётганлиги ҳамда хавфсизликни таъминлаш чоралари кўрилмаганлиги аниқланса ва бу ҳолатлар тегишли хизматлар томонидан тузилган далолатнома билан тасдиқланганда ёҳуд Қонунда кўрсатилган бошқа ҳолларда.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.3. Суд қарори асосида. </span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">6. Шартномани кучга кириши ва низоларни ҳал қилиш тартиби.</span></p>\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.1. Мазкур шартнома 1.1. бандида белгиланган муддат давомида юридик кучга эга бўлади.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.2. Мазкур шартнома </span><span class=\"structures structure-42\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома неча нусхада тузилганлиги </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> нусхадан иборат бўлиб, уларнинг ҳар бири бир хил юридик кучга эга.</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">6.3. Ушбу шартнома бўйича келиб чиққан низолар тарафларнинг келишувига мувофиқ ёки суд тартибида ҳал қилинади.</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">7. Томонларнинг манзиллари ва банк реквизитлари:</span></p>\n<p></p>\n<p></p>\n<table>\n<tbody><tr>\n<td colspan=\"2\" style=\" width: 689.68421052632px;\" 0=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">&nbsp;ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 349.49584487535px;\" 1=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага олувчи:</span></p>\n</td>\n<td style=\" width: 340.18836565097px;\" 1=\"\">\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ижарага берувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\" width: 349.49584487535px;\" 2=\"\">\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг манзили</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг ҳисоб рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг СТИР рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг МФО рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг ОКЭД рақами</span></p>\n<p class=\"a5\" style=\" text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага олувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> (Имзо)</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n</td>\n<td style=\" width: 340.18836565097px;\" 2=\"\">\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг манзили</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг ҳисоб рақами</span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг СТИР рақами</span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг МФО рақами</span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг ОКЭД рақами </span></p>\n<p class=\"a5\" style=\" text-align: center;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижарага берувчи ташкилотнинг раҳбари Ф.И.О</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\"> (Имзо)</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n<p class=\"a5\" style=\" text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold; font-style: italic;\">Муҳр</span></p>\n<p class=\"a5\" style=\" text-align: center;\"></p>\n</td>\n</tr>\n</tbody></table>\n<p></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара майдони </span><span class=\"structures structure-43\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ижара майдони қайси шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди? </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди. </span></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1049",
+  "title": "Бинолар ва иншоотларни ижарага бериш шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1049",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Ижарага берувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Ижарага берувчи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Ижарага берувчи ташкилотнинг раҳбари Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Ижарага берувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Ижарага берувчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага берувчи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Ижарага берувчи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Ижарага олувчи ташкилотнинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Ижарага олувчи ташкилот раҳбарининг лавозими",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Ижарага олувчи ташкилотнинг раҳбари Ф.И.О",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Ижарага олувчи ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Ижарага олувчи ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Ижарага олувчи ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Ижарага олувчи ташкилотнинг МФО рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Ижарага олувчи ташкилотнинг ОКЭД рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу бандга кўчмас мулк жойлашган туман (шаҳар), маҳалла, кўча номи, уй рақами",
+      "id": "24",
+      "label": "Ижарага берилаётган бино-иншоот (кейинги ўринларда “Ижара объекти”) жойлашган манзил",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Ижарага берилаётган “Ижара объекти”нинг ҳажми (кв.м)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу бандда нима ижарага берилаётганлиги ёзилади. Масалан бино ёки иншоот",
+      "id": "26",
+      "label": "Ижарага берилаётган обьект номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Ижарага берилаётган “Ижара объекти”дан фойдаланиш учун зарур бўлган, унга туташ бўлган ер майдонининг ҳажми (кв.м)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Ижара муносабати (ижарага бериш) бошланадиган муддат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Ижара муносабати (ижарага бериш) тугайдидиган муддат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан ишлаб чиқариш цехи, омборхона ёки бошқа мақсад",
+      "id": "30",
+      "label": "Ижарага олинган “Ижара объекти”дан фойдаланиш мақсади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Шартнома имзоланганидан сўнг “Ижара объекти” неча кун ичида “Ижара олувчи”га топширилади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Бир ойлик ижара тўлови миқдори (қўлда тўлдирилади)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Ижара тўловини амалга ошириш (тўлаш) муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Ижара ҳақини тўлаш усули (нақт пулда, пул кўчириш йўли билан ва ҳоказо)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу саволга “киради” ёки “кирмайди” жавобларидан бири берилиши лозим.",
+      "id": "35",
+      "label": "Ижара ҳақи ставкасига бинодан фойдаланиш (эксплуатация) харажатлари, коммунал хизматлар ҳақи, ер солиғи ва бошқа тўловлар кириш ёки кирмаслиги",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Ушбу саволга “ижарага берувчи” ёки “ижарага олувчи” жавобларидан бири берилиши лозим.",
+      "id": "36",
+      "label": "Заруратга асосан “Ижара объекти” ни таъмирлаш кимнинг ҳисобидан амалга оширилади?",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "37",
+      "label": "Ижарага берувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "“Ижарага берувчи” ижара объектини сотиши ёки бошқача тарзда бегоналаштириши тўғрисида неча кун олдин “Ижарага олувчи”ни огоҳлантиради",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Ижарага берувчининг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Ижарага олувчининг шартномада кўрсатилганидан бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Ижарага олувчининг шартномада кўрсатилганидан бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "42",
+      "label": "Шартнома неча нусхада тузилганлиги",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "43",
+      "label": "Ижара майдони қайси шаҳар (туман) бинолардан фойдаланиш департаментида ҳисобга олинди?",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

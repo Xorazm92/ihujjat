@@ -1,0 +1,202 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/fraunces";
+
+/* ───────────── Dizayn tokenlari: "Ink & Paper" ─────────────
+   Semantik ranglar CSS o‘zgaruvchilarida; .dark sinfi ularni almashtiradi. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces Variable", "Iowan Old Style", Georgia, serif;
+  --font-serif: "Times New Roman", Times, "Liberation Serif", serif;
+  --font-mono: ui-monospace, "SF Mono", "Cascadia Code", Consolas, monospace;
+
+  --color-canvas: var(--c-canvas);
+  --color-cream: var(--c-cream);
+  --color-surface: var(--c-surface);
+  --color-sunken: var(--c-sunken);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-faint: var(--c-faint);
+  --color-brand: var(--c-brand);
+  --color-brand-strong: var(--c-brand-strong);
+  --color-brand-soft: var(--c-brand-soft);
+  --color-on-brand: var(--c-on-brand);
+  --color-deep: var(--c-deep);
+  --color-deep-soft: var(--c-deep-soft);
+  --color-media: var(--c-media);
+  --color-media-soft: var(--c-media-soft);
+  --color-coin: var(--c-coin);
+  --color-coin-soft: var(--c-coin-soft);
+  --color-ok: var(--c-ok);
+  --color-ok-soft: var(--c-ok-soft);
+  --color-warn: var(--c-warn);
+  --color-warn-soft: var(--c-warn-soft);
+  --color-danger: var(--c-danger);
+  --color-danger-soft: var(--c-danger-soft);
+
+  --shadow-card: 0 1px 2px rgb(60 40 20 / 0.05), 0 2px 8px -2px rgb(60 40 20 / 0.06);
+  --shadow-lift: 0 18px 40px -16px rgb(60 30 10 / 0.30), 0 4px 10px -4px rgb(60 30 10 / 0.12);
+  --shadow-pop: 0 24px 60px -18px rgb(40 20 5 / 0.35), 0 4px 12px rgb(40 20 5 / 0.08);
+  --shadow-paper: 0 2px 4px rgb(40 20 5 / 0.08), 0 24px 48px -20px rgb(40 20 5 / 0.35);
+}
+
+/* Bo‘lim ranglari (kartochka fonlari) */
+:root {
+  --sec-contracts: #f6c49a;  --sec-contracts-ink: #7a3a12;
+  --sec-applications: #b9dcc4; --sec-applications-ink: #1e5a3a;
+  --sec-personnel: #d3c3ec;  --sec-personnel-ink: #4b2d7a;
+  --sec-notarial: #f5d77e;   --sec-notarial-ink: #6b4e00;
+  --sec-court: #f5b3ab;      --sec-court-ink: #7c2a22;
+  --sec-corporate: #a9cdea;  --sec-corporate-ink: #1d4a70;
+}
+
+:root {
+  --c-canvas: #ffffff;
+  --c-cream: #fbf4ea;
+  --c-surface: #ffffff;
+  --c-sunken: #f6f1ea;
+  --c-line: #ebe3d8;
+  --c-line-strong: #d9cfc1;
+  --c-ink: #221c16;
+  --c-muted: #5f574d;
+  --c-faint: #736c60;
+  --c-brand: #c24722;
+  --c-brand-strong: #a63a1a;
+  --c-brand-soft: #fef4ee;
+  --c-on-brand: #ffffff;
+  --c-deep: #0f5c5a;
+  --c-deep-soft: #e2f0ee;
+  --c-media: #7d3fa3;
+  --c-media-soft: #f3e9f8;
+  --c-coin: #956204;
+  --c-coin-soft: #fcf1d8;
+  --c-ok: #2b784a;
+  --c-ok-soft: #e4f3ea;
+  --c-warn: #a35b09;
+  --c-warn-soft: #fdf0dd;
+  --c-danger: #be372b;
+  --c-danger-soft: #fbe7e4;
+  --header-h: 77px;
+  color-scheme: light;
+}
+
+.dark {
+  --c-canvas: #15120f;
+  --c-cream: #1d1915;
+  --c-surface: #1f1b17;
+  --c-sunken: #1a1613;
+  --c-line: #2f2923;
+  --c-line-strong: #3f372f;
+  --c-ink: #f4eee6;
+  --c-muted: #b9afa2;
+  --c-faint: #958b7e;
+  --c-brand: #ff7a4d;
+  --c-brand-strong: #ff9670;
+  --c-brand-soft: #3a2018;
+  --c-on-brand: #1a0d07;
+  --c-deep: #5cc2bb;
+  --c-deep-soft: #15302e;
+  --c-media: #c391e6;
+  --c-media-soft: #2c1d36;
+  --c-coin: #f0b546;
+  --c-coin-soft: #2e2514;
+  --c-ok: #5bc98a;
+  --c-ok-soft: #15291d;
+  --c-warn: #f3a650;
+  --c-warn-soft: #2f2213;
+  --c-danger: #f27d70;
+  --c-danger-soft: #351b18;
+  color-scheme: dark;
+}
+
+@media (min-width: 1024px) { :root { --header-h: 121px; } }
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection { background: color-mix(in srgb, var(--c-brand) 25%, transparent); }
+  :focus-visible { outline: 2px solid var(--c-brand); outline-offset: 2px; }
+  button, [role="button"] { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  * { scrollbar-width: thin; scrollbar-color: var(--c-line-strong) transparent; }
+}
+
+@layer components {
+  .card { @apply bg-surface border border-line rounded-3xl shadow-card; }
+  .display { font-family: var(--font-display); font-optical-sizing: auto; letter-spacing: -0.02em; font-variation-settings: "SOFT" 50, "WONK" 0; }
+  .band { @apply bg-cream; }
+  .preserve-3d { transform-style: preserve-3d; }
+  .backface-hidden { backface-visibility: hidden; }
+  .eyebrow { @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-faint; }
+  .kbd { @apply inline-flex items-center rounded-md border border-line bg-sunken px-1.5 font-mono text-[11px] text-muted; }
+}
+
+@keyframes ih-in { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes ih-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ih-flash { 0%, 100% { background: transparent; } 30% { background: color-mix(in srgb, var(--c-brand) 22%, transparent); } }
+.animate-in { animation: ih-in .18s ease-out both; }
+.animate-fade { animation: ih-fade .15s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .animate-in, .animate-fade { animation: none; } }
+
+/* ───────────── Hujjat qog‘ozi (A4 preview) ───────────── */
+.paper {
+  font-family: var(--font-serif);
+  color: #111;
+  background: #fff;
+  font-size: 12.5pt;
+  line-height: 1.5;
+  text-align: justify;
+  hyphens: auto;
+}
+.paper h1, .paper h2 { font-size: 14pt; font-weight: 700; text-align: center; margin: 0 0 4pt; letter-spacing: .04em; }
+.paper p { margin: 0 0 6pt; }
+.paper .center { text-align: center; }
+.paper .bold { font-weight: 700; }
+.paper table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt; }
+.paper td { vertical-align: top; padding: 2pt 6pt; font-size: 11pt; text-align: left; }
+.paper .doc-table td:last-child { text-align: right; }
+.paper [style*="display: none"], .paper [style*="display:none"] { display: none !important; }
+.paper .v { border-radius: 3px; padding: 0 2px; transition: background .15s, box-shadow .15s; cursor: pointer; }
+.paper .v-filled { background: #eaf0ff; box-shadow: inset 0 -1px 0 #9fb2f5; }
+.paper .v-empty { background: #fff3d6; color: #8a5a00; font-family: var(--font-sans); font-size: .82em; font-style: normal; padding: 1px 5px; box-shadow: inset 0 0 0 1px #f0c97a; }
+.paper .v-invalid { background: #fde4e1; color: #9d241b; box-shadow: inset 0 -2px 0 #e5847a; }
+.paper .v:hover, .paper .v.is-active { box-shadow: inset 0 0 0 2px #e4572e; }
+.paper.is-clean .v { background: none !important; box-shadow: none !important; color: inherit; font: inherit; padding: 0; }
+.flash { animation: ih-flash .9s ease-out; }
+
+@media print {
+  body * { visibility: hidden !important; }
+  .print-area, .print-area * { visibility: visible !important; }
+  .print-area { position: absolute; inset: 0; box-shadow: none !important; margin: 0 !important; width: auto !important; transform: none !important; }
+  .print-area .v { background: none !important; box-shadow: none !important; color: inherit !important; padding: 0 !important; font: inherit !important; }
+}
+
+/* ───────────── Harakat ───────────── */
+@keyframes ih-float { 0%, 100% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(0, -10px, 0); } }
+@keyframes ih-spin-slow { to { transform: rotate(360deg); } }
+@keyframes ih-shine { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(220%) skewX(-20deg); } }
+.float { animation: ih-float 6s ease-in-out infinite; }
+.spin-slow { animation: ih-spin-slow 24s linear infinite; }
+.shine { position: relative; overflow: hidden; }
+.shine::after { content: ""; position: absolute; inset: 0; width: 40%; background: linear-gradient(90deg, transparent, rgb(255 255 255 / .35), transparent); transform: translateX(-120%) skewX(-20deg); }
+.shine:hover::after { animation: ih-shine .9s ease; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+@media (prefers-reduced-motion: reduce) { .float, .spin-slow { animation: none; } .shine:hover::after { animation: none; } }
+
+/* Server prerender mazmuni (JS yuklanguncha va JavaScript ishlatmaydigan qidiruv botlari uchun).
+   React ilova yuklanganda #root ni o‘zi almashtiradi. */
+.ssr { max-width: 72rem; margin: 0 auto; padding: 7.5rem 1rem 3rem; color: var(--c-ink); font-family: var(--font-sans, system-ui); line-height: 1.6; }
+.ssr h1 { font-family: var(--font-display, Georgia, serif); font-size: clamp(2.25rem, 6vw, 3.75rem); line-height: 1.06; font-weight: 600; max-width: 40rem; }
+.ssr h2 { font-family: var(--font-display, Georgia, serif); font-size: 1.5rem; font-weight: 600; margin-top: 2.5rem; }
+.ssr p { margin-top: 1.25rem; max-width: 36rem; color: var(--c-muted); font-size: 17px; line-height: 1.625; }
+.ssr h1 em { color: var(--c-brand); }
+.ssr ul { margin-top: .75rem; display: grid; gap: .35rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.ssr a { color: var(--c-brand); text-decoration: underline; text-underline-offset: 2px; }

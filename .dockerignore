@@ -1,0 +1,13 @@
+**/node_modules
+frontend/dist
+**/__pycache__
+.env
+.zaxira
+server-package/runtime
+server-package/app/runtime
+work
+tools
+tests
+.github
+*.zip
+TRANSFER-MANIFEST.json

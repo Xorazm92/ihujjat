@@ -1,0 +1,636 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "қўшимча хизматлар кўрсатиш хақида",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 240.3324099723px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"> <span class=\"structures structure-2\" style=\"\">Шартнома тузилган сана</span></p>\n</td>\n<td style=\" width: 136.5540166205px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span class=\"structures structure-3\" style=\"\">Шартнома рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 244.98614958449px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома тузилган жой</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Бундан буён матнда “Темир йўл” деб юритилувчи “Ўзбекистон темир йўллари” АЖ {{6}} номидан {{8}}даги {{9}}-сонли ишончномага асосан харакат қилувчи, корхонанинг {{7}} бир томондан ва бундан буён матнда “Мижоз” деб юритилувчи {{16}} номидан корхона Низомига асосан ҳаракат қилувчи {{17}} иккинчи томондан, Ўзбекистон Республикасининг амалдаги \"Хўжалик юритувчи субъектлар фаолиятининг шарномавий-ҳуқуқий базаси тўғрисида\" ги Қонунига мувофиқ ва Ўзбекистон Республикаси темир йўл Низомига асосан ушбу шартномани қуйидагилар хақида туздик",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "I. ШАРТНОМА МАВЗУСИ:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Ушбу шартнома Ўзбекистон Республикаси демонополизация ва рақобатни ривожлантириш давлат қўмитаси раиси томонидан 25.11.2011 да келишилган ва “Ўзбекистон темир йўллари” АЖ нинг 29.11.2011 йилдаги 543-Н-сонли буйруғи билан тасдиқланган \"Ўзбекистон темир йўллари\" АЖ томонидан шартномавий (эркин) тарифлар бўйича бажариладиган ишлар ва хизматлар рўйхатини амалда жорий этиш тўғрисида”ги буйруғига асосан темир йўл транспортида ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш тартибини белгилайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Темир йўл станциясида кўрсатиладиган қўшимча хизматлар учун тўлов миқдори ва тўлов тартибини белгилайди (нархларни келишиш баённомаси илова қилинади ).",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "II. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ ВА ЖАВОБГАРЛИГИ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "“Мижоз” қуйидагиларни ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. \"Мижоз\" кутилаётган қўшимча темир йўл хизматлари учун 100% олдиндан тўловни амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Юк ташиш қоидаларига мувофиқ, белгиланган муддатларда вагонларни юклаш ва туширишни амалга оширади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.3. Қўшимча хизматлар учун олдиндан тўлов миқдори юк ташиш учун ва шартномавий тарифларга нархларни келишиш баённомасига асосан амал қилувчи қўшимча хизматларга тўловларни хисобга олувчи хисоб – варақани тузишда аниқланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.4. Олдиндан тўловлар “Мижоз” томонидан “Ўзтемирйўлхисоб” маркази технологик марказлари (ТехПД) хисоб рақамига пул ўтказиш йўли билан, “Мижоз” ва ТехПД ўртасида алохида тузилган “Темир йўл транспортида ташишлар ва кўрсатилган хизматлар учун хисоб китоб қилишнинг тартиби ва алохида хусусиятлари тўғрисидаги Келишув” га асосан амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.5. Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган тақдирда “Мижоз” кечиктирилган ҳар бир кун учун бажарилган хизматлар қийматининг {{24}} миқдорида, лекин муддати ўтган тўлов суммасининг 50% дан кўп бўлмаган миқдорда жарима тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Жаримани хисоблаш юк операциялари бажарилгандан ва ҳисоб-китоб ҳужжатлари расмийлаштирилгандан кейин тўловлар тўланмаганидан {{25}} кейин амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.6. Вагонларни ўз вақтида юклаш ва тушириш ишлари амалга оширилмаганда ва бу вагонлар белгиланган меъёрий вақтлардан ортиқ туриб қолган тақдирда “Мижоз” Ўзбекистон Республикаси темир йўл Низомининг 132-банди талабларига асосан вагонларнинг белгиланган меъёрий вақтлардан ортиқ туриб қолганлиги учун “Темир йўлга” жарима тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "“Темир йўл” қуйидагиларни ўз зиммасига олади :",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.7. Харажатлар хисоб-китоби бўйича рўйхатга мувофиқ, юк операциялари вақтида кейинги индексация ва белгиланган ҚҚС билан қўшимча хизматларни ўз вақтида кўрсатилишини таъминлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.8. Агар станцияда \"Мижоз\" томонидан тўланган хизматлар кўрсатилмаса,\"Темир йўл\" фойдаланилмаган суммани қайтаради ёки бу сумма кейинги темир йўл хизматлари учун тўлов сифатида ҳисобга олинади",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "III. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Шартнома уч нусхада тузилади, ҳар бир томон учун биттадан, шу жумладан станция учун битта нусхада, ва у тарафлар томонидан имзолангандан кейин бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Ушбу шартномани бажариш, ўзгартириш ва бекор қилиш юзасидан келиб чиқадиган низо ва келишмовчиликлар ўзаро музокаралар, эътирозлар ва даъволар киритиш орқали, Ўзбекистон Республикаси темир йўл Низомида назарда тутилган тартибда ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Ушбу шартнома тарафлар томонидан имзолангандан кейин кучга киради ва бекор қилингунга қадар амал қилади, бир томон иккинчи томонни бекор қилиниши кутилаётган санадан 30 кун олдин хабардор қилган тақдирда, шартнома тарафлардан бирининг ёзма илтимосига биноан бекор қилиниши мумкин.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.4. Энергоресурслар, материаллар ва х.к.з. лар учун нархлар ошган тақдирда йиғимлар миқдори индексация қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "IV. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Темир йўл</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 0=\"\">\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Мижоз</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 1=\"\">\n<p><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 1=\"\">\n<p><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл <span class=\"leading\"></span>ташкилотининг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ/р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ/р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тел: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг телефон рақами</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Эл. Почта: </span><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг электрон почтаси</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тел: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг телефон рақами</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Эл. Почта: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг электрон почтаси</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 6=\"\">\n<p><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилоти номидан иш олиб борувчи вакилнинг лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 6=\"\">\n<p><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилот вакилининг лавозими ва Ф.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (Имзо, муҳр)</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо, муҳр)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Темир йўл"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Мижоз"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{6}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{16}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/р: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/р: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Тел: {{13}}\nЭл. Почта: {{14}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Тел: {{21}}\nЭл. Почта: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{7}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{17}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо, муҳр)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(Имзо, муҳр)"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Темур йўл ташкилотининг номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилнинг лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилга ишончнома берилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилга берилган ишончнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Темур йўл  ташкилотининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Темур йўл ташкилотининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Темур йўл ташкилотининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Темур йўл ташкилотининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "14",
+      "label": "Темур йўл ташкилотининг электрон почтаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Мижоз ташкилотнинг номи ва ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз ташкилот вакилининг лавозими ва Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Мижоз ташкилотнинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Мижоз ташкилотнинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Мижоз ташкилотнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Мижоз ташкилотнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Мижоз ташкилотнинг электрон почтаси",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Қонунчиликка кўра бир кунлик пеня миқдори кечиктирилган сумманинг 0.4 фоизидан ошмаслиги лозим",
+      "id": "24",
+      "label": "Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган ҳар бир кун учун тўланиши лозим бўлган пеня миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан 30 кун, 60 кун, 90 кун",
+      "id": "25",
+      "label": "Жарима (пеня)ни хисоблаш бошланадаиган сана",
+      "options": []
+    }
+  ],
+  "full_text": "ШАРТНОМА\nқўшимча хизматлар кўрсатиш хақида\n\n\n\n\n {{2}}\n\n\n{{3}}\n \n\n\n{{4}}\n \n\n\n\nБундан буён матнда “Темир йўл” деб юритилувчи “Ўзбекистон темир йўллари” АЖ {{6}} номидан {{8}}даги {{9}}-сонли ишончномага асосан харакат қилувчи, корхонанинг {{7}} бир томондан ва бундан буён матнда “Мижоз” деб юритилувчи {{16}} номидан корхона Низомига асосан ҳаракат қилувчи {{17}} иккинчи томондан, Ўзбекистон Республикасининг амалдаги \"Хўжалик юритувчи субъектлар фаолиятининг шарномавий-ҳуқуқий базаси тўғрисида\" ги Қонунига мувофиқ ва Ўзбекистон Республикаси темир йўл Низомига асосан ушбу шартномани қуйидагилар хақида туздик\n\nI. ШАРТНОМА МАВЗУСИ: \n \n1.1. Ушбу шартнома Ўзбекистон Республикаси демонополизация ва рақобатни ривожлантириш давлат қўмитаси раиси томонидан 25.11.2011 да келишилган ва “Ўзбекистон темир йўллари” АЖ нинг 29.11.2011 йилдаги 543-Н-сонли буйруғи билан тасдиқланган \"Ўзбекистон темир йўллари\" АЖ томонидан шартномавий (эркин) тарифлар бўйича бажариладиган ишлар ва хизматлар рўйхатини амалда жорий этиш тўғрисида”ги буйруғига асосан темир йўл транспортида ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш тартибини белгилайди. \n1.2. Темир йўл станциясида кўрсатиладиган қўшимча хизматлар учун тўлов миқдори ва тўлов тартибини белгилайди (нархларни келишиш баённомаси илова қилинади ).\n \nII. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ ВА ЖАВОБГАРЛИГИ.\n \n“Мижоз” қуйидагиларни ўз зиммасига олади:\n2.1. \"Мижоз\" кутилаётган қўшимча темир йўл хизматлари учун 100% олдиндан тўловни амалга оширади.\n2.2. Юк ташиш қоидаларига мувофиқ, белгиланган муддатларда вагонларни юклаш ва туширишни амалга оширади.\n2.3. Қўшимча хизматлар учун олдиндан тўлов миқдори юк ташиш учун ва шартномавий тарифларга нархларни келишиш баённомасига асосан амал қилувчи қўшимча хизматларга тўловларни хисобга олувчи хисоб – варақани тузишда аниқланади. \n2.4. Олдиндан тўловлар “Мижоз” томонидан “Ўзтемирйўлхисоб” маркази технологик марказлари (ТехПД) хисоб рақамига пул ўтказиш йўли билан, “Мижоз” ва ТехПД ўртасида алохида тузилган “Темир йўл транспортида ташишлар ва кўрсатилган хизматлар учун хисоб китоб қилишнинг тартиби ва алохида хусусиятлари тўғрисидаги Келишув” га асосан амалга оширилади.\n2.5. Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган тақдирда “Мижоз” кечиктирилган ҳар бир кун учун бажарилган хизматлар қийматининг {{24}} миқдорида, лекин муддати ўтган тўлов суммасининг 50% дан кўп бўлмаган миқдорда жарима тўлайди.\nЖаримани хисоблаш юк операциялари бажарилгандан ва ҳисоб-китоб ҳужжатлари расмийлаштирилгандан кейин тўловлар тўланмаганидан {{25}} кейин амалга оширилади.\n2.6. Вагонларни ўз вақтида юклаш ва тушириш ишлари амалга оширилмаганда ва бу вагонлар белгиланган меъёрий вақтлардан ортиқ туриб қолган тақдирда “Мижоз” Ўзбекистон Республикаси темир йўл Низомининг 132-банди талабларига асосан вагонларнинг белгиланган меъёрий вақтлардан ортиқ туриб қолганлиги учун “Темир йўлга” жарима тўлайди. \n\n“Темир йўл” қуйидагиларни ўз зиммасига олади :\n \n2.7. Харажатлар хисоб-китоби бўйича рўйхатга мувофиқ, юк операциялари вақтида кейинги индексация ва белгиланган ҚҚС билан қўшимча хизматларни ўз вақтида кўрсатилишини таъминлайди.\n2.8. Агар станцияда \"Мижоз\" томонидан тўланган хизматлар кўрсатилмаса,\"Темир йўл\" фойдаланилмаган суммани қайтаради ёки бу сумма кейинги темир йўл хизматлари учун тўлов сифатида ҳисобга олинади\n \n \nIII. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ \n \n3.1. Шартнома уч нусхада тузилади, ҳар бир томон учун биттадан, шу жумладан станция учун битта нусхада, ва у тарафлар томонидан имзолангандан кейин бир хил юридик кучга эга.\n3.2. Ушбу шартномани бажариш, ўзгартириш ва бекор қилиш юзасидан келиб чиқадиган низо ва келишмовчиликлар ўзаро музокаралар, эътирозлар ва даъволар киритиш орқали, Ўзбекистон Республикаси темир йўл Низомида назарда тутилган тартибда ҳал этилади.\n3.3. Ушбу шартнома тарафлар томонидан имзолангандан кейин кучга киради ва бекор қилингунга қадар амал қилади, бир томон иккинчи томонни бекор қилиниши кутилаётган санадан 30 кун олдин хабардор қилган тақдирда, шартнома тарафлардан бирининг ёзма илтимосига биноан бекор қилиниши мумкин. \n3.4. Энергоресурслар, материаллар ва х.к.з. лар учун нархлар ошган тақдирда йиғимлар миқдори индексация қилинади.\n \n\nIV. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ\n \n\n\n\n\nТемир йўл\n \n \n\n\n \n \n\n\n\nМижоз\n\n\n\n\n{{6}}\n\n\n \n\n\n{{16}}\n\n\n\n\nМанзил: {{10}}\n\n\n \n\n\nМанзил: {{18}}\n\n\n\n\nҲ/р: {{11}}\n\n\n \n\n\nҲ/р: {{19}}\n\n\n\n\nСТИР: {{12}}\n\n\n \n\n\nСТИР: {{20}}\n\n\n\n\nТел: {{13}}\nЭл. Почта: {{14}}\n\n\n \n\n\nТел: {{21}}\nЭл. Почта: {{22}}\n\n\n\n\n{{7}}\n\n\n \n\n\n{{17}}\n\n\n\n\n (Имзо, муҳр)\n\n\n \n\n\n(Имзо, муҳр)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ШАРТНОМА</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">қўшимча хизматлар кўрсатиш хақида</span></p>\n<p style=\"text-align: center;\"></p>\n<table>\n<tbody><tr>\n<td style=\" width: 240.3324099723px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"> <span class=\"structures structure-2\" style=\"\">Шартнома тузилган сана</span></p>\n</td>\n<td style=\" width: 136.5540166205px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span class=\"structures structure-3\" style=\"\">Шартнома рақами</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\" width: 244.98614958449px;\" 0=\"\">\n<p class=\"a7\" style=\" text-align: center;\"><span class=\"structures structure-4\" style=\"\">Шартнома тузилган жой</span></p>\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; text-indent: 48px;\"><span style=\"font-size: 12pt;\">Бундан буён матнда “Темир йўл” деб юритилувчи “Ўзбекистон темир йўллари” АЖ </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> номидан </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилоти номидан иш олиб борувчи вакилга ишончнома берилган сана</span><span style=\"font-size: 12pt;\">даги </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилоти номидан иш олиб борувчи вакилга берилган ишончнома рақами</span><span style=\"font-size: 12pt;\">-сонли ишончномага асосан харакат қилувчи, корхонанинг </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилоти номидан иш олиб борувчи вакилнинг лавозими ва Ф.И.О.си</span><span style=\"font-size: 12pt;\"> бир томондан ва бундан буён матнда “Мижоз” деб юритилувчи </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> номидан корхона Низомига асосан ҳаракат қилувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилот вакилининг лавозими ва Ф.И.О.си</span><span style=\"font-size: 12pt;\"> иккинчи томондан, Ўзбекистон Республикасининг амалдаги \"Хўжалик юритувчи субъектлар фаолиятининг шарномавий-ҳуқуқий базаси тўғрисида\" ги Қонунига мувофиқ ва Ўзбекистон Республикаси темир йўл Низомига асосан ушбу шартномани қуйидагилар хақида туздик</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">I. ШАРТНОМА МАВЗУСИ: </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">1.1. Ушбу шартнома Ўзбекистон Республикаси демонополизация ва рақобатни ривожлантириш давлат қўмитаси раиси томонидан 25.11.2011 да келишилган ва “Ўзбекистон темир йўллари” АЖ нинг 29.11.2011 йилдаги 543-Н-сонли буйруғи билан тасдиқланган \"Ўзбекистон темир йўллари\" АЖ томонидан шартномавий (эркин) тарифлар бўйича бажариладиган ишлар ва хизматлар рўйхатини амалда жорий этиш тўғрисида”ги буйруғига асосан темир йўл транспортида ташиш жараёнида юзага келадиган қўшимча хизматлар кўрсатиш тартибини белгилайди. </span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">1.2. Темир йўл станциясида кўрсатиладиган қўшимча хизматлар учун тўлов миқдори ва тўлов тартибини белгилайди (нархларни келишиш баённомаси <span class=\"leading\"></span>илова қилинади ).</span></p>\n<p style=\"text-align: justify;\"><span style=\"font-size: 12pt;\"> </span><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">II. ТОМОНЛАРНИНГ МАЖБУРИЯТЛАРИ ВА ЖАВОБГАРЛИГИ.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; text-indent: 47.266666666667px;\"><span style=\"font-size: 12pt; font-weight: bold;\">“Мижоз” қуйидагиларни ўз зиммасига олади:</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.1. \"Мижоз\" кутилаётган қўшимча темир йўл хизматлари учун 100% олдиндан тўловни амалга оширади.</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.2. Юк ташиш қоидаларига мувофиқ, белгиланган муддатларда вагонларни юклаш ва туширишни амалга оширади.</span></p>\n<p style=\"text-align: justify; text-indent: 45.6px;\"><span style=\"font-size: 12pt;\">2.3. Қўшимча хизматлар учун олдиндан тўлов миқдори юк ташиш учун ва шартномавий тарифларга нархларни келишиш баённомасига асосан амал қилувчи қўшимча хизматларга тўловларни хисобга олувчи хисоб – варақани тузишда аниқланади. </span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.4. Олдиндан тўловлар “Мижоз” томонидан “Ўзтемирйўлхисоб” маркази технологик марказлари (ТехПД) хисоб рақамига пул ўтказиш йўли билан, “Мижоз” ва ТехПД ўртасида алохида тузилган “Темир йўл транспортида ташишлар ва кўрсатилган хизматлар учун хисоб китоб қилишнинг тартиби ва алохида хусусиятлари тўғрисидаги Келишув” га асосан амалга оширилади.</span></p>\n<p style=\"text-align: justify; text-indent: 18.933333333333px;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.5. Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган тақдирда “Мижоз” кечиктирилган ҳар бир кун учун бажарилган хизматлар қийматининг </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган ҳар бир кун учун тўланиши лозим бўлган пеня миқдори </span><span style=\"font-size: 12pt;\"> миқдорида, лекин муддати ўтган тўлов суммасининг 50% дан кўп бўлмаган миқдорда жарима тўлайди.</span></p>\n<p style=\"text-align: justify; text-indent: 18.933333333333px;\"><span style=\"font-size: 12pt;\">Жаримани хисоблаш юк операциялари бажарилгандан ва ҳисоб-китоб ҳужжатлари расмийлаштирилгандан кейин тўловлар тўланмаганидан </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Жарима (пеня)ни хисоблаш бошланадаиган сана</span><span style=\"font-size: 12pt;\"> кейин амалга оширилади.</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.6. Вагонларни ўз вақтида юклаш ва тушириш ишлари амалга оширилмаганда ва бу вагонлар белгиланган меъёрий вақтлардан ортиқ туриб қолган тақдирда “Мижоз” Ўзбекистон Республикаси темир йўл Низомининг 132-банди талабларига асосан вагонларнинг белгиланган меъёрий вақтлардан ортиқ туриб қолганлиги учун “Темир йўлга” жарима тўлайди. </span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">“Темир йўл” қуйидагиларни ўз зиммасига олади :</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.7. Харажатлар хисоб-китоби бўйича рўйхатга мувофиқ, юк операциялари вақтида кейинги индексация ва белгиланган ҚҚС билан қўшимча хизматларни ўз вақтида кўрсатилишини таъминлайди.</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">2.8. Агар станцияда \"Мижоз\" томонидан тўланган хизматлар кўрсатилмаса,\"Темир йўл\" фойдаланилмаган суммани қайтаради ёки бу сумма кейинги темир йўл хизматлари учун тўлов сифатида ҳисобга олинади</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">III. ШАРТНОМАНИНГ АМАЛ ҚИЛИШ МУДДАТИ, ЎЗГАРТИРИШ ВА БЕКОР ҚИЛИШ </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">3.1. Шартнома уч нусхада тузилади, ҳар бир томон учун биттадан, шу жумладан станция учун битта нусхада, ва у тарафлар томонидан имзолангандан кейин бир хил юридик кучга эга.</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">3.2. Ушбу шартномани бажариш, ўзгартириш ва бекор қилиш юзасидан келиб чиқадиган низо ва келишмовчиликлар ўзаро музокаралар, эътирозлар ва даъволар киритиш орқали, Ўзбекистон Республикаси темир йўл Низомида назарда тутилган тартибда ҳал этилади.</span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">3.3. Ушбу шартнома тарафлар томонидан имзолангандан кейин кучга киради ва бекор қилингунга қадар амал қилади, бир томон иккинчи томонни бекор қилиниши кутилаётган санадан 30 кун олдин хабардор қилган тақдирда, шартнома <span class=\"leading\"></span>тарафлардан бирининг ёзма илтимосига биноан бекор қилиниши мумкин. </span></p>\n<p style=\"text-align: justify;\"><span class=\"tab\" style=\"width: 48px; display: inline-block\"></span><span style=\"font-size: 12pt;\">3.4. Энергоресурслар, материаллар ва х.к.з. лар учун нархлар ошган тақдирда йиғимлар миқдори индексация қилинади.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">IV. ТОМОНЛАРНИНГ РЕКВИЗИТЛАРИ</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Темир йўл</span></p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 0=\"\">\n<p>&nbsp;</p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 0=\"\">\n<p style=\"text-align: center;\"></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Мижоз</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 1=\"\">\n<p><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 1=\"\">\n<p><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг номи ва ташкилий ҳуқуқий шакли</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл <span class=\"leading\"></span>ташкилотининг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ/р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Ҳ/р: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">СТИР: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг СТИР рақами </span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тел: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг телефон рақами</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Эл. Почта: </span><span class=\"structures structure-14\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилотининг электрон почтаси</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тел: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг телефон рақами</span></p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Эл. Почта: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилотнинг электрон почтаси</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 6=\"\">\n<p><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Темур йўл ташкилоти номидан иш олиб борувчи вакилнинг лавозими ва Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 6=\"\">\n<p><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз ташкилот вакилининг лавозими ва Ф.И.О.си</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> (Имзо, муҳр)</span></p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(Имзо, муҳр)</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 261.67313019391px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 84.764542936288px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 274.83656509695px;\" 8=\"\">\n<p>&nbsp;</p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/680",
+  "title": "Темир йўлда қўшимча хизмат кўрсатиш шартномаси",
+  "id": "680",
+  "retrieved": "2026-10-14",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Темур йўл ташкилотининг номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилнинг лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилга ишончнома берилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Темур йўл ташкилоти номидан иш олиб борувчи вакилга берилган ишончнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Темур йўл  ташкилотининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Темур йўл ташкилотининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Темур йўл ташкилотининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Темур йўл ташкилотининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "14",
+      "label": "Темур йўл ташкилотининг электрон почтаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Мижоз ташкилотнинг номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз ташкилот вакилининг лавозими ва Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Мижоз ташкилотнинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Мижоз ташкилотнинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Мижоз ташкилотнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Мижоз ташкилотнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Мижоз ташкилотнинг электрон почтаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Қонунчиликка кўра бир кунлик пеня миқдори кечиктирилган сумманинг 0.4 фоизидан ошмаслиги лозим",
+      "id": "24",
+      "label": "Кўрсатилган хизматлар учун тўловлар кечикиб амалга оширилган ҳар бир кун учун тўланиши лозим бўлган пеня миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан 30 кун, 60 кун, 90 кун",
+      "id": "25",
+      "label": "Жарима (пеня)ни хисоблаш бошланадаиган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

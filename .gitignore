@@ -1,0 +1,63 @@
+# iHujjat — repozitoriyga HECH QACHON tushmasligi kerak bo‘lganlar (repo ommaviy).
+
+# --- Sirlar ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.git-credentials
+
+# --- Jonli ma’lumotlar: baza, sozlamalar, zaxiralar, jurnallar (shaxsiy ma’lumot) ---
+server-package/runtime/
+server-package/app/runtime/
+work/
+.zaxira/
+backups/
+*.sqlite3
+*.sqlite3-*
+*.db
+*.bak
+*.zip
+*.tar.gz
+*.log
+*.jsonl
+*.lock
+restore-status.json
+backup-status.json
+monitor-status.json
+runtime.json
+TRANSFER-MANIFEST.json
+
+# --- Ichki audit hisobotlari: jonli tizim tafsilotlari (ommaviy repoga chiqmaydi) ---
+RELEASE_AUDIT_*.md
+CRITICAL_REMEDIATION_REPORT.md
+TEST_DATA_INVESTIGATION.md
+
+# --- Yig‘ilgan fayllar va bog‘liqliklar ---
+node_modules/
+frontend/dist/
+frontend/dist.*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Katta lokal vositalar (Windows uchun ichki Python) ---
+tools/python/
+
+# --- Muharrir / OS ---
+.vscode/
+.idea/
+.claude/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Eski eksport nusxasi (server-package/app bilan deyarli bir xil) va haqiqiy ID saqlagan dev fayllar ---
+outputs/yurxizmat-bot/
+server-package/dev/test_accounts.py
+server-package/dev/archive_check.json

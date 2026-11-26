@@ -1,0 +1,756 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "МУЛК ИЖАРАСИ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": true,
+      "text": "{{2}}  {{3}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Кейинги ўринларда “Ижарага берувчи” деб аталадиган {{5}} {{6}} асосида иш юритувчи {{7}} бир томондан, кейинги ўринларда “Ижарачи” деб аталадиган {{8}} {{9}} асосида иш юритувчи {{10}} иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1. Шартнома предмети",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Шартномага мувофиқ Ижарага берувчи топширади, Ижарачи эса ушбу шартноманинг ажралмас қисми бўлган топшириш-қабул қилиш далолатномаси орқали қуйидаги мол-мулкни {{12}} (кейинги ўринларда “мол-мулк” деб юритилади) ижарага олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.2. Мол-мулк {{13}} мақсадида фойдаланиш учун ижарага берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. Ижара ҳақи ва ҳисоб-китоб қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Ижарачи шартноманинг 1.1-бандида назарда тутилган мол-мулкдан фойдаланганлик учун Ижарага берувчига ойига {{14}} миқдорда ҳақ тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Ижара тўловлари Ижарачи томонидан ҳар чоракда чорак бошланишидан олдинги ойнинг {{15}} -санасидан кечиктирмай тўлаб борилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ижара ҳақининг ҳисоб-китоби ушбу шартноманинг ажралмас қисми бўлиб ҳисобланадиган “Базавий ҳисобварақ” асосида белгиланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. Тарафларнинг мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Ижарачининг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) мол-мулкдан фақат унинг бевосита белгиланиши бўйича фойдаланиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) мол-мулкни яроқли ва соз ҳолатда сақлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) ўз ҳисобидан ва ўз вақтида мол-мулкни таъмирлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) ижара тўловларини шартномада белгиланган муддатларда тўлаб бориш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) ижарага олинган мол-мулкни қайтариши ҳақида Ижарага берувчини камида {{16}} олдин ёзма равишда огоҳлантириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "е) мол-мулкни далолатнома бўйича эскириш меъёрлари ҳисобга олинган ҳолда соз ва яроқли ҳолатда қайтариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "ж) шартнома муддатидан олдин бекор қилинганда ёки муддати тугаганда мол-мулкни Ижарага берувчига киритилган ўзгартиришлар билан бирга топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "з) шартнома муддати тугамасдан туриб мол-мулк қайтарилганда ёки шартнома муддати тугаганда ўзининг мол-мулкни таъмирлаш бўйича мажбуриятларидан келиб чиққан ҳолда амалга оширмаган таъмирлаш харажатларини Ижарага берувчига тўлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Ижарага берувчининг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) шартнома имзолангандан кейин {{17}} ичида Ижарачига соз ҳолатдаги мол-мулкни топшириш-қабул қилиш далолатномаси асосида топшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Ижарачи билан келишган ҳақ миқдорида мол-мулкни таъмирлаш учун зарурий моддий фондларни бериш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. Шартномани муддатидан олдин бекор қилиш шартлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Шартнома қуйидаги ҳолларда муддатидан олдин Ижарага берувчининг ташаббуси билан бекор қилиниши мумкин:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Ижарачи:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) ижара ҳақини {{18}} ой мобайнида тўламасдан келса:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) қасддан мол-мулкнинг ҳолатини ёмонлаштирса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) мол-мулкдан шартномада назарда тутилган тартибда ва белгиланиши бўйича фойдаланмаса.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Шартнома қуйидаги ҳолларда муддатидан олдин Ижарачининг ташаббуси билан бекор қилиниши мумкин:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) мол-мулк Ижарачи жавоб бермайдиган ҳолатларга кўра фойдаланишга яроқсиз ҳолда бўлса;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) Ижарага берувчи ижарага олинган мол-мулкдан шартномада белгиланган тартибда фойдаланишга тўсқинлик қилса.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5.Тарафларнинг жавобгарлиги. низоларни ҳал қилиш тартиби",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, низо белгиланган тартибда судда ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6. Шартноманинг бошқа шартлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.1. Ижарачи Ижарага берувчининг ёзма розилиги билан мол-мулкни қайта ижарага беришга ва мулкни яхшилаш мақсадида ўзгартиришлар киритишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "Мол-мулкни яхшилаш мақсадида киритилган ўзгартиришлар учун қилинган харажатлар қуйидаги тартибда, муддатда ва миқдорда қопланади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{19}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.2. Шартномага киритилаётган барча ўзгартириш ва қўшимчалар ёзма равишда тузилган ва иккала тараф томонидан имзоланган ҳолдагина ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "6.3. Шартнома {{20}} дан бошлаб кучга киради ва {{21}}гача амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.4. Шартнома 2 нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6.5. Мазкур шартномада назарда тутилмаган масалалар амалдаги қонун ҳужжатларига мувофиқ тартибга солинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": false,
+      "text": "Шартномага иловалар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1. Мол-мулкни ижарага топшириш-қабул қилиш далолатномаси.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2. Базавий ҳисобварақ.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7. Тарафларнинг реквизитлари:",
+      "type": "paragraph"
+    },
+    {
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ИЖАРАГА БЕРУВЧИ:</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-32\" style=\"font-size: 12pt;\">Ижарага берувчининг номи</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-33\" style=\"font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-34\" style=\"font-size: 12pt;\">Ижарага берувчининг валюта рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-35\" style=\"font-size: 12pt;\">Ижарага берувчининг банк бўлими (филиали)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">МФО: </span><span class=\"structures structure-36\" style=\"font-size: 12pt;\">Ижарага берувчининг банк коди (МФО)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">СТИР: </span><span class=\"structures structure-39\" style=\"font-size: 12pt;\">Ижарага берувчининг СТИР рақами</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">тел: </span><span class=\"structures structure-38\" style=\"font-size: 12pt;\">Ижарага берувчининг телефон рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-40\" style=\"font-size: 12pt;\">Ваколатли шахснинг Ф.И.О. ва имзоси</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ИЖАРАЧИ:</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-23\" style=\"font-size: 12pt;\">Ижарачининг номи</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-24\" style=\"font-size: 12pt;\">Ижарачининг ҳисоб-китоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-25\" style=\"font-size: 12pt;\">Ижарачининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-26\" style=\"font-size: 12pt;\">Ижарачининг банк бўлими (филиали)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">МФО: </span><span class=\"structures structure-27\" style=\"font-size: 12pt;\">Ижарачининг банк коди (МФО)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">СТИР: </span><span class=\"structures structure-28\" style=\"font-size: 12pt;\">Ижарачининг СТИР рақами</span><span style=\"font-size: 12pt;\">,</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">тел: </span><span class=\"structures structure-41\" style=\"font-size: 12pt;\">Ижарачининг телефон рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-29\" style=\"font-size: 12pt;\">Ваколатли шахснинг Ф.И.О. ва имзоси</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ИЖАРАГА БЕРУВЧИ:\n{{32}}\n{{33}}\n{{34}}\n{{35}}\nМФО: {{36}}\nСТИР: {{39}}\nтел: {{38}}\n{{40}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ИЖАРАЧИ:\n{{23}}\n{{24}}\n{{25}}\n{{26}}\nМФО: {{27}}\nСТИР: {{28}},\nтел: {{41}}\n{{29}}"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган сана"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган ҳудуд"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "5",
+      "label": "Ижарага берувчи юридик шахснинг тўлиқ номи ва ташкилий ҳуқуқий шакли"
+    },
+    {
+      "control": "input",
+      "hint": "(устав, низом в.ҳ. кўрсатилади)",
+      "id": "6",
+      "label": "Юридик шахснинг фаолиятини белгиловчи ҳужжат тури"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "7",
+      "label": "Иш юритувчи, ходимнинг лавозими Ф.И.О."
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Ижарачининг тўлиқ номи ва ташкилий ҳуқуқий шакли"
+    },
+    {
+      "control": "input",
+      "hint": "(устав, низом в.ҳ. кўрсатилади)",
+      "id": "9",
+      "label": "Ижарачи корхонанинг фаолиятини белгиловчи ҳужжат тури"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Ходимнинг лавозими ва Ф.И.О."
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага бериладиган объект номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Ижара мақсади"
+    },
+    {
+      "control": "input",
+      "hint": "(сўз билан ёзилади)",
+      "id": "14",
+      "label": "Ижара тўлови миқдори"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Ижара тўлови санаси"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Ижарага олинган мол-мулкни қайтариш тўғрисида олдиндан огохлантириш муддати"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Молк-мулкни ижарага топшириш санаси"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Шартномани бекор қилиш учун асос бўладиган тўланмаган ойлар"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Харажатларни қоплаш тартиби, муддати ва миқдори"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Шартномани кучга кириш вақти"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Шартномани якуний санаси"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "23",
+      "label": "Ижарачининг номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Ижарачининг ҳисоб-китоб рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Ижарачининг валюта ҳисоб рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Ижарачининг банк бўлими (филиали)"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Ижарачининг банк коди (МФО)"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Ижарачининг СТИР рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Ваколатли шахснинг Ф.И.О. ва имзоси"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "41",
+      "label": "Ижарачининг телефон рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Ижарага берувчининг номи"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Ижарага берувчининг ҳисоб рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "34",
+      "label": "Ижарага берувчининг валюта рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "35",
+      "label": "Ижарага берувчининг банк бўлими (филиали)"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "36",
+      "label": "Ижарага берувчининг банк коди (МФО)"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "39",
+      "label": "Ижарага берувчининг СТИР рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "38",
+      "label": "Ижарага берувчининг телефон рақами"
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "40",
+      "label": "Ваколатли шахснинг Ф.И.О. ва имзоси"
+    }
+  ],
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома тузилган ҳудуд",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "5",
+      "label": "Ижарага берувчи юридик шахснинг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(устав, низом в.ҳ. кўрсатилади)",
+      "id": "6",
+      "label": "Юридик шахснинг фаолиятини белгиловчи ҳужжат тури",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "7",
+      "label": "Иш юритувчи, ходимнинг лавозими Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Ижарачининг тўлиқ номи ва ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(устав, низом в.ҳ. кўрсатилади)",
+      "id": "9",
+      "label": "Ижарачи корхонанинг фаолиятини белгиловчи ҳужжат тури",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Ходимнинг лавозими ва Ф.И.О.",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Ижарага бериладиган объект номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Ижара мақсади",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "(сўз билан ёзилади)",
+      "id": "14",
+      "label": "Ижара тўлови миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Ижара тўлови санаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Ижарага олинган мол-мулкни қайтариш тўғрисида олдиндан огохлантириш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Молк-мулкни ижарага топшириш санаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Шартномани бекор қилиш учун асос бўладиган тўланмаган ойлар",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Харажатларни қоплаш тартиби, муддати ва миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Шартномани кучга кириш вақти",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Шартномани якуний санаси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "23",
+      "label": "Ижарачининг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Ижарачининг ҳисоб-китоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Ижарачининг валюта ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Ижарачининг банк бўлими (филиали)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Ижарачининг банк коди (МФО)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Ижарачининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Ваколатли шахснинг Ф.И.О. ва имзоси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "41",
+      "label": "Ижарачининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Ижарага берувчининг номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Ижарага берувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "34",
+      "label": "Ижарага берувчининг валюта рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "35",
+      "label": "Ижарага берувчининг банк бўлими (филиали)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "36",
+      "label": "Ижарага берувчининг банк коди (МФО)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "39",
+      "label": "Ижарага берувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "38",
+      "label": "Ижарага берувчининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "40",
+      "label": "Ваколатли шахснинг Ф.И.О. ва имзоси",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ],
+  "full_text": "МУЛК ИЖАРАСИ ШАРТНОМАСИ\n\n{{2}}  {{3}}\n\nКейинги ўринларда “Ижарага берувчи” деб аталадиган {{5}} {{6}} асосида иш юритувчи {{7}} бир томондан, кейинги ўринларда “Ижарачи” деб аталадиган {{8}} {{9}} асосида иш юритувчи {{10}} иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:\n1. Шартнома предмети\n1.1. Шартномага мувофиқ Ижарага берувчи топширади, Ижарачи эса ушбу шартноманинг ажралмас қисми бўлган топшириш-қабул қилиш далолатномаси орқали қуйидаги мол-мулкни {{12}} (кейинги ўринларда “мол-мулк” деб юритилади) ижарага олади.\n1.2. Мол-мулк {{13}} мақсадида фойдаланиш учун ижарага берилади.\n2. Ижара ҳақи ва ҳисоб-китоб қилиш тартиби\n2.1. Ижарачи шартноманинг 1.1-бандида назарда тутилган мол-мулкдан фойдаланганлик учун Ижарага берувчига ойига {{14}} миқдорда ҳақ тўлайди.\n2.2. Ижара тўловлари Ижарачи томонидан ҳар чоракда чорак бошланишидан олдинги ойнинг {{15}} -санасидан кечиктирмай тўлаб борилади.\nИжара ҳақининг ҳисоб-китоби ушбу шартноманинг ажралмас қисми бўлиб ҳисобланадиган “Базавий ҳисобварақ” асосида белгиланади.\n3. Тарафларнинг мажбуриятлари\n3.1. Ижарачининг мажбуриятлари:\nа) мол-мулкдан фақат унинг бевосита белгиланиши бўйича фойдаланиш;\nб) мол-мулкни яроқли ва соз ҳолатда сақлаш;\nв) ўз ҳисобидан ва ўз вақтида мол-мулкни таъмирлаш;\nг) ижара тўловларини шартномада белгиланган муддатларда тўлаб бориш;\nд) ижарага олинган мол-мулкни қайтариши ҳақида Ижарага берувчини камида {{16}} олдин ёзма равишда огоҳлантириш;\nе) мол-мулкни далолатнома бўйича эскириш меъёрлари ҳисобга олинган ҳолда соз ва яроқли ҳолатда қайтариш;\nж) шартнома муддатидан олдин бекор қилинганда ёки муддати тугаганда мол-мулкни Ижарага берувчига киритилган ўзгартиришлар билан бирга топшириш;\nз) шартнома муддати тугамасдан туриб мол-мулк қайтарилганда ёки шартнома муддати тугаганда ўзининг мол-мулкни таъмирлаш бўйича мажбуриятларидан келиб чиққан ҳолда амалга оширмаган таъмирлаш харажатларини Ижарага берувчига тўлаш.\n3.2. Ижарага берувчининг мажбуриятлари:\nа) шартнома имзолангандан кейин {{17}} ичида Ижарачига соз ҳолатдаги мол-мулкни топшириш-қабул қилиш далолатномаси асосида топшириш;\nб) Ижарачи билан келишган ҳақ миқдорида мол-мулкни таъмирлаш учун зарурий моддий фондларни бериш.\n4. Шартномани муддатидан олдин бекор қилиш шартлари\n4.1. Шартнома қуйидаги ҳолларда муддатидан олдин Ижарага берувчининг ташаббуси билан бекор қилиниши мумкин:\nИжарачи:\nа) ижара ҳақини {{18}} ой мобайнида тўламасдан келса:\nб) қасддан мол-мулкнинг ҳолатини ёмонлаштирса;\nв) мол-мулкдан шартномада назарда тутилган тартибда ва белгиланиши бўйича фойдаланмаса.\n4.2. Шартнома қуйидаги ҳолларда муддатидан олдин Ижарачининг ташаббуси билан бекор қилиниши мумкин:\nа) мол-мулк Ижарачи жавоб бермайдиган ҳолатларга кўра фойдаланишга яроқсиз ҳолда бўлса;\nб) Ижарага берувчи ижарага олинган мол-мулкдан шартномада белгиланган тартибда фойдаланишга тўсқинлик қилса.\n5.Тарафларнинг жавобгарлиги. низоларни ҳал қилиш тартиби\n5.1. Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар.\n5.2. Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, низо белгиланган тартибда судда ҳал этилади.\n6. Шартноманинг бошқа шартлари\n6.1. Ижарачи Ижарага берувчининг ёзма розилиги билан мол-мулкни қайта ижарага беришга ва мулкни яхшилаш мақсадида ўзгартиришлар киритишга ҳақли.\nМол-мулкни яхшилаш мақсадида киритилган ўзгартиришлар учун қилинган харажатлар қуйидаги тартибда, муддатда ва миқдорда қопланади:\n{{19}}\n6.2. Шартномага киритилаётган барча ўзгартириш ва қўшимчалар ёзма равишда тузилган ва иккала тараф томонидан имзоланган ҳолдагина ҳақиқий ҳисобланади.\n6.3. Шартнома {{20}} дан бошлаб кучга киради ва {{21}}гача амал қилади.\n6.4. Шартнома 2 нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга.\n6.5. Мазкур шартномада назарда тутилмаган масалалар амалдаги қонун ҳужжатларига мувофиқ тартибга солинади. \n\nШартномага иловалар:\n1. Мол-мулкни ижарага топшириш-қабул қилиш далолатномаси.\n2. Базавий ҳисобварақ.\n \n7. Тарафларнинг реквизитлари:\n \n\n\n\nИЖАРАГА БЕРУВЧИ:\n{{32}}\n{{33}}\n{{34}}\n{{35}}\nМФО: {{36}}\nСТИР: {{39}}\nтел: {{38}}\n{{40}}\n\n\nИЖАРАЧИ:\n{{23}}\n{{24}}\n{{25}}\n{{26}}\nМФО: {{27}}\nСТИР: {{28}},\nтел: {{41}}\n{{29}}",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">МУЛК ИЖАРАСИ ШАРТНОМАСИ</span></p>\n<p></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> <span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span><span class=\"leading\"></span></span><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган ҳудуд</span></p>\n<p></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">Кейинги ўринларда “Ижарага берувчи” деб аталадиган </span><span class=\"structures structure-5\" style=\"font-size: 12pt;\">Ижарага берувчи юридик шахснинг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> </span><span class=\"structures structure-6\" style=\"font-size: 12pt;\">Юридик шахснинг фаолиятини белгиловчи ҳужжат тури</span><span style=\"font-size: 12pt; font-style: italic;\"> </span><span style=\"font-size: 12pt;\">асосида иш юритувчи </span><span class=\"structures structure-7\" style=\"font-size: 12pt;\">Иш юритувчи, ходимнинг лавозими Ф.И.О.</span><span style=\"font-size: 12pt;\"> бир томондан, кейинги ўринларда “Ижарачи” деб аталадиган </span><span class=\"structures structure-8\" style=\"font-size: 12pt;\">Ижарачининг тўлиқ номи ва ташкилий ҳуқуқий шакли</span><span style=\"font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-size: 12pt;\">Ижарачи корхонанинг фаолиятини белгиловчи ҳужжат тури</span><span style=\"font-size: 12pt; font-style: italic;\"> </span><span style=\"font-size: 12pt;\">асосида иш юритувчи </span><span class=\"structures structure-10\" style=\"font-size: 12pt;\">Ходимнинг лавозими ва Ф.И.О.</span><span style=\"font-size: 12pt; font-style: italic;\"> </span><span style=\"font-size: 12pt;\">иккинчи томондан қуйидагилар тўғрисида ушбу шартномани туздилар:</span></p>\n<p style=\"text-align: center; text-indent: 17.6px;\"><span style=\"font-size: 12pt; font-weight: bold;\">1.&nbsp;Шартнома предмети</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">1.1.&nbsp;Шартномага мувофиқ Ижарага берувчи топширади, Ижарачи эса ушбу шартноманинг ажралмас қисми бўлган топшириш-қабул қилиш далолатномаси орқали қуйидаги мол-мулкни </span><span class=\"structures structure-12\" style=\"font-size: 12pt;\">Ижарага бериладиган объект номи</span><span style=\"font-size: 12pt;\"> (кейинги ўринларда “мол-мулк” деб юритилади)</span><span style=\"font-size: 12pt; font-style: italic;\"> </span><span style=\"font-size: 12pt;\">ижарага олади.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">1.2.&nbsp;Мол-мулк </span><span class=\"structures structure-13\" style=\"font-size: 12pt;\">Ижара мақсади</span><span style=\"font-size: 12pt;\"> мақсадида фойдаланиш учун ижарага берилади.</span></p>\n<p class=\"a3\" style=\" text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">2.&nbsp;Ижара ҳақи ва ҳисоб-китоб қилиш тартиби</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">2.1.&nbsp;Ижарачи шартноманинг 1.1-бандида назарда тутилган мол-мулкдан фойдаланганлик учун Ижарага берувчига ойига </span><span class=\"structures structure-14\" style=\"font-size: 12pt;\">Ижара тўлови миқдори</span><span style=\"font-size: 12pt;\"> миқдорда ҳақ тўлайди.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">2.2.&nbsp;Ижара тўловлари Ижарачи томонидан ҳар чоракда чорак бошланишидан олдинги ойнинг </span><span class=\"structures structure-15\" style=\"font-size: 12pt;\">Ижара тўлови санаси</span><span style=\"font-size: 12pt;\"> -санасидан кечиктирмай тўлаб борилади.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">Ижара ҳақининг ҳисоб-китоби ушбу шартноманинг ажралмас қисми бўлиб ҳисобланадиган “Базавий ҳисобварақ” асосида белгиланади.</span></p>\n<p style=\"text-align: center; text-indent: 37.8px;\"><span style=\"font-size: 12pt; font-weight: bold;\">3.&nbsp;Тарафларнинг мажбуриятлари</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">3.1.&nbsp;Ижарачининг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">а)&nbsp;мол-мулкдан фақат унинг бевосита белгиланиши бўйича фойдаланиш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">б)&nbsp;мол-мулкни яроқли ва соз ҳолатда сақлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">в)&nbsp;ўз ҳисобидан ва ўз вақтида мол-мулкни таъмирлаш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">г)&nbsp;ижара тўловларини шартномада белгиланган муддатларда тўлаб бориш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">д)&nbsp;ижарага олинган мол-мулкни қайтариши ҳақида Ижарага берувчини камида </span><span class=\"structures structure-16\" style=\"font-size: 12pt;\">Ижарага олинган мол-мулкни қайтариш тўғрисида олдиндан огохлантириш муддати</span><span style=\"font-size: 12pt;\"> олдин ёзма равишда огоҳлантириш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">е)&nbsp;мол-мулкни далолатнома бўйича эскириш меъёрлари ҳисобга олинган ҳолда соз ва яроқли ҳолатда қайтариш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">ж)&nbsp;шартнома муддатидан олдин бекор қилинганда ёки муддати тугаганда мол-мулкни Ижарага берувчига киритилган ўзгартиришлар билан бирга топшириш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">з)&nbsp;шартнома муддати тугамасдан туриб мол-мулк қайтарилганда ёки шартнома муддати тугаганда ўзининг мол-мулкни таъмирлаш бўйича мажбуриятларидан келиб чиққан ҳолда амалга оширмаган таъмирлаш харажатларини Ижарага берувчига тўлаш.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">3.2.&nbsp;Ижарага берувчининг мажбуриятлари:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">а)&nbsp;шартнома имзолангандан кейин </span><span class=\"structures structure-17\" style=\"font-size: 12pt;\">Молк-мулкни ижарага топшириш санаси</span><span style=\"font-size: 12pt;\"> ичида Ижарачига соз ҳолатдаги мол-мулкни топшириш-қабул қилиш далолатномаси асосида топшириш;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">б)&nbsp;Ижарачи билан келишган ҳақ миқдорида мол-мулкни таъмирлаш учун зарурий моддий фондларни бериш.</span></p>\n<p style=\"text-align: center; text-indent: 37.8px;\"><span style=\"font-size: 12pt; font-weight: bold;\">4. Шартномани муддатидан олдин бекор қилиш шартлари</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">4.1.&nbsp;Шартнома қуйидаги ҳолларда муддатидан олдин Ижарага берувчининг ташаббуси билан бекор қилиниши мумкин:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">Ижарачи:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">а)&nbsp;ижара ҳақини </span><span class=\"structures structure-18\" style=\"font-size: 12pt;\">Шартномани бекор қилиш учун асос бўладиган тўланмаган ойлар</span><span style=\"font-size: 12pt;\"> ой мобайнида тўламасдан келса:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">б)&nbsp;қасддан мол-мулкнинг ҳолатини ёмонлаштирса;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">в)&nbsp;мол-мулкдан шартномада назарда тутилган тартибда ва белгиланиши бўйича фойдаланмаса.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">4.2.&nbsp;Шартнома қуйидаги ҳолларда муддатидан олдин Ижарачининг ташаббуси билан бекор қилиниши мумкин:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">а)&nbsp;мол-мулк Ижарачи жавоб бермайдиган ҳолатларга кўра фойдаланишга яроқсиз ҳолда бўлса;</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">б)&nbsp;Ижарага берувчи ижарага олинган мол-мулкдан шартномада белгиланган тартибда фойдаланишга тўсқинлик қилса.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">5.Тарафларнинг жавобгарлиги. низоларни ҳал қилиш тартиби</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">5.1.&nbsp;Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">5.2.&nbsp;Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, низо белгиланган тартибда судда ҳал этилади.</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">6. Шартноманинг бошқа шартлари</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">6.1.&nbsp;Ижарачи Ижарага берувчининг ёзма розилиги билан мол-мулкни қайта ижарага беришга ва мулкни яхшилаш мақсадида ўзгартиришлар киритишга ҳақли.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">Мол-мулкни яхшилаш мақсадида киритилган ўзгартиришлар учун қилинган харажатлар қуйидаги тартибда, муддатда ва миқдорда қопланади:</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span class=\"structures structure-19\" style=\"font-size: 12pt;\">Харажатларни қоплаш тартиби, муддати ва миқдори</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">6.2.&nbsp;Шартномага киритилаётган барча ўзгартириш ва қўшимчалар ёзма равишда тузилган ва иккала тараф томонидан имзоланган ҳолдагина ҳақиқий ҳисобланади.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">6.3.&nbsp;Шартнома </span><span class=\"structures structure-20\" style=\"font-size: 12pt;\">Шартномани кучга кириш вақти</span><span style=\"font-size: 12pt;\"> дан бошлаб кучга киради ва</span><span style=\"font-size: 12pt; color: #ff0000; font-weight: bold;\"> </span><span class=\"structures structure-21\" style=\"font-size: 12pt;\">Шартномани якуний санаси</span><span style=\"font-size: 12pt;\">гача амал қилади.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">6.4.&nbsp;Шартнома 2 нусхада тузилган бўлиб, иккаласи ҳам бир хил юридик кучга эга.</span></p>\n<p style=\"text-align: justify; text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">6.5.&nbsp;Мазкур шартномада назарда тутилмаган масалалар амалдаги қонун ҳужжатларига мувофиқ тартибга солинади. </span></p>\n<p style=\"text-indent: 75.6px;\"></p>\n<p style=\"text-indent: 17.4px;\"><span style=\"font-size: 12pt; font-weight: bold;\">Шартномага иловалар</span><span style=\"font-size: 12pt;\">:</span></p>\n<p style=\"text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">1. Мол-мулкни ижарага топшириш-қабул қилиш далолатномаси.</span></p>\n<p style=\"text-indent: 17.6px;\"><span style=\"font-size: 12pt;\">2. Базавий ҳисобварақ.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">7. Тарафларнинг реквизитлари:</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ИЖАРАГА БЕРУВЧИ:</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-32\" style=\"font-size: 12pt;\">Ижарага берувчининг номи</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-33\" style=\"font-size: 12pt;\">Ижарага берувчининг ҳисоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-34\" style=\"font-size: 12pt;\">Ижарага берувчининг валюта рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-35\" style=\"font-size: 12pt;\">Ижарага берувчининг банк бўлими (филиали)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">МФО: </span><span class=\"structures structure-36\" style=\"font-size: 12pt;\">Ижарага берувчининг банк коди (МФО)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">СТИР: </span><span class=\"structures structure-39\" style=\"font-size: 12pt;\">Ижарага берувчининг СТИР рақами</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">тел: </span><span class=\"structures structure-38\" style=\"font-size: 12pt;\">Ижарага берувчининг телефон рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-40\" style=\"font-size: 12pt;\">Ваколатли шахснинг Ф.И.О. ва имзоси</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt; font-weight: bold;\">ИЖАРАЧИ:</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-23\" style=\"font-size: 12pt;\">Ижарачининг номи</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-24\" style=\"font-size: 12pt;\">Ижарачининг ҳисоб-китоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-25\" style=\"font-size: 12pt;\">Ижарачининг валюта ҳисоб рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-26\" style=\"font-size: 12pt;\">Ижарачининг банк бўлими (филиали)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">МФО: </span><span class=\"structures structure-27\" style=\"font-size: 12pt;\">Ижарачининг банк коди (МФО)</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">СТИР: </span><span class=\"structures structure-28\" style=\"font-size: 12pt;\">Ижарачининг СТИР рақами</span><span style=\"font-size: 12pt;\">,</span></p>\n<p style=\"text-align: center;\"><span style=\"font-size: 12pt;\">тел: </span><span class=\"structures structure-41\" style=\"font-size: 12pt;\">Ижарачининг телефон рақами</span></p>\n<p style=\"text-align: center;\"><span class=\"structures structure-29\" style=\"font-size: 12pt;\">Ваколатли шахснинг Ф.И.О. ва имзоси</span></p>\n</td>\n</tr>\n</tbody></table>\n<p></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/2403",
+  "title": "Мулк ижараси шартномаси",
+  "id": "2403",
+  "retrieved": "2026-10-14"
+}

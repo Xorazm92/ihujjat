@@ -1,0 +1,5185 @@
+{
+  "sections": [
+    {
+      "node": "notarial.0.2",
+      "title": "Avtotransport vositasini rasmiylashtirish bo‘yicha",
+      "parent": "notarial.0",
+      "source": "https://yurxizmat.uz/uz/category/notarial-auto",
+      "documents": [
+        {
+          "id": "67",
+          "title": "Автотранспорт воситасини тасарруф этишга эр хотиннинг розилик аризаси",
+          "source": "https://yurxizmat.uz/uz/document/67"
+        },
+        {
+          "id": "64",
+          "title": "Автотранспорт воситасини тасарруф этиш ҳақидаги шартномани бекор қилишга розилик аризаси",
+          "source": "https://yurxizmat.uz/uz/document/64"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.0.3",
+      "title": "Nikoh va oila masalalari bo‘yicha",
+      "parent": "notarial.0",
+      "source": "https://yurxizmat.uz/uz/category/notarial-wedding",
+      "documents": [
+        {
+          "id": "2551",
+          "title": "Оталик ҳуқуқидан маҳрум қилиш тўғрисидаги даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2551"
+        },
+        {
+          "id": "254",
+          "title": "Эр-хотиннинг умумий мол-мулкидаги улушга бўлган мулк ҳуқуқи тўғрисидаги гувоҳнома бериш ҳақидаги ариза",
+          "source": "https://yurxizmat.uz/uz/document/254"
+        },
+        {
+          "id": "219",
+          "title": "Вояга етмаган боланинг чет элга кузатувчи билан бориб келишига розилик аризаси",
+          "source": "https://yurxizmat.uz/uz/document/219"
+        },
+        {
+          "id": "214",
+          "title": "Вояга етмаган болани чет элга кузатиб бориш ва олиб келиш тўғрисида мажбуриятнома",
+          "source": "https://yurxizmat.uz/uz/document/214"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.0.4",
+      "title": "Boshqa turdagi arizalar",
+      "parent": "notarial.0",
+      "source": "https://yurxizmat.uz/uz/category/notarial-others",
+      "documents": [
+        {
+          "id": "2668",
+          "title": "Маркировкалаш ахборот тизимида рўйхатдан ўтиш бўйича ариза",
+          "source": "https://yurxizmat.uz/uz/document/2668"
+        },
+        {
+          "id": "2552",
+          "title": "Суғурта товонини тўлаш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/2552"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.0.5",
+      "title": "Ariza yuzasidan xabarnomalar va farmoyishlar",
+      "parent": "notarial.0",
+      "source": "https://yurxizmat.uz/uz/category/notarial-messages",
+      "documents": [
+        {
+          "id": "240",
+          "title": "Мерос мол-мулкни сақлаганлик учун тақдирлаш тўғрисида Фармойиш",
+          "source": "https://yurxizmat.uz/uz/document/240"
+        },
+        {
+          "id": "234",
+          "title": "Мерос қолдирувчини дафн этиш билан боғлиқ харажатларни қоплаш тўғрисида фармойиш",
+          "source": "https://yurxizmat.uz/uz/document/234"
+        },
+        {
+          "id": "216",
+          "title": "Пул суммалари ва қимматбаҳо қоғозларни депозитга қабул қилиб олиш далолатномаси",
+          "source": "https://yurxizmat.uz/uz/document/216"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.1",
+      "title": "Vasiyatnomalar",
+      "parent": "notarial",
+      "source": "https://yurxizmat.uz/uz/category/wills",
+      "documents": [
+        {
+          "id": "2084",
+          "title": "Васиятномани бекор қилиш ҳақидаги ариза",
+          "source": "https://yurxizmat.uz/uz/document/2084"
+        },
+        {
+          "id": "267",
+          "title": "Васиятнома (фарзандларига васият қилиш)",
+          "source": "https://yurxizmat.uz/uz/document/267"
+        },
+        {
+          "id": "265",
+          "title": "Васиятнома (бошқа шахсга васият қилиш)",
+          "source": "https://yurxizmat.uz/uz/document/265"
+        },
+        {
+          "id": "264",
+          "title": "Қонун бўйича меросхўрларни меросдан маҳрум қилиш шарти билан васиятнома",
+          "source": "https://yurxizmat.uz/uz/document/264"
+        },
+        {
+          "id": "259",
+          "title": "Махфий васиятномани очиш ва ошкор қилиш баённомаси",
+          "source": "https://yurxizmat.uz/uz/document/259"
+        },
+        {
+          "id": "226",
+          "title": "Нотариал идорадан ташқарида имзоланган васиятноманинг тасдиқлов ёзуви.",
+          "source": "https://yurxizmat.uz/uz/document/226"
+        },
+        {
+          "id": "225",
+          "title": "Махфий васиятноманинг тасдиқлов ёзуви.",
+          "source": "https://yurxizmat.uz/uz/document/225"
+        },
+        {
+          "id": "223",
+          "title": "Васиятноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/223"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.2",
+      "title": "Ishonchnomalar",
+      "parent": "notarial",
+      "source": "https://yurxizmat.uz/uz/category/notarial-credentials",
+      "documents": [
+        {
+          "id": "2666",
+          "title": "Банк ҳисобидан пул олиш бўйича ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/2666"
+        },
+        {
+          "id": "590",
+          "title": "Уй-жойни сотишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/590"
+        },
+        {
+          "id": "140",
+          "title": "Ҳисоб рақами очишга ва пул олишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/140"
+        },
+        {
+          "id": "137",
+          "title": "Уй-жойни ҳадя қилишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/137"
+        },
+        {
+          "id": "136",
+          "title": "Турар жойни нотурар жойга ўтказишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/136"
+        },
+        {
+          "id": "135",
+          "title": "Нафақа пулини олишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/135"
+        },
+        {
+          "id": "134",
+          "title": "Судда қатнашиш ва суд ишларини юритишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/134"
+        },
+        {
+          "id": "132",
+          "title": "Ишончнома (жисмоний камчилиги сабабли ўзи имзо қўя олмайдиган фуқаро номидан расмийлаштириладиган ишончнома)",
+          "source": "https://yurxizmat.uz/uz/document/132"
+        },
+        {
+          "id": "131",
+          "title": "Дивиденд пулини олишга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/131"
+        },
+        {
+          "id": "127",
+          "title": "14 ёшдан 18 ёшгача бўлган вояга етмаган шахснинг номидан бинолар ва иншоотларга бўлган ҳуқуқнинг давлат рўйхатидан ўтказилганлиги тўғрисидаги гувоҳномани олишга бериладиган ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/127"
+        },
+        {
+          "id": "125",
+          "title": "Бир неча ҳаракатларни амалга ошириш учун ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/125"
+        },
+        {
+          "id": "123",
+          "title": "Автотранспорт воситасини сотиш ҳуқуқи билан берилган ишончнома (бир неча фуқароларнинг номига берилганда)",
+          "source": "https://yurxizmat.uz/uz/document/123"
+        },
+        {
+          "id": "119",
+          "title": "Юридик шахс номидан расмийлаштирилган ишончноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/119"
+        },
+        {
+          "id": "118",
+          "title": "Нотариал тасдиқланган келишувнинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/118"
+        },
+        {
+          "id": "116",
+          "title": "Жисмоний шахс номидан расмийлаштирилган бошқа турдаги ишончноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/116"
+        },
+        {
+          "id": "115",
+          "title": "Жисмоний шахс номидан берилган ишончномага асосан ишончли вакил томонидан имзоланган ишончноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/115"
+        },
+        {
+          "id": "114",
+          "title": "Яқин қариндош бўлмаган шахсларга автомототранспорт воситасини бошқариш ҳуқуқини берувчи ишончноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/114"
+        },
+        {
+          "id": "113",
+          "title": "Яқин қариндошларга автомототранспорт воситасини бошқариш ҳуқуқини берувчи ишончноманинг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/113"
+        },
+        {
+          "id": "112",
+          "title": "Автотранспорт воситасини сотиш ҳуқуқи билан берилган ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/112"
+        },
+        {
+          "id": "110",
+          "title": "Автотранспорт воситасига газ ускунасини қўйиш ва сотиш ҳуқуқи билан ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/110"
+        },
+        {
+          "id": "108",
+          "title": "Автомототранспорт воситасини бошқаришга ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/108"
+        },
+        {
+          "id": "63",
+          "title": "Автотранспорт воситасини ТРИБда рўйхатдан чиқариш юзасидан ишончнома",
+          "source": "https://yurxizmat.uz/uz/document/63"
+        }
+      ],
+      "pages_fetched": 3
+    },
+    {
+      "node": "notarial.3.0",
+      "title": "Ayirboshlash shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-con",
+      "documents": [
+        {
+          "id": "288",
+          "title": "Уй-жойларни айирбошлаш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/288"
+        },
+        {
+          "id": "189",
+          "title": "Автотранспорт воситасини айирбошлаш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/189"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.1",
+      "title": "Garov shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-bail",
+      "documents": [
+        {
+          "id": "2637",
+          "title": "Кўчмас мулк (турар жой, бино, иншоот)ни гаровга қўйиш (ипотека) шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2637"
+        },
+        {
+          "id": "2619",
+          "title": "Давлат мол мулкини гаровга қўйиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2619"
+        },
+        {
+          "id": "2523",
+          "title": "Қайта ишлаш жараёнида бўлган товарларни гаровга қўйиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2523"
+        },
+        {
+          "id": "280",
+          "title": "Гаров шартномасига ўзгартириш киритиш ҳақида келишув",
+          "source": "https://yurxizmat.uz/uz/document/280"
+        },
+        {
+          "id": "247",
+          "title": "Гаров шартномаси бўйича таъқиқ",
+          "source": "https://yurxizmat.uz/uz/document/247"
+        },
+        {
+          "id": "232",
+          "title": "Гаров шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/232"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.2",
+      "title": "Ijara shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-rent",
+      "documents": [
+        {
+          "id": "2531",
+          "title": "Яйловлар, бўз ерлар, кўп йиллик дов-дарахтларни инвестиция шартномаси ёки давлат-хусусий шериклик асосида жисмоний шахсларга бериш бўйича ижара шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2531"
+        },
+        {
+          "id": "2525",
+          "title": "Қишлоқ хўжалигида фойдаланишдан чиқиб кетган суғориладиган ерлар ва лалми ерларни инвестиция шартномаси ёки давлат-хусусий шериклик асосида бериш бўйича ижара шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2525"
+        },
+        {
+          "id": "2505",
+          "title": "Иккиламчи ижарага бериш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2505"
+        },
+        {
+          "id": "2402",
+          "title": "Турар жой биносини ижарага бериш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2402"
+        },
+        {
+          "id": "2394",
+          "title": "Транспорт воситасининг ижара шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2394"
+        },
+        {
+          "id": "1291",
+          "title": "Ижтимоий уй-жойни ижарага бериш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/1291"
+        },
+        {
+          "id": "1147",
+          "title": "Харид қилиш шарти билан ижарага олиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/1147"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.3",
+      "title": "Ipoteka shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-mortgage",
+      "documents": [
+        {
+          "id": "2395",
+          "title": "Қонун асосида ипотека билан таъминланган ипотека кредити ажратиш тўғрисида шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2395"
+        },
+        {
+          "id": "109",
+          "title": "Ипотека шартномаси бўйича таъқиқ",
+          "source": "https://yurxizmat.uz/uz/document/109"
+        },
+        {
+          "id": "105",
+          "title": "Ипотека шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/105"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.4",
+      "title": "Qarz shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-debt",
+      "documents": [
+        {
+          "id": "273",
+          "title": "Қарз шартномаси (нотариал)",
+          "source": "https://yurxizmat.uz/uz/document/273"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.5",
+      "title": "Merosga oid shartnomalar",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-heritage",
+      "documents": [
+        {
+          "id": "80",
+          "title": "Мерос мол-мулкнинг сақланиши тўғрисида шартнома",
+          "source": "https://yurxizmat.uz/uz/document/80"
+        },
+        {
+          "id": "76",
+          "title": "Мерос мол-мулкни хатлаш далолатномаси",
+          "source": "https://yurxizmat.uz/uz/document/76"
+        },
+        {
+          "id": "73",
+          "title": "Мерос мол-мулкни тақсимлаш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/73"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.6",
+      "title": "Renta shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-rent-agreement",
+      "documents": [
+        {
+          "id": "89",
+          "title": "Умрбод рента шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/89"
+        },
+        {
+          "id": "88",
+          "title": "Доимий рента шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/88"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.7",
+      "title": "Hadya shartnomasi",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-gift-agreement",
+      "documents": [
+        {
+          "id": "104",
+          "title": "Жисмоний нуқсонли шахснинг номидан расмийлаштирилган кўчмас мол-мулк ҳадя шартномасининг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/104"
+        },
+        {
+          "id": "98",
+          "title": "Хонадон (квартира)нинг ҳадя шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/98"
+        },
+        {
+          "id": "96",
+          "title": "Уй-жойнинг бир қисмини ҳадя қилиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/96"
+        },
+        {
+          "id": "92",
+          "title": "Автотранспорт воситасининг ҳадя шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/92"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.8",
+      "title": "Oilaviy munosabatlar bo‘yicha shartnomalar",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-family",
+      "documents": [
+        {
+          "id": "86",
+          "title": "Уй-жойдан фойдаланиш тартибини белгилаш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/86"
+        },
+        {
+          "id": "84",
+          "title": "Никоҳ шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/84"
+        },
+        {
+          "id": "83",
+          "title": "Алиментни пул маблағлари шаклида тўлаш тўғрисида келишув",
+          "source": "https://yurxizmat.uz/uz/document/83"
+        },
+        {
+          "id": "81",
+          "title": "Алиментни натура шаклида тўлаш тўғрисида шартнома",
+          "source": "https://yurxizmat.uz/uz/document/81"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.9.0",
+      "title": "Ko‘chmas mulk oldi-sotdi shartnomasi",
+      "parent": "notarial.3.9",
+      "source": "https://yurxizmat.uz/uz/category/buy-real-estate",
+      "documents": [
+        {
+          "id": "279",
+          "title": "Қурилиши тугалланмаган уй-жойнинг олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/279"
+        },
+        {
+          "id": "168",
+          "title": "Уй-жой олди-сотди шартномаси (уй-жойда пропискада турувчи шахслар бўлган ҳолда)",
+          "source": "https://yurxizmat.uz/uz/document/168"
+        },
+        {
+          "id": "167",
+          "title": "Уй жой қуришга буюртмачи функцияларини амалга ошириш тўғрисида шартнома",
+          "source": "https://yurxizmat.uz/uz/document/167"
+        },
+        {
+          "id": "166",
+          "title": "Уй-жой олди-сотди шартномаси (ишончли вакил орқали)",
+          "source": "https://yurxizmat.uz/uz/document/166"
+        },
+        {
+          "id": "155",
+          "title": "14 ёшгача бўлган ва 14 ёшдан 18 ёшгача бўлган вояга етмаган мулкдорларнинг улуши мавжуд бўлган уй-жой олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/155"
+        },
+        {
+          "id": "153",
+          "title": "Уй-жой олди-сотди шартномаси (хонадонда пропискада турувчи шахслар бўлмаган ҳолда)",
+          "source": "https://yurxizmat.uz/uz/document/153"
+        },
+        {
+          "id": "151",
+          "title": "Уй-жой бир қисмининг олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/151"
+        },
+        {
+          "id": "62",
+          "title": "Кредит маблағлари ҳисобидан олинган уй жойнинг олди сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/62"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.9.1",
+      "title": "Avtotransport vositasini oldi-sotdi shartnomasi",
+      "parent": "notarial.3.9",
+      "source": "https://yurxizmat.uz/uz/category/buy-auot",
+      "documents": [
+        {
+          "id": "94",
+          "title": "Юридик ва жисмоний шахс ўртасида тузилган автотранспорт воситасининг олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/94"
+        },
+        {
+          "id": "93",
+          "title": "Тиркаманинг олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/93"
+        },
+        {
+          "id": "77",
+          "title": "Автотранспорт воситасининг олди-сотди шартномаси 1 (ишончли вакил орқали)",
+          "source": "https://yurxizmat.uz/uz/document/77"
+        },
+        {
+          "id": "75",
+          "title": "Автотранспорт воситасининг олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/75"
+        },
+        {
+          "id": "74",
+          "title": "Автотранспорт воситасининг олди-сотди шартномаси жисмоний ва юридик учун",
+          "source": "https://yurxizmat.uz/uz/document/74"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.9.2",
+      "title": "Boshqa shartnomalar",
+      "parent": "notarial.3.9",
+      "source": "https://yurxizmat.uz/uz/category/buy-others-contracts",
+      "documents": [
+        {
+          "id": "2521",
+          "title": "Корхона мулкини юридик шахсларга сотиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2521"
+        },
+        {
+          "id": "97",
+          "title": "Ускуна олди-сотди шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/97"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.9.3",
+      "title": "Oldi-sotdi shartnomasini tasdiqlash yozuvlari",
+      "parent": "notarial.3.9",
+      "source": "https://yurxizmat.uz/uz/category/buy-writing",
+      "documents": [
+        {
+          "id": "107",
+          "title": "Ишончли вакил иштирокида тузилган кўчмас мол-мулк олди-сотди шартномасининг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/107"
+        },
+        {
+          "id": "106",
+          "title": "Жисмоний шахслар ўртасида тузилган кўчмас мол-мулк олди-сотди шартномасининг тасдиқлов ёзуви",
+          "source": "https://yurxizmat.uz/uz/document/106"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.9.4",
+      "title": "Oldi-sotdi shartnomasini bekor qilish yozuvlari",
+      "parent": "notarial.3.9",
+      "source": "https://yurxizmat.uz/uz/category/buy-abolish",
+      "documents": [
+        {
+          "id": "100",
+          "title": "Автомототранспорт воситасининг олди-сотди шартномасини бекор килиш ҳақида келишув",
+          "source": "https://yurxizmat.uz/uz/document/100"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "notarial.3.10",
+      "title": "Boshqa turdagi shartnomalar",
+      "parent": "notarial.3",
+      "source": "https://yurxizmat.uz/uz/category/contracts-other-documents",
+      "documents": [
+        {
+          "id": "2671",
+          "title": "Оилавий поликлиникада Давлат буджети ҳисобидан қопланадиган тиббий ёрдамнинг кафолатланган ҳажмлари доирасида тиббий хизмат кўрсатиш тўғрисида ШАРТНОМА",
+          "source": "https://yurxizmat.uz/uz/document/2671"
+        },
+        {
+          "id": "2635",
+          "title": "Суғурта шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2635"
+        },
+        {
+          "id": "2634",
+          "title": "Фермер хўжалигининг деҳқон хўжалиги ширкатлари билан шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2634"
+        },
+        {
+          "id": "2633",
+          "title": "Reklamani tayyorlash to'g'risida shartnoma",
+          "source": "https://yurxizmat.uz/uz/document/2633"
+        },
+        {
+          "id": "2631",
+          "title": "Давлат эҳтиёжлари учун қишлоқ хўжалик маҳсулотларини харид қилиш тўғрисида шартнома",
+          "source": "https://yurxizmat.uz/uz/document/2631"
+        },
+        {
+          "id": "2623",
+          "title": "Маҳсулотни сотишга топшириқ шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2623"
+        },
+        {
+          "id": "2530",
+          "title": "Кичик қувватли қайта тикланувчи энергия манбаларидан ишлаб чиқарилган электр энергиясини етказиб бериш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2530"
+        },
+        {
+          "id": "2522",
+          "title": "Лойиҳа ишлари пудрат шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2522"
+        },
+        {
+          "id": "2509",
+          "title": "Бахтсиз ҳодисалардан жамоавий суғурта қилиш шартномаси",
+          "source": "https://yurxizmat.uz/uz/document/2509"
+        },
+        {
+          "id": "2508",
+          "title": "Фуқаролик-ҳуқуқий тусдаги шартнома",
+          "source": "https://yurxizmat.uz/uz/document/2508"
+        },
+        {
+          "id": "2504",
+          "title": "АЛОҲИДА ТУРДАГИ ВА КОМПЛEКСДАГИ ИШЛАРНИ БАЖАРИШГА ЁРДАМЧИ ПУДРАТ ШАРТНОМАСИ",
+          "source": "https://yurxizmat.uz/uz/document/2504"
+        },
+        {
+          "id": "1259",
+          "title": "Ишсизлар ва банд бўлмаган аҳолини касбга ўқитиш бўйича хизматлар кўрсатиш тўғрисида шартнома",
+          "source": "https://yurxizmat.uz/uz/document/1259"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.0",
+      "title": "Mehnat nizolari bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-t",
+      "documents": [
+        {
+          "id": "2682",
+          "title": "Фуқаролик-ҳуқуқий хусусиятга эга шартнома асосида юзага келган муносабатларни суд томонидан якка тартибдаги меҳнатга оид муносабатлар деб эътироф этиш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2682"
+        },
+        {
+          "id": "2613",
+          "title": "Иш берувчининг хатоси сабабли тўланмаган иш ҳақини ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2613"
+        },
+        {
+          "id": "2611",
+          "title": "Меҳнатда шикастланганлик учун тўлов ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2611"
+        },
+        {
+          "id": "2582",
+          "title": "Тўланиши лозим бўлган пул мукофотларини ундириш ҳақида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/2582"
+        },
+        {
+          "id": "2581",
+          "title": "Фойдаланилмаган меҳнат таътиллари учун пуллик компенсация, кечиктирилган кунларга фоизлар ва маънавий зарар учун пул ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2581"
+        },
+        {
+          "id": "2579",
+          "title": "Меҳнат шартномасини бекор қилиш асоси ва таърифини ўзгартириш ҳақида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/2579"
+        },
+        {
+          "id": "2577",
+          "title": "Меҳнат дафтарчасини вақтида бермагалиги учун ушбу даврга ўртача иш ҳақи ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2577"
+        },
+        {
+          "id": "2571",
+          "title": "Хизмат текшируви комиссиясининг ҳаракатларини ғайриқонуний деб топиш ҳамда ходимни аввалги лавозимига тиклаш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2571"
+        },
+        {
+          "id": "2567",
+          "title": "Иш юритишни тугатиш ҳақида даъво ариза (Меҳнатга оид низолар бўйича)",
+          "source": "https://yurxizmat.uz/uz/document/2567"
+        },
+        {
+          "id": "2566",
+          "title": "Иш ҳақи ва унга тенглаштирилган тўловларни ундириш ҳақида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2566"
+        },
+        {
+          "id": "2563",
+          "title": "Интизомий жазони бекор қилиш юзасидан даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2563"
+        },
+        {
+          "id": "2562",
+          "title": "Иш берувчининг ишга қабул қилишга оид ҳаракатларини қонунга хилоф деб топиш ва етказилган зарарларни ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2562"
+        },
+        {
+          "id": "2558",
+          "title": "Дам олиш кунлари ишлаган иш ҳақи тўловларимни ҳамда етказилган маънавий зарарни ундириш ҳақида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2558"
+        },
+        {
+          "id": "43",
+          "title": "Иш ҳақини ундириш ва тўловлар кечикканлиги сабабли пул компенсацияси ундириш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/43"
+        },
+        {
+          "id": "24",
+          "title": "Иш ҳақини ундириш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/24"
+        },
+        {
+          "id": "17",
+          "title": "Иш ҳақининг ундирилмай қолган қисмини ундириш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/17"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.1",
+      "title": "Uy-joy nizolari bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-home",
+      "documents": [
+        {
+          "id": "36",
+          "title": "Ижара тўловлари бўйича қарздорликни ундириш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/36"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.2",
+      "title": "Nikoh, aliment va boshqa oilaviy nizolar bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-family",
+      "documents": [
+        {
+          "id": "1515",
+          "title": "Даъво ариза Алимент бўйича неустойкани ундириш тўғрисида.",
+          "source": "https://yurxizmat.uz/uz/document/1515"
+        },
+        {
+          "id": "59",
+          "title": "Болани тарбиялаш ҳуқуқини у билан алоҳида яшаган ҳолда амалга ошириш тартиби тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/59"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.3",
+      "title": "Zarar yetkazishdan kelib chiqadigan nizolar bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-harm",
+      "documents": [
+        {
+          "id": "2538",
+          "title": "Қишлоқ хўжалик маҳсулотини етказиб бермаганлиги учун жарима ундириш ҳақида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2538",
+          "unavailable": "Manba hujjati ochilmadi: HTTP Error 500: Internal Server Error"
+        },
+        {
+          "id": "23",
+          "title": "Ёнғин натижасида етказилган зарарни ундириш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/23"
+        },
+        {
+          "id": "8",
+          "title": "Жиноят натижасида етказилган зарарни ундириш тўғриси даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/8"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.4",
+      "title": "Meros, vasiyatnoma bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-testament",
+      "documents": [],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.5",
+      "title": "Avtotransport vositasi nizolari bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-auto",
+      "documents": [
+        {
+          "id": "18",
+          "title": "Автотранспорт гаражи учун мулк ҳуқуқини белгилаш тўғрисида даъво ариза",
+          "source": "https://yurxizmat.uz/uz/document/18"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.0.6",
+      "title": "Boshqa nizolar bo‘yicha",
+      "parent": "court.0",
+      "source": "https://yurxizmat.uz/uz/category/claims-others",
+      "documents": [
+        {
+          "id": "2542",
+          "title": "Даъво ариза (мева-сабзавот маҳсулоти камомади қийматини, жарима ва зарарни ундириш ҳақида)",
+          "source": "https://yurxizmat.uz/uz/document/2542"
+        },
+        {
+          "id": "2540",
+          "title": "Маҳсулот камомади қийматини ундириш ҳақида даъво аризаси (қабул қилиш далолатномаси юк ташувчининг вакили (ҳайдовчи) иштирокида тузилган ҳолларда)",
+          "source": "https://yurxizmat.uz/uz/document/2540"
+        },
+        {
+          "id": "2539",
+          "title": "Маҳсулот камомади қийматини ундириш тўғрисида даъво аризаси (юки текшириб берилган ҳамда темирйўл орқали юборилган ҳолларда)",
+          "source": "https://yurxizmat.uz/uz/document/2539"
+        },
+        {
+          "id": "2536",
+          "title": "Кредит шартномасини бекор қилиш, ундирувни гаровга қўйилган мол-мулкка қаратиш йўли билан қарзни муддатидан олдин ундириш тўғрисида даъво аризаси",
+          "source": "https://yurxizmat.uz/uz/document/2536"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.0",
+      "title": "Sud hujjatlaridan nusxa berish bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/apply-court-copy",
+      "documents": [
+        {
+          "id": "268",
+          "title": "Ҳал қилув қарорининг нусхасини бериш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/268"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.1",
+      "title": "Da’vo talablariga aniqlik kiritish, o‘zgartirish kiritish va voz kechish bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/apply-court-update",
+      "documents": [],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.2",
+      "title": "Da’voni ta’minlash choralari va xatlash bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/claims-note",
+      "documents": [
+        {
+          "id": "1970",
+          "title": "Йўқолган суд ишини юритишни тиклаш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/1970"
+        },
+        {
+          "id": "270",
+          "title": "Даъвони таъминлаш чорасини ўзгартириш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/270"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.3",
+      "title": "Sudda ishlarni ko‘rib chiqish, ish yuritishni tugatish va tiklash bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/court-back",
+      "documents": [
+        {
+          "id": "2614",
+          "title": "Иш юритувни тугатиш тўғрисида ариза (Фуқаролик суди)",
+          "source": "https://yurxizmat.uz/uz/document/2614"
+        },
+        {
+          "id": "698",
+          "title": "Келишув битимини тасдиқлаш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/698"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.4",
+      "title": "Sud qarorining ijrosi bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/court-decree",
+      "documents": [
+        {
+          "id": "2607",
+          "title": "Суд буйруғини бекор қилиш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/2607"
+        },
+        {
+          "id": "2606",
+          "title": "Суд буйруғи дубликатини бериш тўғрисида иқтисодий судга ариза",
+          "source": "https://yurxizmat.uz/uz/document/2606"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.1.5",
+      "title": "Boshqa nizolar bo‘yicha",
+      "parent": "court.1",
+      "source": "https://yurxizmat.uz/uz/category/court-others",
+      "documents": [],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.2",
+      "title": "Appellyatsiya, kassatsiya shikoyatlari",
+      "parent": "court",
+      "source": "https://yurxizmat.uz/uz/category/appeals-cassation-complaints",
+      "documents": [
+        {
+          "id": "2029",
+          "title": "Кассация шикояти (Фуқаролик судига)",
+          "source": "https://yurxizmat.uz/uz/document/2029"
+        },
+        {
+          "id": "1902",
+          "title": "Даъво аризани кўрмасдан қолдириш тўғрисидаги ажрим устидан шикоят.",
+          "source": "https://yurxizmat.uz/uz/document/1902"
+        },
+        {
+          "id": "1899",
+          "title": "Иқтисодий ишларда қарши даъвони тақдим этиш тўғрисида даъво ариза.",
+          "source": "https://yurxizmat.uz/uz/document/1899"
+        },
+        {
+          "id": "1896",
+          "title": "Суд ажрими устидан хусусий шикоят.",
+          "source": "https://yurxizmat.uz/uz/document/1896"
+        },
+        {
+          "id": "1893",
+          "title": "Апелляция тартибида ҳал қилув қарори устидан шикоят Иқтисодий ишлар бўйича судга.",
+          "source": "https://yurxizmat.uz/uz/document/1893"
+        },
+        {
+          "id": "1890",
+          "title": "Кассация тартибида шикоят (Иқтисодий ишлар бўйича судга).",
+          "source": "https://yurxizmat.uz/uz/document/1890"
+        },
+        {
+          "id": "1880",
+          "title": "Иқтисодий ишлар бўйича суднинг ҳал қилув қарори юзасидан апелляция шикояти.",
+          "source": "https://yurxizmat.uz/uz/document/1880"
+        },
+        {
+          "id": "1876",
+          "title": "Суднинг жарима тайинлаш қарори устидан шикоят.",
+          "source": "https://yurxizmat.uz/uz/document/1876"
+        },
+        {
+          "id": "1864",
+          "title": "Кассация шикояти бериш муддатини тиклаш тўғрисида ариза.",
+          "source": "https://yurxizmat.uz/uz/document/1864"
+        },
+        {
+          "id": "1863",
+          "title": "Иқтисодий судга кассация шикояти юзасидан эътирознома",
+          "source": "https://yurxizmat.uz/uz/document/1863"
+        },
+        {
+          "id": "1862",
+          "title": "Фуқаролик судига апелляция шикояти юзасидан эътирознома.",
+          "source": "https://yurxizmat.uz/uz/document/1862"
+        },
+        {
+          "id": "1859",
+          "title": "Фуқаролик судининг хусусий ажрими устидан шикоят.",
+          "source": "https://yurxizmat.uz/uz/document/1859"
+        },
+        {
+          "id": "1167",
+          "title": "Суднинг маъмурий ҳуқуқбузарлик тўғрисидаги қарори устидан апелляция шикояти",
+          "source": "https://yurxizmat.uz/uz/document/1167"
+        },
+        {
+          "id": "275",
+          "title": "Аппеляция шикояти",
+          "source": "https://yurxizmat.uz/uz/document/275"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.3",
+      "title": "Bayonnomalar",
+      "parent": "court",
+      "source": "https://yurxizmat.uz/uz/category/corporate-protocols",
+      "documents": [],
+      "pages_fetched": 1
+    },
+    {
+      "node": "court.4",
+      "title": "Iltimosnomalar",
+      "parent": "court",
+      "source": "https://yurxizmat.uz/uz/category/court-petitions",
+      "documents": [
+        {
+          "id": "2679",
+          "title": "Юридик шахслар учун даъвони таъминлаш тўғрисидаги илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2679"
+        },
+        {
+          "id": "2677",
+          "title": "Судни видеоконференсалоқа режимида олиб бориш юзасидан илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2677"
+        },
+        {
+          "id": "2609",
+          "title": "Метал буюмлари ва қотишмаларининг суд экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2609"
+        },
+        {
+          "id": "2608",
+          "title": "Қурилиш-техникавий экспертиза тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2608"
+        },
+        {
+          "id": "2605",
+          "title": "Суд биологик экспертизасини тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2605"
+        },
+        {
+          "id": "2604",
+          "title": "Полимер материаллар ва улардан тайёрланган маҳсулотларнинг суд экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2604"
+        },
+        {
+          "id": "2603",
+          "title": "Нефт маҳсуотлари ва ёқилғи мойлаш материалларининг суд экспертизасини тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2603"
+        },
+        {
+          "id": "2602",
+          "title": "Табиий минераллар суд экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2602"
+        },
+        {
+          "id": "2601",
+          "title": "Суд фонография экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2601"
+        },
+        {
+          "id": "2600",
+          "title": "Суд товаршунослик экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2600"
+        },
+        {
+          "id": "2599",
+          "title": "Суд психологик экспертизасини тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2599"
+        },
+        {
+          "id": "2597",
+          "title": "Суд бухгалтерия экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2597"
+        },
+        {
+          "id": "2596",
+          "title": "Фуқаролик судига қўшимча жавобгарни жалб қилиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2596"
+        },
+        {
+          "id": "2592",
+          "title": "Одам ДНКси суд-биологик экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2592"
+        },
+        {
+          "id": "2591",
+          "title": "Суд тупроқшунослик экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2591"
+        },
+        {
+          "id": "2590",
+          "title": "Суд санъатшунослик экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2590"
+        },
+        {
+          "id": "2589",
+          "title": "Суд ер экспертизаси тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2589"
+        },
+        {
+          "id": "2421",
+          "title": "Трасология экспертиза тайинлаш тўғрисида.docx",
+          "source": "https://yurxizmat.uz/uz/document/2421"
+        },
+        {
+          "id": "2418",
+          "title": "Филологик экспертизаси тайинлаш тўғрисида Илтимоснома.docx",
+          "source": "https://yurxizmat.uz/uz/document/2418"
+        },
+        {
+          "id": "2416",
+          "title": "Экологик экспертизаси тайинлаш тўғрисида Илтимоснома.docx",
+          "source": "https://yurxizmat.uz/uz/document/2416"
+        },
+        {
+          "id": "2380",
+          "title": "Давлат божи миқдорини камайтириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2380"
+        },
+        {
+          "id": "2379",
+          "title": "Давлат божини кечиктириш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2379"
+        },
+        {
+          "id": "2378",
+          "title": "Иқтисодий иш ҳужжатлари билан танишиб чиқиш ва улардан кўчирмалар олиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2378"
+        },
+        {
+          "id": "2377",
+          "title": "Ишларни бир иш юритувига бирлаштириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2377"
+        },
+        {
+          "id": "2376",
+          "title": "Ишларни бир иш юритувига бирлаштириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2376"
+        },
+        {
+          "id": "2375",
+          "title": "Хужжатларни талаб қилиб олиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2375"
+        },
+        {
+          "id": "2374",
+          "title": "Ҳужжатларни талаб қилиб олиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2374"
+        },
+        {
+          "id": "2373",
+          "title": "Даъвонинг асосини ўзгартириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2373"
+        },
+        {
+          "id": "2372",
+          "title": "Суд мажлисини аудио видео ёзувга олиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2372"
+        },
+        {
+          "id": "2371",
+          "title": "Даъвогар жавобгар, учинчи шахснинг иштирокисиз кўриш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2371"
+        },
+        {
+          "id": "2370",
+          "title": "Ишни ёпиқ суд мажлисида кўриш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2370"
+        },
+        {
+          "id": "2369",
+          "title": "Ишни ёпиқ суд мажлисида кўриш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2369"
+        },
+        {
+          "id": "2366",
+          "title": "Иш юритувини тўхтатиб туриш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2366"
+        },
+        {
+          "id": "2365",
+          "title": "Иш юритувини тўхтатиб туриш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2365"
+        },
+        {
+          "id": "2364",
+          "title": "Далилларга қўшиб қўйиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2364"
+        },
+        {
+          "id": "2363",
+          "title": "Қўшимча жавобгарни жалб қилиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2363"
+        },
+        {
+          "id": "2362",
+          "title": "Иқтисодий судга учинчи шахсни жалб қилиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2362"
+        },
+        {
+          "id": "2361",
+          "title": "Иқтисодий судга таржимон жалб қилиш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2361"
+        },
+        {
+          "id": "2360",
+          "title": "Фуқаролик ишлари буйича судига таржимон жалб қилиш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2360"
+        },
+        {
+          "id": "2359",
+          "title": "Суд мажлисини бошқа кунга қолдириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2359"
+        },
+        {
+          "id": "2358",
+          "title": "Cуд мажлисини бошқа кунга қолдириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2358"
+        },
+        {
+          "id": "2357",
+          "title": "Ишни судловга тегишлилик бўйича бошқа судга ўтказиш илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2357"
+        },
+        {
+          "id": "2356",
+          "title": "Экспертиза тайинлаш тўғрисида иқтисодий ишлар бўйича судга илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2356"
+        },
+        {
+          "id": "2355",
+          "title": "Фуқаролик ишлари бўйича судига экспертиза тайинлаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2355"
+        },
+        {
+          "id": "2354",
+          "title": "Хуқуқий ворис билан алмаштириш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2354"
+        },
+        {
+          "id": "2353",
+          "title": "Жавобгарни алмаштириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2353"
+        },
+        {
+          "id": "2352",
+          "title": "Экспертни чақириш тўғрисида иқтисодий ишлар бўйича судга илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2352"
+        },
+        {
+          "id": "2351",
+          "title": "Ижро варақаси бериш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2351"
+        },
+        {
+          "id": "2350",
+          "title": "Ижро варақаси бериш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2350"
+        },
+        {
+          "id": "2349",
+          "title": "Суднинг хал қилув қарори устидан апелляция шикояти бериш муддатини тиклаш тўғрисидаги илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2349"
+        },
+        {
+          "id": "2348",
+          "title": "Даъво муддатини тиклаш тўғрисида илтимоснома (Фуқаролик судига)",
+          "source": "https://yurxizmat.uz/uz/document/2348"
+        },
+        {
+          "id": "2347",
+          "title": "Даъво муддатини тиклаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2347"
+        },
+        {
+          "id": "2346",
+          "title": "Даъво аризани қайтариш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2346"
+        },
+        {
+          "id": "2345",
+          "title": "Давлат божини қайтариш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2345"
+        },
+        {
+          "id": "2344",
+          "title": "Давлат божини қайтариш тўғрисида илтимосноми",
+          "source": "https://yurxizmat.uz/uz/document/2344"
+        },
+        {
+          "id": "2342",
+          "title": "Суд харажатларини ундириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2342"
+        },
+        {
+          "id": "2341",
+          "title": "Жавобгарни алмаштириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2341"
+        },
+        {
+          "id": "2340",
+          "title": "Даъво аризани қайтариш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2340"
+        },
+        {
+          "id": "2339",
+          "title": "Тарафни унинг ҳуқуқий вориси билан алмаштириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2339"
+        },
+        {
+          "id": "2338",
+          "title": "Экспертни чақириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2338"
+        },
+        {
+          "id": "2337",
+          "title": "Илтимоснома юзасидан эътироз",
+          "source": "https://yurxizmat.uz/uz/document/2337"
+        },
+        {
+          "id": "2336",
+          "title": "Фуқаролик ишлари бўйича судига эътироз илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2336"
+        },
+        {
+          "id": "2335",
+          "title": "Иқтисодий ишлар бўйича судга эътироз илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2335"
+        },
+        {
+          "id": "2334",
+          "title": "Иш кўриб чиқилишини бошқа кунга қолдириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2334"
+        },
+        {
+          "id": "2328",
+          "title": "Неустойка миқдорини камайтириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2328"
+        },
+        {
+          "id": "2323",
+          "title": "Вакилни ишга жалб қилиш ва ишга киришиши тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/2323"
+        },
+        {
+          "id": "2034",
+          "title": "Суд юритувида бўлган фуқаролик ишини бошқа судга ўтказиш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/2034"
+        },
+        {
+          "id": "2001",
+          "title": "Комиссиявий экспертиза тайинлаш ҳақида",
+          "source": "https://yurxizmat.uz/uz/document/2001"
+        },
+        {
+          "id": "1983",
+          "title": "Экспертни рад қилиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1983"
+        },
+        {
+          "id": "1877",
+          "title": "Жаримадан озод қилиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1877"
+        },
+        {
+          "id": "1873",
+          "title": "Суд муҳокамасини кечиктириш тўғрисида ариза.",
+          "source": "https://yurxizmat.uz/uz/document/1873"
+        },
+        {
+          "id": "1872",
+          "title": "Ҳал қилув қарори ёзувидаги хатоларни тўғрилаш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1872"
+        },
+        {
+          "id": "1871",
+          "title": "Қўшимча ҳал қилув қарори чиқариш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1871"
+        },
+        {
+          "id": "1761",
+          "title": "Экспертиза тайинлаш тўғрисида фуқаролик иши бўйича судга илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1761"
+        },
+        {
+          "id": "1759",
+          "title": "Иқтисодий иш бўйича хусусий ажрим чиқариш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1759"
+        },
+        {
+          "id": "1758",
+          "title": "Мустақил талаблар билан арз қилувчи учинчи шахсни жалб қилиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1758"
+        },
+        {
+          "id": "1756",
+          "title": "Вакил келолмаганлиги сабабли ишни кўриб чиқишни кейинга қолдириш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1756"
+        },
+        {
+          "id": "1754",
+          "title": "Иқтисодий судда вакил сифатида қатнашиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1754"
+        },
+        {
+          "id": "1750",
+          "title": "Далилларни номақбул деб топиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1750"
+        },
+        {
+          "id": "1749",
+          "title": "Фуқаролик судига учинчи шахсларни жалб қилиш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1749"
+        },
+        {
+          "id": "1748",
+          "title": "Эҳтиёт чорасини ўзгартириш тўғрисида илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1748"
+        },
+        {
+          "id": "1740",
+          "title": "Хусусий ажрим чиқариш тўғрисида Илтимоснома.",
+          "source": "https://yurxizmat.uz/uz/document/1740"
+        },
+        {
+          "id": "1519",
+          "title": "Мутахассисни жалб қилиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1519"
+        },
+        {
+          "id": "1215",
+          "title": "Фуқаролик иши ҳужжатлари билан танишиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1215"
+        },
+        {
+          "id": "1214",
+          "title": "Апелляция шикояти муддатини тиклаш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1214"
+        },
+        {
+          "id": "1212",
+          "title": "Далилларга қўшиб қўйиш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1212"
+        },
+        {
+          "id": "1195",
+          "title": "Давлат божи тўлашни кечиктириш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1195"
+        },
+        {
+          "id": "1192",
+          "title": "Далилларни талаб қилиб олиш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1192"
+        },
+        {
+          "id": "1190",
+          "title": "Даъвогар, жавобгар, учинчи шахснинг иштирокисиз кўриш бўйича илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1190"
+        },
+        {
+          "id": "1083",
+          "title": "Фуқаролик иши бўйича хусусий ажрим чиқариш тўғрисида илтимоснома",
+          "source": "https://yurxizmat.uz/uz/document/1083"
+        },
+        {
+          "id": "274",
+          "title": "Илтимосномани қайтариб олиш тўғрисида ариза",
+          "source": "https://yurxizmat.uz/uz/document/274"
+        }
+      ],
+      "pages_fetched": 6
+    },
+    {
+      "node": "corporate.0",
+      "title": "Talabnomalar",
+      "parent": "corporate",
+      "source": "https://yurxizmat.uz/uz/category/corporate-demands",
+      "documents": [
+        {
+          "id": "2594",
+          "title": "Талабнома (Муддати ўтган дебитор қарздорлик ҳисобига қарздорнинг мол-мулкини ушлаб қолиш тўғрисида)",
+          "source": "https://yurxizmat.uz/uz/document/2594"
+        },
+        {
+          "id": "2593",
+          "title": "Талабнома (қарздорлик, пеня ва жаримани тўлаш ҳақида)",
+          "source": "https://yurxizmat.uz/uz/document/2593"
+        },
+        {
+          "id": "1858",
+          "title": "Талабномага эътирознома (неустойка миқдорини камайтириш юзасидан).",
+          "source": "https://yurxizmat.uz/uz/document/1858"
+        },
+        {
+          "id": "1849",
+          "title": "Талабнома (Лизинг шартномаси бўйича).",
+          "source": "https://yurxizmat.uz/uz/document/1849"
+        },
+        {
+          "id": "1848",
+          "title": "Моддий жавобгарлигида бўлган моддий қимматликларни топшириш тўғрисида талабнома.",
+          "source": "https://yurxizmat.uz/uz/document/1848"
+        },
+        {
+          "id": "1847",
+          "title": "Неустойка тўлаб бериш тўғрисида талабнома.",
+          "source": "https://yurxizmat.uz/uz/document/1847"
+        },
+        {
+          "id": "1846",
+          "title": "Кредит қарздорлиги юзасидан талабнома.",
+          "source": "https://yurxizmat.uz/uz/document/1846"
+        },
+        {
+          "id": "58",
+          "title": "Кўчмас мулк ижараси шартномасини муддатидан олдин бекор қилиш ҳақида талабнома",
+          "source": "https://yurxizmat.uz/uz/document/58"
+        },
+        {
+          "id": "50",
+          "title": "Лизинг шартномасини муддатидан олдин бекор қилиш тўғрисида талабнома",
+          "source": "https://yurxizmat.uz/uz/document/50"
+        },
+        {
+          "id": "44",
+          "title": "Етказиб бериш мажбуриятини бажариш тўғрисида талабнома",
+          "source": "https://yurxizmat.uz/uz/document/44"
+        },
+        {
+          "id": "39",
+          "title": "Муддати ўтган дебитор қарздорликни тўлаш тўғрисида талабнома",
+          "source": "https://yurxizmat.uz/uz/document/39"
+        },
+        {
+          "id": "33",
+          "title": "Муддати ўтган пеня қарздорлигини тўлаш тўғрисида талабнома",
+          "source": "https://yurxizmat.uz/uz/document/33"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "corporate.1",
+      "title": "Ustavlar",
+      "parent": "corporate",
+      "source": "https://yurxizmat.uz/uz/category/corporate-u",
+      "documents": [
+        {
+          "id": "12",
+          "title": "МЧЖ Устави 2",
+          "source": "https://yurxizmat.uz/uz/document/12"
+        },
+        {
+          "id": "9",
+          "title": "Маъсулияти чекланган жамият устави",
+          "source": "https://yurxizmat.uz/uz/document/9"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "corporate.2",
+      "title": "Dalolatnomalar va bayonnomalar",
+      "parent": "corporate",
+      "source": "https://yurxizmat.uz/uz/category/corporate-acts",
+      "documents": [
+        {
+          "id": "1851",
+          "title": "Маҳсулотларни топшириш ва қабул қилиш далолатномаси.",
+          "source": "https://yurxizmat.uz/uz/document/1851"
+        },
+        {
+          "id": "1850",
+          "title": "Бажарилган ишларни топшириш далолатномаси.",
+          "source": "https://yurxizmat.uz/uz/document/1850"
+        }
+      ],
+      "pages_fetched": 1
+    },
+    {
+      "node": "corporate.3",
+      "title": "Boshqa hujjatlar",
+      "parent": "corporate",
+      "source": "https://yurxizmat.uz/uz/category/corporate-other-documents",
+      "documents": [
+        {
+          "id": "5",
+          "title": "МЧЖ уставини тасдиқлаш тўғрисида қарор",
+          "source": "https://yurxizmat.uz/uz/document/5"
+        }
+      ],
+      "pages_fetched": 1
+    }
+  ],
+  "documents": [
+    {
+      "id": "2560",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1936",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1924",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1922",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1920",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1910",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1853",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1852",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "217",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "212",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "211",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "202",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1855",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1741",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1149",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1148",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "850",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "215",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2667",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "297",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "296",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "255",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "253",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2107",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2106",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2103",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2102",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2101",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2100",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2099",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2098",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2097",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2096",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2094",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2073",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2006",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1583",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1582",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1578",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1577",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1573",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1571",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1567",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1545",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1511",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1509",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1508",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1505",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1504",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1500",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1498",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1495",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1494",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1492",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1491",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1490",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1488",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1487",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1486",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1484",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1442",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1438",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1394",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1381",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1358",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1357",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1356",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1355",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1354",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1353",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2678",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2083",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1133",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1115",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "293",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "283",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "260",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "258",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "256",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2617",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2548",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2512",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "67",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "64",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2551",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "254",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "219",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "214",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2668",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2552",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "240",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "234",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "216",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2084",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "267",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "265",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "264",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "259",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "226",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "225",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "223",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2666",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "590",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "140",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "137",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "136",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "135",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "134",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "132",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "131",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "127",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "125",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "123",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "119",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "118",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "116",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "115",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "114",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "113",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "112",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "110",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "108",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "63",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "288",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "189",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2637",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2619",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2523",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "280",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "247",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "232",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2531",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2525",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2505",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2402",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2394",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1291",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1147",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2395",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "109",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "105",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "273",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "80",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "76",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "73",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "89",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "88",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "104",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "98",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "96",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "92",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "86",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "84",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "83",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "81",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "279",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "168",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "167",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "166",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "155",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "153",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "151",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "62",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "94",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "93",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "77",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "75",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "74",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2521",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "97",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "107",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "106",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "100",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2671",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2635",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2634",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2633",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2631",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2623",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2530",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2522",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2509",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2508",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2504",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1259",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2682",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2613",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2611",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2582",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2581",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2579",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2577",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2571",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2567",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2566",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2563",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2562",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2558",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "43",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "24",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "17",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "36",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1515",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "59",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2538",
+      "status": "source_unavailable",
+      "reason": "Manba hujjati ochilmadi: HTTP Error 500: Internal Server Error"
+    },
+    {
+      "id": "23",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "8",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "18",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2542",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2540",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2539",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2536",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "268",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1970",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "270",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2614",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "698",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2607",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2606",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2029",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1902",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1899",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1896",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1893",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1890",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1880",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1876",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1864",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1863",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1862",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1859",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1167",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "275",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2679",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2677",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2609",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2608",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2605",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2604",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2603",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2602",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2601",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2600",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2599",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2597",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2596",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2592",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2591",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2590",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2589",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2421",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2418",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2416",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2380",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2379",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2378",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2377",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2376",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2375",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2374",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2373",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2372",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2371",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2370",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2369",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2366",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2365",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2364",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2363",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2362",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2361",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2360",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2359",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2358",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2357",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2356",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2355",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2354",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2353",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2352",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2351",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2350",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2349",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2348",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2347",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2346",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2345",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2344",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2342",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2341",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2340",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2339",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2338",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2337",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2336",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2335",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2334",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2328",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2323",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2034",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2001",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1983",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1877",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1873",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1872",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1871",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1761",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1759",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1758",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1756",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1754",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1750",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1749",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1748",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1740",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1519",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1215",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1214",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1212",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1195",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1192",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1190",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1083",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "274",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2594",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2593",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1858",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1849",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1848",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1847",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1846",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "58",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "50",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "44",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "39",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "33",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "12",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "9",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1851",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1850",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "5",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2692",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2690",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2662",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2657",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2656",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2649",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2648",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2580",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2576",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2575",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2574",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2573",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2572",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2570",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2569",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2568",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2565",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2561",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2559",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2556",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2553",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2533",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2503",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2502",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2501",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2500",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2499",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2498",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2497",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2496",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2495",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2493",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2491",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2490",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2489",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2488",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2487",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2486",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2483",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2479",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2478",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2477",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2476",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2475",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2474",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2473",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2472",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2471",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2470",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2469",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2468",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2467",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2466",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2465",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2464",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2463",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2462",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2461",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2460",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2458",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2456",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2454",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2452",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2451",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2450",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2449",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2447",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2446",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2445",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2444",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2443",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2442",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2441",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2440",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2439",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2438",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2436",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2435",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2434",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2433",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2432",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2431",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2430",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2429",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2428",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2426",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2425",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2424",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2423",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2420",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2419",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2415",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2413",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1976",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1963",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1958",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1943",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1941",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1939",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1938",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1914",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1909",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1907",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1906",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1892",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1865",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1861",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1857",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1856",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1727",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1724",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1723",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1722",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1721",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1718",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1717",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1715",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1714",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1711",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1710",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1709",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "763",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "198",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "194",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "190",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "179",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "178",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "176",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "170",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "169",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "165",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "163",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "161",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "159",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "157",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "147",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2583",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2532",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1143",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "4",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2405",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2404",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2403",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2401",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2396",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1514",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1145",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1138",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1137",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "748",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "282",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "181",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "172",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "49",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "25",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2703",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2698",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2696",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2694",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2629",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2628",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2110",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1991",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1800",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1557",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1554",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1257",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1172",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1171",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1170",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1169",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1168",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1141",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1127",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1126",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1117",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1114",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1113",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1112",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1110",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1108",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1085",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1084",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1078",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1077",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1076",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1065",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1064",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1049",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1048",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1044",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1042",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1039",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1038",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1005",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "736",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "735",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "734",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "733",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "732",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "731",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "730",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "683",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "682",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "681",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "680",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "679",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "678",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "675",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "671",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "670",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "669",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "668",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "667",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "665",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "664",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "663",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "662",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "661",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "660",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "659",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "658",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "657",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "655",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "654",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "653",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "652",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "651",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "650",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "649",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "648",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "646",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "182",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "180",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "177",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "95",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "85",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "78",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "54",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "15",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "299",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "294",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "292",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "257",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "238",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "70",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "60",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "242",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "241",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "148",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "146",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2621",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2618",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2529",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2517",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2514",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2510",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2506",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "154",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "99",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "37",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "34",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "26",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "10",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2535",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "229",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "218",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "186",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "184",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "124",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "120",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "40",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2167",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1956",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1937",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1895",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "145",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "129",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2485",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2482",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2457",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1940",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1560",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "201",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "195",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "192",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "191",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "188",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "185",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2587",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2549",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2546",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2027",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "121",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "266",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2636",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2630",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2626",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2528",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2526",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2520",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2519",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2516",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2515",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2513",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "2507",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1290",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1289",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1140",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "1139",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "831",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "203",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "156",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "152",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "150",
+      "status": "source_unavailable",
+      "reason": "Manba saytida hujjat sahifasi xato qaytarmoqda."
+    },
+    {
+      "id": "149",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "138",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "128",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "117",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "111",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "103",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "82",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "79",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "66",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "48",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "42",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "30",
+      "status": "ready",
+      "issues": []
+    },
+    {
+      "id": "22",
+      "status": "ready",
+      "issues": []
+    }
+  ],
+  "downloaded_unique": 668,
+  "new_ready_documents": 258,
+  "live_telegram": "not_run",
+  "cycle_complete": true,
+  "cycle_scope": "Remaining 41 leaf categories: download, menu integration, offline generation and Word rendering",
+  "new_catalog_documents": 259,
+  "total_catalog_documents": 670,
+  "ready_documents": 668,
+  "empty_sections": [
+    "court.0.4",
+    "court.1.1",
+    "court.1.5",
+    "court.3"
+  ],
+  "tests_passed": 53,
+  "visual_summary": {
+    "date": "2026-10-14",
+    "renderer": "Microsoft Word 16 PDF export + Poppler PNG",
+    "synthetic_answers": true,
+    "rendered_documents": 668,
+    "rendered_pages": 1421,
+    "manually_reviewed_document_ids": [
+      "2703",
+      "2698",
+      "1991",
+      "25",
+      "2405",
+      "2404",
+      "49",
+      "1172",
+      "679",
+      "1038",
+      "1039",
+      "2617",
+      "2548",
+      "2512",
+      "2636",
+      "1289",
+      "831",
+      "152",
+      "2517",
+      "37",
+      "26",
+      "1855",
+      "1741",
+      "1149",
+      "1148",
+      "850",
+      "215",
+      "2583",
+      "2532",
+      "1143",
+      "4",
+      "2",
+      "266",
+      "2678",
+      "2083",
+      "1133",
+      "1115",
+      "293",
+      "283",
+      "260",
+      "258",
+      "256",
+      "2667",
+      "297",
+      "296",
+      "255",
+      "253",
+      "2107",
+      "2006",
+      "1583",
+      "1511",
+      "1442",
+      "1358",
+      "2587",
+      "2549",
+      "2546",
+      "2027",
+      "121",
+      "2167",
+      "1956",
+      "1937",
+      "1895",
+      "145",
+      "129",
+      "148",
+      "146",
+      "2692",
+      "2656",
+      "2575",
+      "2569",
+      "2486",
+      "2476",
+      "2415",
+      "198",
+      "2560",
+      "1936",
+      "1924",
+      "1922",
+      "1920",
+      "1910",
+      "1853",
+      "1852",
+      "217",
+      "212",
+      "211",
+      "202",
+      "2535",
+      "229",
+      "218",
+      "186",
+      "184",
+      "124",
+      "120",
+      "40",
+      "2485",
+      "2482",
+      "2457",
+      "1940",
+      "1560",
+      "201",
+      "195",
+      "192",
+      "191",
+      "188",
+      "185",
+      "299",
+      "294",
+      "292",
+      "257",
+      "238",
+      "70",
+      "60",
+      "242",
+      "241",
+      "254",
+      "234",
+      "216",
+      "2084",
+      "267",
+      "265",
+      "259",
+      "225",
+      "189",
+      "2335",
+      "2336",
+      "33",
+      "39",
+      "67",
+      "2551",
+      "2375",
+      "1851",
+      "5"
+    ],
+    "manually_reviewed_pages": 296,
+    "blank_pages": 0,
+    "outside_page_characters": 0,
+    "near_edge_characters": 0,
+    "suspicious_glyphs": 0,
+    "live_telegram": "not_run",
+    "limitation": "Manual visual review covered 132 of 668 documents (296 of 1421 pages). Synthetic answers. Source pages 150 and 2538 returned HTTP 500. Pagination depends on answers and Word version. Source legal currency and live Telegram not verified."
+  },
+  "all_source_text_checks_passed": 668,
+  "unavailable_document_ids": [
+    "150",
+    "2538"
+  ]
+}

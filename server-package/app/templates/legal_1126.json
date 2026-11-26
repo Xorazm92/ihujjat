@@ -1,0 +1,907 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ЮРИДИК ШАХСЛАР УЧУН МИКРОҚАРЗ",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">н</span></p>\n</td>\n<td style=\" width: 226.30470914127px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}}да жойлашган {{7}} асосида фаолият юритаётган {{8}} банкининг (кейинги ўринларда – Банк) бошқарувчиси {{9}} бир томондан, ва {{7}} асосида фаолият кўрсатаётган {{16}}нинг номидан қатнашувчи {{17}} (кейинги ўринларда – Қарз олувчи), иккинчи томондан, мазкур Шартномани қуйидагилар ҳақида туздик.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "1-§. Шартнома предмети",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1. Банк ушбу Шартномада назарда тутилган шартлар асосида Қарз олувчига {{24}} микроқарз беради.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2. Микроқарз Банк томонидан {{25}} шаклида ажратилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3. Қарз олувчи томонидан олинган микроқарз ҳисобини юритиш учун Банк унга тегишли микроқарз ҳисобварағи очади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2-§. Шартнома қиймати",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4. Микроқарздан фойдаланганлик учун Қарз олувчи Банкка йиллик {{26}} фоиз ҳисобидан микроқарзнинг амалдаги қолдиғига ҳисобланган фоиз тўлайди. Микроқарз ушбу Шартнома шартларига мувофиқ ўз вақтида қайтарилиши лозим.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5. Микроқарз бўйича фоиз Банк томонидан ҳар куни ушбу Шартноманинг 4-бандида белгиланган фоиз ставкаси бўйича берилган санадан бошлаб амалдаги кунлар сонидан келиб чиққан ҳолда Қарз олувчининг микроқарз ҳисобварағи қолдиғига нисбатан ҳисоблаб борилади ва ҳар ойнинг 5-санасида ундирилади. Микроқарз тўлови дам олиш кунларига тўғри келса, ҳисобланган фоизни тўлаш дам олиш кунидан кейинги биринчи банк иш кунида, дам олиш кунларда ҳисобланган фоизни ҳисобга олган ҳолда, амалга оширилади. Микроқарз фоизи бўйича тўлов муддати ўтган қарздорлик вужудга келганда, Қарз олувчи тўлов муддати ўтказиб юборилган ҳар бир кун учун муддати ўтган фоиз қийматининг 0,5 фоизи, бироқ муддатида тўланмаган фоиз қийматининг 50 фоизидан ошмаган, миқдорда пеня тўлайди, пеня тўланиши Қарз олувчини муддати ўтган фоизни тўлашдан озод қилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3-§. Томонларнинг ҳуқуқ ва мажбуриятлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "6. Банк қуйидаги ҳуқуқларга эга:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) Қарз олувчининг тўловга лаёқатлилик қобилиятини янада тўлароқ таҳлил қилиш учун ундан қўшимча ҳужжатлар талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) микроқарз белгиланган муддатда сўндирилмаганда, микроқарз қайтарилиши юзасидан ушбу Шартнома шартларида белгиланган тегишли чораларни кўриш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Микроқарз олувчига етказиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) талабнома етказилгандан сўнг ўттиз кун ичида Қарз олувчи унда кўрсатилган талабларни лозим даражада бажармаганда, тегишли талаб билан судга мурожаат қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) микроқарз юзасидан асосий қарз ва фоиз бўйича муддати ўтган қарздорлик пайдо бўлганда, ушбу қарздорликни кафилдан акцептсиз тартибда ундириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{28}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "7. Банк қуйидаги мажбуриятларни ўз зиммасига олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) микроқарзни Микроқарз олувчига {{29}}гача бўлган муддатга бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) қарз олувчининг сўрови бўйича микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) микроқарзни муддатидан олдин ундириш сабаблари ҳақида Қарз олувчини хабардор этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) кредит бўйича муддати ўтказиб юборилган қарздорлик юзага келганда Қарз олувчи зиммасидаги қарз юки янада ошиб кетишининг олдини олиш мақсадида ушбу қарздорлик юзага келган санадан бошлаб 7 календарь куни давомида ҳар қандай алоқа боғлаш усулидан, шу жумладан электрон алоқа воситасидан фойдаланиб, Микроқарз олувчига муддати ўтказиб юборилган қарздорлик юзага келганлиги ҳақида кредитни қайтариш графигини илова қилган ҳолда хабар бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "д) қарз олувчини ушбу шартнома бўйича муддати ўтказиб юборилган қарздорликни қайтариш мажбуриятлари бажарилмаганлиги ҳолати, муддати, қиймати, таркиби ва оқибатлари ҳақида хабардор қилиш, Қарз олувчидан муддати ўтказиб юборилган қарздорлик юзага келиши сабаблари ҳақида сўраш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "е) қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Қарз олувчига етказиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{30}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "8. Қарз олувчи қуйидаги ҳуқуқларга эга:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) микроқарзнинг ўз вақтида ажратилишини талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) микроқарзни муддатидан олдин қайтариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) Микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилишни талаб қилиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "г) Банкдан ўз мажбуриятларини ижро қилишини талаб қилиш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{31}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "9. Қарз олувчи ўз зиммасига қуйидаги мажбуриятларни олади:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "а) микроқарз ажратилгунга қадар микроқарз таъминотига оид ҳужжатларни расмийлаштириш ва Банкка тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "б) микроқарз бўйича асосий қарз ва унга ҳисобланган фоизни ўз вақтида сўндириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "в) яшаш жойи, иш жойи, фамилияси ёки исми ва ушбу Шартнома бўйича мажбуриятлар бажарилишига таъсир кўрсатиши мумкин бўлган бошқа ҳолатларга оид ўзгаришлар тўғрисида ахборотни 5 (беш) банк иш куни мобайнида Банкка тақдим этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{32}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4-§. Томонларнинг жавобгарлиги",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "10. Томонлар ушбу Шартнома шартларини бажармаганда Ўзбекистон Республикаси қонун ҳужжатларига мувофиқ жавоб беради ва жаримага тортилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5-§. Низоларни ҳал қилиш",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "11. Томонлар ушбу Шартномадан келиб чиқувчи низоларни музокара йўли билан ҳал этишнинг барча зарур чораларини кўриш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "12. Низони музокара йўли билан ҳал этишнинг имкони бўлмаса, у Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ {{33}} судида ҳал қилинади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "6-§. Шартноманинг бошқа шартлари",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "13. Ушбу Шартноманинг иловалари унинг ажралмас қисми ҳисобланади. Банк қарз олувчи учун ушбу шартнома бўйича асосий қарзни қайтаришнинг ва ҳисобланган фоизни тўлашнинг масофадан туриб амалга ошириш имкониятини яратади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "14. Қарз олувчи вафот этганда унинг ҳуқуқ ва мажбуриятлари Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ ҳал этилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "15. Мазкур Шартнома у имзоланган кундан бошлаб то Қарз олувчи томонидан ушбу Шартнома мажбуриятлари тўлиқ бажарилгунга қадар амал қилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "16. Мазкур Шартноманинг бекор қилиниши томонларни у бекор қилингунга қадар билдирилган ўзаро даъволарни (талабларни) қондириш мажбуриятидан озод қилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "17. Ушбу Шартномага киритиладиган ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилиб, томонларнинг ваколатли вакиллари томонидан имзоланганда қонуний кучга эга бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "18. Мазкур Шартномада кўзда тутилмаган ҳолат юзасидан Ўзбекистон Республикаси қонунчилик ҳужжатлари қўлланилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "7-§. Томонларнинг почта манзиллари ва реквизитлари",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк:</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарз олувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Юридик манзил: </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг жойлашган манзили</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Юридик манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижарага берувчининг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб рақами: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг банк коди</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 6=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Бошқарувчи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк бошқарувчисининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span></p>\n</td>\n<td style=\"border: 0; width: 103.64542936288px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">_________</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 188.47645429363px;\" 6=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарз олувчи: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчи юридик шахснинг раҳбари Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 103.24653739612px;\" 6=\"\">\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 103.64542936288px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">(имзо, М.Ў)</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 188.47645429363px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 103.24653739612px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">(имзо, М.Ў)</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Қарз олувчи:"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Юридик манзил: {{6}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Юридик манзил: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб-китоб рақами: {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Ҳисоб рақами: {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк коди: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Банк коди: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон рақами: {{13}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 2,
+            "rowspan": 1,
+            "text": "Телефон телефон: {{22}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Бошқарувчи:{{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "_________"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Қарз олувчи: {{17}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "________"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(имзо, М.Ў)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": ""
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "(имзо, М.Ў)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Банкнинг жойлашган манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Банкга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Банк бошқарувчисининг Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Банк коди",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Банкнинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "15",
+      "label": "Қарз олувчига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "16",
+      "label": "Қарз олувчи юридик шахснинг номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Қарз олувчи юридик шахснинг раҳбари Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Қарз олувчининг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Қарз олувчининг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Қарз олувчининг банк коди",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Қарз олувчининг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Қарз олувчининг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: олинаётган қарз маблағининг миқдори сўз ва ҳарфлар билан ҳамда миллий валюта ёки хорижий валютада олинаётганлиги кўрсатилади",
+      "id": "24",
+      "label": "Қарз олувчига Банк томонидан берилаётган қарзнинг умумий миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: нақд пулсиз, филиалда очилган пластик карта бўйича махсус ҳисобварағига ўтказиш йўли билан ёки нақд пулда ўтказиш тури кўрсатилади",
+      "id": "25",
+      "label": "Қарз олувчига қарз миқдорини ўтказиб бериш шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "26",
+      "label": "Қарз олувчининг микорқарздан фойдаланагнлик учун йиллик тўлов миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Муддати ўтказилган қарз тўлови учун жарима миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "28",
+      "label": "Банкнинг бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Микроқарзни Қарз олувчига бериш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "30",
+      "label": "Банкнинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "31",
+      "label": "Қарз олувчининг бошқа ҳуқуқлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Қарз олувчининг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Низо келиб чиққан ҳолда тарафлар мурожаат қиладиган суд номи",
+      "options": []
+    }
+  ],
+  "full_text": "ЮРИДИК ШАХСЛАР УЧУН МИКРОҚАРЗ\n ШАРТНОМАСИ\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \n{{6}}да жойлашган {{7}} асосида фаолият юритаётган {{8}} банкининг (кейинги ўринларда – Банк) бошқарувчиси {{9}} бир томондан, ва {{7}} асосида фаолият кўрсатаётган {{16}}нинг номидан қатнашувчи {{17}} (кейинги ўринларда – Қарз олувчи), иккинчи томондан, мазкур Шартномани қуйидагилар ҳақида туздик. \n \n1-§. Шартнома предмети\n \n1. Банк ушбу Шартномада назарда тутилган шартлар асосида Қарз олувчига {{24}} микроқарз беради.\n2. Микроқарз Банк томонидан {{25}} шаклида ажратилади. \n3. Қарз олувчи томонидан олинган микроқарз ҳисобини юритиш учун Банк унга тегишли микроқарз ҳисобварағи очади. \n \n2-§. Шартнома қиймати\n \n4. Микроқарздан фойдаланганлик учун Қарз олувчи Банкка йиллик {{26}} фоиз ҳисобидан микроқарзнинг амалдаги қолдиғига ҳисобланган фоиз тўлайди. Микроқарз ушбу Шартнома шартларига мувофиқ ўз вақтида қайтарилиши лозим. \n5. Микроқарз бўйича фоиз Банк томонидан ҳар куни ушбу Шартноманинг 4-бандида белгиланган фоиз ставкаси бўйича берилган санадан бошлаб амалдаги кунлар сонидан келиб чиққан ҳолда Қарз олувчининг микроқарз ҳисобварағи қолдиғига нисбатан ҳисоблаб борилади ва ҳар ойнинг 5-санасида ундирилади. Микроқарз тўлови дам олиш кунларига тўғри келса, ҳисобланган фоизни тўлаш дам олиш кунидан кейинги биринчи банк иш кунида, дам олиш кунларда ҳисобланган фоизни ҳисобга олган ҳолда, амалга оширилади. Микроқарз фоизи бўйича тўлов муддати ўтган қарздорлик вужудга келганда, Қарз олувчи тўлов муддати ўтказиб юборилган ҳар бир кун учун муддати ўтган фоиз қийматининг 0,5 фоизи, бироқ муддатида тўланмаган фоиз қийматининг 50 фоизидан ошмаган, миқдорда пеня тўлайди, пеня тўланиши Қарз олувчини муддати ўтган фоизни тўлашдан озод қилмайди.\n \n3-§. Томонларнинг ҳуқуқ ва мажбуриятлари\n \n6. Банк қуйидаги ҳуқуқларга эга: \nа) Қарз олувчининг тўловга лаёқатлилик қобилиятини янада тўлароқ таҳлил қилиш учун ундан қўшимча ҳужжатлар талаб қилиш; \nб) микроқарз белгиланган муддатда сўндирилмаганда, микроқарз қайтарилиши юзасидан ушбу Шартнома шартларида белгиланган тегишли чораларни кўриш; \nв) Қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Микроқарз олувчига етказиш; \nг) талабнома етказилгандан сўнг ўттиз кун ичида Қарз олувчи унда кўрсатилган талабларни лозим даражада бажармаганда, тегишли талаб билан судга мурожаат қилиш; \nд) микроқарз юзасидан асосий қарз ва фоиз бўйича муддати ўтган қарздорлик пайдо бўлганда, ушбу қарздорликни кафилдан акцептсиз тартибда ундириш; \n{{28}}\n7. Банк қуйидаги мажбуриятларни ўз зиммасига олади: \nа) микроқарзни Микроқарз олувчига {{29}}гача бўлган муддатга бериш; \nб) қарз олувчининг сўрови бўйича микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилиш; \nв) микроқарзни муддатидан олдин ундириш сабаблари ҳақида Қарз олувчини хабардор этиш; \nг) кредит бўйича муддати ўтказиб юборилган қарздорлик юзага келганда Қарз олувчи зиммасидаги қарз юки янада ошиб кетишининг олдини олиш мақсадида ушбу қарздорлик юзага келган санадан бошлаб 7 календарь куни давомида ҳар қандай алоқа боғлаш усулидан, шу жумладан электрон алоқа воситасидан фойдаланиб, Микроқарз олувчига муддати ўтказиб юборилган қарздорлик юзага келганлиги ҳақида кредитни қайтариш графигини илова қилган ҳолда хабар бериш; \nд) қарз олувчини ушбу шартнома бўйича муддати ўтказиб юборилган қарздорликни қайтариш мажбуриятлари бажарилмаганлиги ҳолати, муддати, қиймати, таркиби ва оқибатлари ҳақида хабардор қилиш, Қарз олувчидан муддати ўтказиб юборилган қарздорлик юзага келиши сабаблари ҳақида сўраш; \nе) қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Қарз олувчига етказиш.\n{{30}}\n8. Қарз олувчи қуйидаги ҳуқуқларга эга: \nа) микроқарзнинг ўз вақтида ажратилишини талаб қилиш; \nб) микроқарзни муддатидан олдин қайтариш; \nв) Микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилишни талаб қилиш;\nг) Банкдан ўз мажбуриятларини ижро қилишини талаб қилиш.\n{{31}}\n9. Қарз олувчи ўз зиммасига қуйидаги мажбуриятларни олади: \nа) микроқарз ажратилгунга қадар микроқарз таъминотига оид ҳужжатларни расмийлаштириш ва Банкка тақдим этиш; \nб) микроқарз бўйича асосий қарз ва унга ҳисобланган фоизни ўз вақтида сўндириш; \nв) яшаш жойи, иш жойи, фамилияси ёки исми ва ушбу Шартнома бўйича мажбуриятлар бажарилишига таъсир кўрсатиши мумкин бўлган бошқа ҳолатларга оид ўзгаришлар тўғрисида ахборотни 5 (беш) банк иш куни мобайнида Банкка тақдим этиш; \n{{32}}\n \n4-§. Томонларнинг жавобгарлиги\n \n10. Томонлар ушбу Шартнома шартларини бажармаганда Ўзбекистон Республикаси қонун ҳужжатларига мувофиқ жавоб беради ва жаримага тортилади. \n \n5-§. Низоларни ҳал қилиш\n \n11. Томонлар ушбу Шартномадан келиб чиқувчи низоларни музокара йўли билан ҳал этишнинг барча зарур чораларини кўриш мажбуриятини олади. \n12. Низони музокара йўли билан ҳал этишнинг имкони бўлмаса, у Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ {{33}} судида ҳал қилинади. \n \n6-§. Шартноманинг бошқа шартлари\n \n13. Ушбу Шартноманинг иловалари унинг ажралмас қисми ҳисобланади. Банк қарз олувчи учун ушбу шартнома бўйича асосий қарзни қайтаришнинг ва ҳисобланган фоизни тўлашнинг масофадан туриб амалга ошириш имкониятини яратади. \n14. Қарз олувчи вафот этганда унинг ҳуқуқ ва мажбуриятлари Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ ҳал этилади. \n15. Мазкур Шартнома у имзоланган кундан бошлаб то Қарз олувчи томонидан ушбу Шартнома мажбуриятлари тўлиқ бажарилгунга қадар амал қилади. \n16. Мазкур Шартноманинг бекор қилиниши томонларни у бекор қилингунга қадар билдирилган ўзаро даъволарни (талабларни) қондириш мажбуриятидан озод қилмайди. \n17. Ушбу Шартномага киритиладиган ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилиб, томонларнинг ваколатли вакиллари томонидан имзоланганда қонуний кучга эга бўлади. \n18. Мазкур Шартномада кўзда тутилмаган ҳолат юзасидан Ўзбекистон Республикаси қонунчилик ҳужжатлари қўлланилади. \n \n7-§. Томонларнинг почта манзиллари ва реквизитлари\n \n\n\n\nБанк:\n\n\n \n\n\nҚарз олувчи:\n\n\n\n\nЮридик манзил: {{6}}\n\n\n \n\n\nЮридик манзил: {{18}}\n\n\n\n\nҲисоб-китоб рақами: {{10}}\n\n\n \n\n\nҲисоб рақами: {{19}}\n\n\n\n\nБанк коди: {{11}}\n\n\n \n\n\nБанк коди: {{20}}\n\n\n\n\nСТИР: {{12}}\n\n\n \n\n\nСТИР: {{21}}\n\n\n\n\nТелефон рақами: {{13}}\n\n\n \n\n\nТелефон телефон: {{22}}\n\n\n\n\n \nБошқарувчи:{{9}} \n\n\n \n_________\n\n\n \n\n\n \nҚарз олувчи: {{17}}\n\n\n\n________\n\n\n\n\n \n\n\n(имзо, М.Ў)\n\n\n \n\n\n \n\n\n(имзо, М.Ў)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">ЮРИДИК ШАХСЛАР УЧУН МИКРОҚАРЗ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"margin-bottom: 0pt;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган вақт</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома рақами</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">н</span></p>\n</td>\n<td style=\" width: 226.30470914127px;\" 0=\"\">\n<p style=\"text-align: right; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Шартнома тузилган жой</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг жойлашган манзили</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">да жойлашган </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкга шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> асосида фаолият юритаётган</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> банкининг (кейинги ўринларда – Банк) бошқарувчиси </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк бошқарувчисининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> бир томондан, ва </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкга шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> асосида фаолият кўрсатаётган <span class=\"leading\"></span></span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчи юридик шахснинг номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">нинг номидан қатнашувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчи юридик шахснинг раҳбари Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> (кейинги ўринларда – Қарз олувчи), иккинчи томондан, мазкур Шартномани қуйидагилар ҳақида туздик. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">1-§. Шартнома предмети</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">1. Банк ушбу Шартномада назарда тутилган шартлар асосида Қарз олувчига </span><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчига Банк томонидан берилаётган қарзнинг умумий миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> микроқарз беради.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">2. Микроқарз Банк томонидан </span><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчига қарз миқдорини ўтказиб бериш шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> шаклида ажратилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">3. Қарз олувчи томонидан олинган микроқарз ҳисобини юритиш учун Банк унга тегишли микроқарз ҳисобварағи очади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">2-§. Шартнома қиймати</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">4. Микроқарздан фойдаланганлик учун Қарз олувчи Банкка йиллик </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг микорқарздан фойдаланагнлик учун йиллик тўлов миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> фоиз ҳисобидан микроқарзнинг амалдаги қолдиғига ҳисобланган фоиз тўлайди. Микроқарз ушбу Шартнома шартларига мувофиқ ўз вақтида қайтарилиши лозим. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">5. Микроқарз бўйича фоиз Банк томонидан ҳар куни ушбу Шартноманинг 4-бандида белгиланган фоиз ставкаси бўйича берилган санадан бошлаб амалдаги кунлар сонидан келиб чиққан ҳолда Қарз олувчининг микроқарз ҳисобварағи қолдиғига нисбатан ҳисоблаб борилади ва ҳар ойнинг 5-санасида ундирилади. Микроқарз тўлови дам олиш кунларига тўғри келса, ҳисобланган фоизни тўлаш дам олиш кунидан кейинги биринчи банк иш кунида, дам олиш кунларда ҳисобланган фоизни ҳисобга олган ҳолда, амалга оширилади. Микроқарз фоизи бўйича тўлов муддати ўтган қарздорлик вужудга келганда, Қарз олувчи тўлов муддати ўтказиб юборилган ҳар бир кун учун муддати ўтган фоиз қийматининг 0,5 фоизи, бироқ муддатида тўланмаган фоиз қийматининг 50 фоизидан ошмаган, миқдорда пеня тўлайди, пеня тўланиши Қарз олувчини муддати ўтган фоизни тўлашдан озод қилмайди.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">3-§. Томонларнинг ҳуқуқ ва мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">6. Банк қуйидаги ҳуқуқларга эга: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">а) Қарз олувчининг тўловга лаёқатлилик қобилиятини янада тўлароқ таҳлил қилиш учун ундан қўшимча ҳужжатлар талаб қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">б) микроқарз белгиланган муддатда сўндирилмаганда, микроқарз қайтарилиши юзасидан ушбу Шартнома шартларида белгиланган тегишли чораларни кўриш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">в) Қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Микроқарз олувчига етказиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">г) талабнома етказилгандан сўнг ўттиз кун ичида Қарз олувчи унда кўрсатилган талабларни лозим даражада бажармаганда, тегишли талаб билан судга мурожаат қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">д) микроқарз юзасидан асосий қарз ва фоиз бўйича муддати ўтган қарздорлик пайдо бўлганда, ушбу қарздорликни кафилдан акцептсиз тартибда ундириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">7. Банк қуйидаги мажбуриятларни ўз зиммасига олади: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">а) микроқарзни Микроқарз олувчига </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Микроқарзни Қарз олувчига бериш муддати </span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">гача бўлган муддатга бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">б) қарз олувчининг сўрови бўйича микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">в) микроқарзни муддатидан олдин ундириш сабаблари ҳақида Қарз олувчини хабардор этиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">г) кредит бўйича муддати ўтказиб юборилган қарздорлик юзага келганда Қарз олувчи зиммасидаги қарз юки янада ошиб кетишининг олдини олиш мақсадида ушбу қарздорлик юзага келган санадан бошлаб 7 календарь куни давомида ҳар қандай алоқа боғлаш усулидан, шу жумладан электрон алоқа воситасидан фойдаланиб, Микроқарз олувчига муддати ўтказиб юборилган қарздорлик юзага келганлиги ҳақида кредитни қайтариш графигини илова қилган ҳолда хабар бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">д) қарз олувчини ушбу шартнома бўйича муддати ўтказиб юборилган қарздорликни қайтариш мажбуриятлари бажарилмаганлиги ҳолати, муддати, қиймати, таркиби ва оқибатлари ҳақида хабардор қилиш, Қарз олувчидан муддати ўтказиб юборилган қарздорлик юзага келиши сабаблари ҳақида сўраш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">е) қарз олувчи томонидан ушбу шартнома бўйича асосий қарзни қайтариш ва ҳисобланган фоизни тўлаш муддати бузилганда низони судгача ҳал қилиш юзасидан ўз талабномасини Қарз олувчига етказиш.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">8. Қарз олувчи қуйидаги ҳуқуқларга эга: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">а) микроқарзнинг ўз вақтида ажратилишини талаб қилиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">б) микроқарзни муддатидан олдин қайтариш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">в) Микроқарз ҳисобварағининг ҳолатига оид кўчирмани тақдим қилишни талаб қилиш;</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">г) Банкдан ўз мажбуриятларини ижро қилишини талаб қилиш.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-31\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг бошқа ҳуқуқлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">9. Қарз олувчи ўз зиммасига қуйидаги мажбуриятларни олади: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">а) микроқарз ажратилгунга қадар микроқарз таъминотига оид ҳужжатларни расмийлаштириш ва Банкка тақдим этиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">б) микроқарз бўйича асосий қарз ва унга ҳисобланган фоизни ўз вақтида сўндириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">в) яшаш жойи, иш жойи, фамилияси ёки исми ва ушбу Шартнома бўйича мажбуриятлар бажарилишига таъсир кўрсатиши мумкин бўлган бошқа ҳолатларга оид ўзгаришлар тўғрисида ахборотни 5 (беш) банк иш куни мобайнида Банкка тақдим этиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг бошқа мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">4-§. Томонларнинг жавобгарлиги</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">10. Томонлар ушбу Шартнома шартларини бажармаганда Ўзбекистон Республикаси қонун ҳужжатларига мувофиқ жавоб беради ва жаримага тортилади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">5-§. Низоларни ҳал қилиш</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">11. Томонлар ушбу Шартномадан келиб чиқувчи низоларни музокара йўли билан ҳал этишнинг барча зарур чораларини кўриш мажбуриятини олади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">12. Низони музокара йўли билан ҳал этишнинг имкони бўлмаса, у Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Низо келиб чиққан ҳолда тарафлар мурожаат қиладиган суд номи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> судида ҳал қилинади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">6-§. Шартноманинг бошқа шартлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">13. Ушбу Шартноманинг иловалари унинг ажралмас қисми ҳисобланади. Банк қарз олувчи учун ушбу шартнома бўйича асосий қарзни қайтаришнинг ва ҳисобланган фоизни тўлашнинг масофадан туриб амалга ошириш имкониятини яратади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">14. Қарз олувчи вафот этганда унинг ҳуқуқ ва мажбуриятлари Ўзбекистон Республикаси қонунчилик ҳужжатларига мувофиқ ҳал этилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">15. Мазкур Шартнома у имзоланган кундан бошлаб то Қарз олувчи томонидан ушбу Шартнома мажбуриятлари тўлиқ бажарилгунга қадар амал қилади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">16. Мазкур Шартноманинг бекор қилиниши томонларни у бекор қилингунга қадар билдирилган ўзаро даъволарни (талабларни) қондириш мажбуриятидан озод қилмайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">17. Ушбу Шартномага киритиладиган ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилиб, томонларнинг ваколатли вакиллари томонидан имзоланганда қонуний кучга эга бўлади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">18. Мазкур Шартномада кўзда тутилмаган ҳолат юзасидан Ўзбекистон Республикаси қонунчилик ҳужжатлари қўлланилади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">7-§. Томонларнинг почта манзиллари ва реквизитлари</span></p>\n<p>&nbsp;</p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Банк:</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 0=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 0=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарз олувчи:</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Юридик манзил: </span><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг жойлашган манзили</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 1=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 1=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Юридик манзил: </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб-китоб рақами: </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ижарага берувчининг ҳисоб рақами </span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 2=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 2=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Ҳисоб рақами: </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 3=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 3=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк коди:</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\"> </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг банк коди</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 4=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 4=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td colspan=\"2\" style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон рақами: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банкнинг телефон рақами</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 5=\"\">\n<p>&nbsp;</p>\n</td>\n<td colspan=\"2\" style=\"border: 0; width: 291.72299168975px;\" 5=\"\">\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Телефон телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчининг телефон рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 6=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Бошқарувчи</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\">:<span class=\"leading\"></span></span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Банк бошқарувчисининг Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 14pt;\"> </span></p>\n</td>\n<td style=\"border: 0; width: 103.64542936288px;\" 6=\"\">\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">_________</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 6=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 188.47645429363px;\" 6=\"\">\n<p>&nbsp;</p>\n<p><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">Қарз олувчи: </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 14pt;\">Қарз олувчи юридик шахснинг раҳбари Ф.И.О.си</span></p>\n</td>\n<td style=\"border: 0; width: 103.24653739612px;\" 6=\"\">\n<p></p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 14pt; font-weight: bold;\">________</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 207.02493074792px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 103.64542936288px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">(имзо, М.Ў)</span></p>\n</td>\n<td style=\"border: 0; width: 18.880886426593px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 188.47645429363px;\" 7=\"\">\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 103.24653739612px;\" 7=\"\">\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\">(имзо, М.Ў)</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/1126",
+  "title": "Юридик шахслар учун микроқарз шартномаси",
+  "retrieved": "2026-10-14",
+  "id": "1126",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган вақт",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Банкнинг жойлашган манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Банкга шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Банкнинг номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Банк бошқарувчисининг Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Ижарага берувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Банк коди",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Банкнинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Банкнинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Масалан: Устав, Низом ёки ишончнома",
+      "id": "15",
+      "label": "Қарз олувчига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "16",
+      "label": "Қарз олувчи юридик шахснинг номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Қарз олувчи юридик шахснинг раҳбари Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Қарз олувчининг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Қарз олувчининг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Қарз олувчининг банк коди",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Қарз олувчининг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Қарз олувчининг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: олинаётган қарз маблағининг миқдори сўз ва ҳарфлар билан ҳамда миллий валюта ёки хорижий валютада олинаётганлиги кўрсатилади",
+      "id": "24",
+      "label": "Қарз олувчига Банк томонидан берилаётган қарзнинг умумий миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: нақд пулсиз, филиалда очилган пластик карта бўйича махсус ҳисобварағига ўтказиш йўли билан ёки нақд пулда ўтказиш тури кўрсатилади",
+      "id": "25",
+      "label": "Қарз олувчига қарз миқдорини ўтказиб бериш шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "26",
+      "label": "Қарз олувчининг микорқарздан фойдаланагнлик учун йиллик тўлов миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Муддати ўтказилган қарз тўлови учун жарима миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "28",
+      "label": "Банкнинг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Микроқарзни Қарз олувчига бериш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "30",
+      "label": "Банкнинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "31",
+      "label": "Қарз олувчининг бошқа ҳуқуқлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Қарз олувчининг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Низо келиб чиққан ҳолда тарафлар мурожаат қиладиган суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

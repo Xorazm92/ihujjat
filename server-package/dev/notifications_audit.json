@@ -1,0 +1,39 @@
+[
+  {
+    "id": "148",
+    "title": "Ходимларни ижтимоий қўллаб-қувватлаш тўғрисидаги билдиришнома",
+    "source": "https://yurxizmat.uz/uz/document/148",
+    "questions": 7,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "4",
+      "6"
+    ],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 38085,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "146",
+    "title": "Меҳнат интизомининг бузилиши сабабли айбдор ходимга нисбатан интизомий жазо қўллаш тўғрисида билдиришнома",
+    "source": "https://yurxizmat.uz/uz/document/146",
+    "questions": 10,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 37597,
+    "visual_check_report": "visual_check.json"
+  }
+]

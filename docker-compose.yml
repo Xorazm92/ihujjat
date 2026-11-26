@@ -1,0 +1,45 @@
+# Ishga tushirish: docker compose up -d --build
+# Ma'lumotlar: ./server-package/runtime (baza, sozlamalar, zaxiralar) — konteynerga /data sifatida ulanadi.
+x-common: &common
+  build: .
+  image: ihujjat:latest
+  env_file: .env
+  environment:
+    BOT_RUNTIME_DIR: /data
+  volumes:
+    - ./server-package/runtime:/data
+  restart: unless-stopped
+  logging:
+    driver: json-file
+    options: { max-size: "10m", max-file: "5" }
+
+services:
+  web:
+    <<: *common
+    environment:
+      BOT_RUNTIME_DIR: /data
+      # Host'dagi HTTPS proksi (Caddy/nginx) konteynerga Docker shlyuzi orqali ulanadi — faqat unga ishoniladi
+      # (X-Forwarded-For faqat shu manzildan o‘qiladi; audit H1). Tarmoq quyida qat'iy belgilangan.
+      WEB_TRUSTED_PROXIES: 172.31.250.1/32
+    ports:
+      - "127.0.0.1:8888:8888"     # faqat lokal: tashqariga HTTPS proksi (deploy/Caddyfile) orqali
+  bot:
+    <<: *common
+    command: ["python", "run_local.py"]
+    healthcheck: { disable: true }
+    depends_on: [web]
+  monitor:
+    <<: *common
+    command: ["python", "run_monitor.py"]
+    environment:
+      BOT_RUNTIME_DIR: /data
+      MONITOR_WEB_URL: http://web:8888/api/health
+    healthcheck: { disable: true }
+    depends_on: [web]
+
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 172.31.250.0/24
+          gateway: 172.31.250.1

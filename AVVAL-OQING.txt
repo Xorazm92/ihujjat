@@ -1,0 +1,20 @@
+﻿iHujjat — boshqa Windows noutbukga ko‘chirish
+
+Nusxa vaqti (Toshkent): 19.10.2026 11:02
+
+1. ZIPni fleshka yoki o‘zingizga tegishli xavfsiz yo‘l bilan yangi noutbukga ko‘chiring.
+2. To‘liq papkani ZIPdan chiqaring. ZIP ichidan bevosita ishga tushirmang. Masalan C:\iHujjat papkasiga chiqaring.
+3. 1-SOZLASH.cmd faylini ikki marta bosing. Bot tokenini yashirin maydonga kiriting.
+4. Eski noutbukdagi iHujjatni boshqaruv oynasidagi O‘chirish tugmasi bilan to‘xtating. Eski FinCo bot shu umumiy raqamlash bazasidan foydalansa, uni ham alohida bazada parallel ishlatmang: shartnoma raqamlari takrorlanishi mumkin. Bunday holda raqamlashni bir joyda saqlash yoki barcha bog‘liq botlarni birga ko‘chirish kerak.
+5. Sozlash oynasida eski nusxalar to‘xtatilgan bo‘lsa STOPPED deb yozing. Aks holda tasdiqlamang.
+6. iHujjat-boshqaruv.cmd ni ochib, Yoqish tugmasini bosing. Bot, Mini App, HTTPS tunnel va zaxiralash birga ishga tushadi. Yangi Mini App manzili avtomatik yoziladi.
+7. Telegramda /start bosing. Profil, balans, Firmalarim, Hujjatlarim va Maxsus bo‘limni tekshiring.
+8. To‘xtatish uchun boshqaruv oynasidagi O‘chirish tugmasini bosing. Keyingi safar faqat boshqaruv oynasi yetarli.
+
+Paket Windows x64 uchun Python va cloudflared bilan tayyorlandi. Codex o‘rnatilishi shart emas. Telegram va tunnel uchun internet kerak.
+Token, eski kompyuterning shifrlangan tokeni, jarayon PIDlari va jurnallar paketga kiritilmadi. Token yangi Windows hisobiga qayta shifrlanadi.
+Baza, foydalanuvchilar, balanslar, hujjatlar, roziliklar, shablonlar, xususiy firmalar, raqamlash, zaxiralar, logo, animatsiya va huquqiy matnlar kiritilgan.
+Eski FinCo servisining boshqa mijoz hujjatlari ko‘chirilmagan: hisoblagichlar va aynan iHujjat yaratgan maxsus hujjatlar olingan.
+
+MUHIM: bu hozirgi holat nusxasi. Paket tayyorlangandan keyin eski botda o‘zgarish bo‘lsa, yakuniy ko‘chirishdan oldin yangi nusxa tayyorlash kerak. Ikki kompyuterdagi bazalar avtomatik sinxronlanmaydi.
+ZIP foydalanuvchi ma’lumotlari va xususiy hujjatlarni o‘z ichiga oladi. Uni ommaga ulashmang.

@@ -1,0 +1,761 @@
+{
+  "blocks": [
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТРАНСПОРТ ЭКСПЕДИЦИЯСИ ШАРТНОМАСИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{2}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{3}}-сон"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "{{4}}"
+          }
+        ]
+      ],
+      "type": "table"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{6}} номидан {{7}} асосида ҳаракат қилувчи {{8}} бир томондан ва {{15}} номидан {{16}} асосида ҳаракат қилувчи {{17}}иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар:",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ШАРТНОМА ПРЕДМЕТИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "1.1. Мазкур шартнома бўйича Экспедитор ҳақ эвазига ва Мижоз ҳисобидан шартномада белгиланган юк ташиш билан боғлиқ хизматларни бажариш, Мижоз эса бажарилган хизматлар учун ҳақни тўлаш мажбуриятини олади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "2. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1. Экспедиторнинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.1. Ўзи ёки Мижоз танлаган транспортда ва йўналишда юк ташишни ташкил этиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.2. Мижоз ёки ўзининг номидан юк ташиш шартномаси (шартномалари)ни тузиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.3. Юкнинг жўнатилишини ва олинишини таъминлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.4. Юк ташиш билан боғлиқ бошқа барча ишларни бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.5. Экспорт ёки импорт учун талаб қилинадиган ҳужжатларни олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.6. Божхона расмиятчиликлари ёки ўзга расмиятчиликларни бажариш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.7. Юкнинг миқдорини ва ҳолатини текшириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.8. Юкни ортиш ва тушириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.9. Мижоз зиммасига юклатиладиган божлар, йиғимлар ва бошқа харажатларни тўлаш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.10. Юкни сақлаш, уни белгиланган манзилда олиш каби юкни етказиб бериш учун зарур бўлган ҳаракатларни амалга ошириш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.11. Мижоздан олинган ахборотдаги аниқланган камчиликлар ҳақида унга хабар қилиш, ахборот тўлиқ бўлмаганида эса, Мижоздан зарур маълумотларни талаб қилиб олиш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.1.12. Шартномада белгиланган бошқа операциялар ва хизматларни бажариш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{24}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2. Мижознинг мажбуриятлари:",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.1. Экспедиторнинг ўз мажбуриятларини бажариши учун ишончнома бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.2. Экспедиторга ҳужжатлар ҳамда юкнинг хоссалари, уни ташиш шартлари тўғрисидаги бошқа ахборотни, шунингдек экспедитор мазкур шартномада назарда тутилган вазифаларни бажариши учун зарур бўлган бошқа ахборотни бериш;",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "2.2.3. Экспедитор томонидан бажарилган хизматлар учун ҳақни шартноманинг 3.1 ва 3.2-бандларида кўрсатилган миқдор ва муддатларда тўлаш.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "{{25}}",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "3. ШАРТНОМА СУММАСИ ВА ҲИСОБ-КИТОБЛАР ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.1. Бажарилган хизматлар учун ҳақ {{26}} сўмни ташкил этади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.2. Мижоз шартноманинг 3.1-бандида кўрсатилган сумманинг {{27}} фоизи миқдорида тўловни олдиндан тўлов тартибида {{28}}гача амалга оширади. Қолган суммани шартнома мажбуриятлари тўлиқ бажарилгандан сўнг {{29}} кун ичида тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "3.3. Тарафлар ўртасида ҳисоб-китоблар {{30}} орқали амалга оширилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ ВА НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.1. Мазкур шартнома бўйича мажбуриятларни бажармаганлиги ёки лозим даражада бажармаганлиги учун Экспедитор Ўзбекистон Республикаси қонун ҳужжатлари қоидаларига мувофиқ белгиланадиган асосларда ва миқдорда жавобгар бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.2. Агар Экспедитор мажбуриятнинг бузилиши ташиш шартномалари тегишли равишда бажарилмаганлиги туфайли келиб чиққанини исботласа, Экспедиторнинг мижоз олдидаги жавобгарлиги тегишли ташувчи Экспедитор олдида жавобгар бўладиган қоидаларга мувофиқ белгиланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.3. Мижоз шартноманинг 2.2.2-бандида кўрсатилган ахборотни тақдим этиш мажбуриятини бузганлиги муносабати билан Экспедиторга етказилган зарар учун жавобгар бўлади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.4. Мазкур шартномани бажаришдан бир томонлама бош тортилганида, бу ҳақда маълум қилган тараф шартноманинг бекор қилиниши туфайли кўрилган зарарни иккинчи тарафга тўлайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.5. Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "4.6. Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар {{33}}да кўриб чиқилиши белгиланади. {{33}} судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "5. БОШҚА ШАРТЛАР",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.1. Мижоз шартноманинг 2.2.2-бандида кўрсатилган зарур ахборотни тақдим этмаган тақдирда, Экспедитор бундай ахборот тақдим этилгунга қадар тегишли мажбуриятларни ижро этишга киришмасликка ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.2. Экспедитор ўз мажбуриятларини бажаришга бошқа шахсларни жалб қилишга ҳақли. Мажбуриятни бажаришни учинчи шахс зиммасига юклаш Экспедиторни мазкур шартноманинг бажарилиши учун Мижоз олдидаги жавобгарликдан озод қилмайди.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.3. Мижоз ёки Экспедитор {{32}} олдин бошқа тарафни огоҳлантириб, шартномани бажаришдан бош тортишга ҳақли.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.4. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": false,
+      "center": false,
+      "text": "5.5. Шартнома икки нусхада тузилган бўлиб, бир хил юридик кучга эга ва тарафларга бир нусхадан берилади.",
+      "type": "paragraph"
+    },
+    {
+      "bold": true,
+      "center": true,
+      "text": "ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ",
+      "type": "paragraph"
+    },
+    {
+      "bordered": false,
+      "html": "<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЭКСПЕДИТОР:</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">МИЖОЗ:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг телефон рақами </span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси) номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг телефон рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p class=\"a8\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>",
+      "rows": [
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "ЭКСПЕДИТОР:"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "МИЖОЗ:"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{9}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Манзил: {{18}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк {{10}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Банк {{19}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{11}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Ҳ/Р: {{20}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{12}}"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "СТИР: {{21}}"
+          }
+        ],
+        [
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{13}}\n{{8}}\n\n(имзо, муҳр)"
+          },
+          {
+            "colspan": 1,
+            "rowspan": 1,
+            "text": "Телефон: {{22}}\n{{17}}\n\n(имзо, муҳр)"
+          }
+        ]
+      ],
+      "type": "table"
+    }
+  ],
+  "fields": [
+    {
+      "control": "input",
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "6",
+      "label": "Экспедитор (автотранспорт корхонаси) ташкилот номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Экспедитор (автотранспорт корхонаси) корхонасининг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "8",
+      "label": "Экспедитор (автотранспорт корхонаси) номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "9",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "10",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "11",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "12",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "13",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "15",
+      "label": "Мижоз (юридик шахс)нинг номи, ташкилий ҳуқуқий шакли",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Юридик шахснинг Устав, Низом ёки ишончнома асосида фаолият олиб бориши кўрсатилади",
+      "id": "16",
+      "label": "Мижоз (юридик шахс)нинг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз (юридик шахс)нинг номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "18",
+      "label": "Мижоз (юридик шахс)нинг манзили",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "19",
+      "label": "Мижоз (юридик шахс)нинг ҳисоб рақами жойлашган банк номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "20",
+      "label": "Мижоз (юридик шахс)нинг ҳисоб рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "21",
+      "label": "Мижоз (юридик шахс)нинг СТИР рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "22",
+      "label": "Мижоз (юридик шахс)нинг телефон рақами",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "24",
+      "label": "Экспедитор (автотранспорт корхонасининг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "25",
+      "label": "Мижоз (юридик шахс)нинг бошқа мажбуриятлари",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Маблағ миқдори рақам ва сўз билан ёзилиши лозим",
+      "id": "26",
+      "label": "Бажарилган хизматлар учун Мижоз томонидан тўланадиган маблағ миқдори",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "27",
+      "label": "Олдиндан тўланиши лозим бўлган маблағ миқдори (фоизда)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Аниқ сана кўрсатилади (сана)",
+      "id": "28",
+      "label": "Олдиндан тўланиши лозим бўлган маблағни тўлаш муддати",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "29",
+      "label": "Асосий суммани тўлаш муддати (сана)",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "Изоҳ: Нақд пуллар билан ёки нақд пулсиз ҳисоб-китоб тури кўрсатилади",
+      "id": "30",
+      "label": "Тарафлар ўртасида тўловларни амалга ошириш тури",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "33",
+      "label": "Тарафлар ўртасида келиб чиққан низоларни ҳал этиш юзасидан мурожаат қилинувчи суд номи",
+      "options": []
+    },
+    {
+      "control": "input",
+      "hint": "",
+      "id": "32",
+      "label": "Тарафлардан бири шартнома шартларини бажаришдан бош тортган ҳолларда иккинчи тарафни огоҳлантирувчи муддат",
+      "options": []
+    }
+  ],
+  "full_text": "ТРАНСПОРТ ЭКСПЕДИЦИЯСИ ШАРТНОМАСИ\n \n\n\n\n{{2}}\n\n\n{{3}}-сон\n\n\n{{4}}\n\n\n\n \n{{6}} номидан {{7}} асосида ҳаракат қилувчи {{8}} бир томондан ва {{15}} номидан {{16}} асосида ҳаракат қилувчи {{17}}иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар: \n \n\nШАРТНОМА ПРЕДМЕТИ\n \n1.1. Мазкур шартнома бўйича Экспедитор ҳақ эвазига ва Мижоз ҳисобидан шартномада белгиланган юк ташиш билан боғлиқ хизматларни бажариш, Мижоз эса бажарилган хизматлар учун ҳақни тўлаш мажбуриятини олади. \n\n2. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ\n\n2.1. Экспедиторнинг мажбуриятлари: \n2.1.1. Ўзи ёки Мижоз танлаган транспортда ва йўналишда юк ташишни ташкил этиш; \n2.1.2. Мижоз ёки ўзининг номидан юк ташиш шартномаси (шартномалари)ни тузиш; \n2.1.3. Юкнинг жўнатилишини ва олинишини таъминлаш; \n2.1.4. Юк ташиш билан боғлиқ бошқа барча ишларни бажариш; \n2.1.5. Экспорт ёки импорт учун талаб қилинадиган ҳужжатларни олиш; \n2.1.6. Божхона расмиятчиликлари ёки ўзга расмиятчиликларни бажариш; \n2.1.7. Юкнинг миқдорини ва ҳолатини текшириш; \n2.1.8. Юкни ортиш ва тушириш; \n2.1.9. Мижоз зиммасига юклатиладиган божлар, йиғимлар ва бошқа харажатларни тўлаш; \n2.1.10. Юкни сақлаш, уни белгиланган манзилда олиш каби юкни етказиб бериш учун зарур бўлган ҳаракатларни амалга ошириш; \n2.1.11. Мижоздан олинган ахборотдаги аниқланган камчиликлар ҳақида унга хабар қилиш, ахборот тўлиқ бўлмаганида эса, Мижоздан зарур маълумотларни талаб қилиб олиш; \n2.1.12. Шартномада белгиланган бошқа операциялар ва хизматларни бажариш. \n{{24}}\n2.2. Мижознинг мажбуриятлари: \n2.2.1. Экспедиторнинг ўз мажбуриятларини бажариши учун ишончнома бериш; \n2.2.2. Экспедиторга ҳужжатлар ҳамда юкнинг хоссалари, уни ташиш шартлари тўғрисидаги бошқа ахборотни, шунингдек экспедитор мазкур шартномада назарда тутилган вазифаларни бажариши учун зарур бўлган бошқа ахборотни бериш; \n2.2.3. Экспедитор томонидан бажарилган хизматлар учун ҳақни шартноманинг 3.1 ва 3.2-бандларида кўрсатилган миқдор ва муддатларда тўлаш. \n{{25}}\n \n3. ШАРТНОМА СУММАСИ ВА ҲИСОБ-КИТОБЛАР ТАРТИБИ\n\n3.1. Бажарилган хизматлар учун ҳақ {{26}} сўмни ташкил этади. \n3.2. Мижоз шартноманинг 3.1-бандида кўрсатилган сумманинг {{27}} фоизи миқдорида тўловни олдиндан тўлов тартибида {{28}}гача амалга оширади. Қолган суммани шартнома мажбуриятлари тўлиқ бажарилгандан сўнг {{29}} кун ичида тўлайди. \n3.3. Тарафлар ўртасида ҳисоб-китоблар {{30}} орқали амалга оширилади. \n \n4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ ВА НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ\n\n4.1. Мазкур шартнома бўйича мажбуриятларни бажармаганлиги ёки лозим даражада бажармаганлиги учун Экспедитор Ўзбекистон Республикаси қонун ҳужжатлари қоидаларига мувофиқ белгиланадиган асосларда ва миқдорда жавобгар бўлади. \n4.2. Агар Экспедитор мажбуриятнинг бузилиши ташиш шартномалари тегишли равишда бажарилмаганлиги туфайли келиб чиққанини исботласа, Экспедиторнинг мижоз олдидаги жавобгарлиги тегишли ташувчи Экспедитор олдида жавобгар бўладиган қоидаларга мувофиқ белгиланади. \n4.3. Мижоз шартноманинг 2.2.2-бандида кўрсатилган ахборотни тақдим этиш мажбуриятини бузганлиги муносабати билан Экспедиторга етказилган зарар учун жавобгар бўлади. \n4.4. Мазкур шартномани бажаришдан бир томонлама бош тортилганида, бу ҳақда маълум қилган тараф шартноманинг бекор қилиниши туфайли кўрилган зарарни иккинчи тарафга тўлайди. \n4.5. Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар. \n4.6. Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар {{33}}да кўриб чиқилиши белгиланади. {{33}} судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. \n \n5. БОШҚА ШАРТЛАР\n \n5.1. Мижоз шартноманинг 2.2.2-бандида кўрсатилган зарур ахборотни тақдим этмаган тақдирда, Экспедитор бундай ахборот тақдим этилгунга қадар тегишли мажбуриятларни ижро этишга киришмасликка ҳақли. \n5.2. Экспедитор ўз мажбуриятларини бажаришга бошқа шахсларни жалб қилишга ҳақли. Мажбуриятни бажаришни учинчи шахс зиммасига юклаш Экспедиторни мазкур шартноманинг бажарилиши учун Мижоз олдидаги жавобгарликдан озод қилмайди. \n5.3. Мижоз ёки Экспедитор {{32}} олдин бошқа тарафни огоҳлантириб, шартномани бажаришдан бош тортишга ҳақли. \n5.4. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.\n5.5. Шартнома икки нусхада тузилган бўлиб, бир хил юридик кучга эга ва тарафларга бир нусхадан берилади.\n \nТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ\n\n\n\nЭКСПЕДИТОР:\n\n\nМИЖОЗ:\n\n\n\n\nМанзил: {{9}}\n\n\nМанзил: {{18}}\n\n\n\n\nБанк {{10}}\n\n\nБанк {{19}}\n\n\n\n\nҲ/Р: {{11}}\n\n\nҲ/Р: {{20}}\n\n\n\n\nСТИР: {{12}}\n\n\nСТИР: {{21}}\n\n\n\n\nТелефон: {{13}}\n{{8}}\n\n(имзо, муҳр)\n \n\n\nТелефон: {{22}}\n{{17}}\n\n(имзо, муҳр)",
+  "html": "\n<style>.html-preview{width: 762px}</style><style>.html-preview{margin-top: 76px}</style><style>.html-preview{margin-bottom: 32px}</style><style>.html-preview{padding-left: 81px}</style><style>.html-preview{padding-right: 57px}</style><p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТРАНСПОРТ ЭКСПЕДИЦИЯСИ ШАРТНОМАСИ</span></p>\n<p>&nbsp;</p>\n<table>\n<tbody><tr>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-2\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган жой</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-3\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома рақами </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">-</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">с</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">о</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">н</span></p>\n</td>\n<td style=\" width: 207.09141274238px;\" 0=\"\">\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-4\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Шартнома тузилган сана</span></p>\n</td>\n</tr>\n</tbody></table>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-6\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси) ташкилот номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">номидан </span><span class=\"structures structure-7\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси) корхонасининг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-style: italic;\"> </span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">асосида ҳаракат қилувчи </span><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси) номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> бир томондан ва </span><span class=\"structures structure-15\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг номи, ташкилий ҳуқуқий шакли</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> номидан </span><span class=\"structures structure-16\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> асосида ҳаракат қилувчи </span><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">иккинчи томондан, қуйидагилар тўғрисида мазкур шартномани туздилар: </span></p>\n<p>&nbsp;</p>\n\n<p class=\"a8\" style=\" text-align: center; margin-bottom: 0pt;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ШАРТНОМА ПРЕДМЕТИ</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">1.1. Мазкур шартнома бўйича Экспедитор ҳақ эвазига ва Мижоз ҳисобидан шартномада белгиланган юк ташиш билан боғлиқ хизматларни бажариш, Мижоз эса бажарилган хизматлар учун ҳақни тўлаш мажбуриятини олади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">2. ТАРАФЛАРНИНГ МАЖБУРИЯТЛАРИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1. Экспедиторнинг мажбуриятлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.1. Ўзи ёки Мижоз танлаган транспортда ва йўналишда юк ташишни ташкил этиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.2. Мижоз ёки ўзининг номидан юк ташиш шартномаси (шартномалари)ни тузиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.3. Юкнинг жўнатилишини ва олинишини таъминлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.4. Юк ташиш билан боғлиқ бошқа барча ишларни бажариш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.5. Экспорт ёки импорт учун талаб қилинадиган ҳужжатларни олиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.6. Божхона расмиятчиликлари ёки ўзга расмиятчиликларни бажариш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.7. Юкнинг миқдорини ва ҳолатини текшириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.8. Юкни ортиш ва тушириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.9. Мижоз зиммасига юклатиладиган божлар, йиғимлар ва бошқа харажатларни тўлаш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.10. Юкни сақлаш, уни белгиланган манзилда олиш каби юкни етказиб бериш учун зарур бўлган ҳаракатларни амалга ошириш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.11. Мижоздан олинган ахборотдаги аниқланган камчиликлар ҳақида унга хабар қилиш, ахборот тўлиқ бўлмаганида эса, Мижоздан зарур маълумотларни талаб қилиб олиш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.1.12. Шартномада белгиланган бошқа операциялар ва хизматларни бажариш. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-24\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонасининг бошқа мажбуриятлари</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2. Мижознинг мажбуриятлари: </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2.1. Экспедиторнинг ўз мажбуриятларини бажариши учун ишончнома бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2.2. Экспедиторга ҳужжатлар ҳамда юкнинг хоссалари, уни ташиш шартлари тўғрисидаги бошқа ахборотни, шунингдек экспедитор мазкур шартномада назарда тутилган вазифаларни бажариши учун зарур бўлган бошқа ахборотни бериш; </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">2.2.3. Экспедитор томонидан бажарилган хизматлар учун ҳақни шартноманинг 3.1 ва 3.2-бандларида кўрсатилган миқдор ва муддатларда тўлаш. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span class=\"structures structure-25\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг бошқа мажбуриятлари</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">3. ШАРТНОМА СУММАСИ ВА ҲИСОБ-КИТОБЛАР ТАРТИБИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.1. Бажарилган хизматлар учун ҳақ </span><span class=\"structures structure-26\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Бажарилган хизматлар учун Мижоз томонидан тўланадиган маблағ миқдори</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> сўмни ташкил этади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.2. Мижоз шартноманинг 3.1-бандида кўрсатилган сумманинг </span><span class=\"structures structure-27\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Олдиндан тўланиши лозим бўлган маблағ миқдори (фоизда)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> фоизи миқдорида тўловни олдиндан тўлов тартибида </span><span class=\"structures structure-28\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Олдиндан тўланиши лозим бўлган маблағни тўлаш муддати</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">гача амалга оширади. Қолган суммани шартнома мажбуриятлари тўлиқ бажарилгандан сўнг </span><span class=\"structures structure-29\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Асосий суммани тўлаш муддати (сана)</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> кун ичида тўлайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">3.3. Тарафлар ўртасида ҳисоб-китоблар </span><span class=\"structures structure-30\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида тўловларни амалга ошириш тури</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> орқали амалга оширилади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">4. ТАРАФЛАРНИНГ ЖАВОБГАРЛИГИ ВА НИЗОЛАРНИ ҲАЛ ҚИЛИШ ТАРТИБИ</span></p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.1. Мазкур шартнома бўйича мажбуриятларни бажармаганлиги ёки лозим даражада бажармаганлиги учун Экспедитор Ўзбекистон Республикаси қонун ҳужжатлари қоидаларига мувофиқ белгиланадиган асосларда ва миқдорда жавобгар бўлади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.2. Агар Экспедитор мажбуриятнинг бузилиши ташиш шартномалари тегишли равишда бажарилмаганлиги туфайли келиб чиққанини исботласа, Экспедиторнинг мижоз олдидаги жавобгарлиги тегишли ташувчи Экспедитор олдида жавобгар бўладиган қоидаларга мувофиқ белгиланади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.3. Мижоз шартноманинг 2.2.2-бандида кўрсатилган ахборотни тақдим этиш мажбуриятини бузганлиги муносабати билан Экспедиторга етказилган зарар учун жавобгар бўлади. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.4. Мазкур шартномани бажаришдан бир томонлама бош тортилганида, бу ҳақда маълум қилган тараф шартноманинг бекор қилиниши туфайли кўрилган зарарни иккинчи тарафга тўлайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.5. Тарафлар ўз мажбуриятларини бажармаган ёки лозим даражада бажармаганликлари учун Ўзбекистон Республикасининг Фуқаролик кодекси ва бошқа қонун ҳужжатлари ҳамда мазкур шартномага мувофиқ жавобгар бўладилар. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">4.6. Тарафлар ўртасида келиб чиқадиган низолар тарафларнинг ўзаро келишуви асосида ҳал этилади. Тарафлар келишувга эришмаган тақдирда, мазкур шартноманинг тузилиши, унинг шартларининг ўзгариши, бузилиши, ижро этилиши, бекор бўлиши, тугатилиши ва ҳақиқийлиги юзасидан келиб чиқувчи барча низолар, келишмовчиликлар ва талаблар </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида келиб чиққан низоларни ҳал этиш юзасидан мурожаат қилинувчи суд номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">да кўриб чиқилиши белгиланади. </span><span class=\"structures structure-33\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлар ўртасида келиб чиққан низоларни ҳал этиш юзасидан мурожаат қилинувчи суд номи</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> судининг ҳал қилув қарори тарафлар учун қатъий ва мажбурий ҳисобланади. </span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">5. БОШҚА ШАРТЛАР</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.1. Мижоз шартноманинг 2.2.2-бандида кўрсатилган зарур ахборотни тақдим этмаган тақдирда, Экспедитор бундай ахборот тақдим этилгунга қадар тегишли мажбуриятларни ижро этишга киришмасликка ҳақли. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.2. Экспедитор ўз мажбуриятларини бажаришга бошқа шахсларни жалб қилишга ҳақли. Мажбуриятни бажаришни учинчи шахс зиммасига юклаш Экспедиторни мазкур шартноманинг бажарилиши учун Мижоз олдидаги жавобгарликдан озод қилмайди. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.3. Мижоз ёки Экспедитор </span><span class=\"structures structure-32\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Тарафлардан бири шартнома шартларини бажаришдан бош тортган ҳолларда иккинчи тарафни огоҳлантирувчи муддат</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> олдин бошқа тарафни огоҳлантириб, шартномани бажаришдан бош тортишга ҳақли. </span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.4. Ушбу шартномага ҳар қандай ўзгартириш ва қўшимчалар улар ёзма равишда тузилган ва тарафларнинг ваколатли шахслари томонидан имзоланган тақдирдагина ҳақиқий ҳисобланади.</span></p>\n<p style=\"text-align: justify; margin-bottom: 0pt; text-indent: 28.333333333333px;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">5.5. Шартнома икки нусхада тузилган бўлиб, бир хил юридик кучга эга ва тарафларга бир нусхадан берилади.</span></p>\n<p>&nbsp;</p>\n<p style=\"text-align: center;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ТАРАФЛАРНИНГ РЕКВИЗИТЛАРИ</span></p>\n<table style=\"table-layout: auto;\">\n<tbody><tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 0=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">ЭКСПЕДИТОР:</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 0=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">МИЖОЗ:</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 1=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-9\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг манзили</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 1=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Манзил:</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-18\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг манзили</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 2=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-10\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 2=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Банк</span><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\"> </span><span class=\"structures structure-19\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг ҳисоб рақами жойлашган банк номи</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 3=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-11\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 3=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Ҳ/Р: </span><span class=\"structures structure-20\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг ҳисоб рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 4=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-12\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг СТИР рақами</span></p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 4=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">СТИР: </span><span class=\"structures structure-21\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг СТИР рақами</span></p>\n</td>\n</tr>\n<tr>\n<td style=\"border: 0; width: 310.60387811634px;\" 5=\"\">\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-13\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси)нинг телефон рақами </span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-8\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Экспедитор (автотранспорт корхонаси) номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p>&nbsp;</p>\n</td>\n<td style=\"border: 0; width: 310.6703601108px;\" 5=\"\">\n<p class=\"a8\" style=\" text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt; font-weight: bold;\">Телефон: </span><span class=\"structures structure-22\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг телефон рақами</span></p>\n<p style=\"text-align: justify;\"><span class=\"structures structure-17\" style=\"font-family: 'Times New Roman'; font-size: 12pt;\">Мижоз (юридик шахс)нинг номидан иш олиб борувчи шахс лавозими, Ф.И.О.си</span></p>\n<p style=\"text-align: justify;\"></p>\n<p style=\"text-align: justify;\"><span style=\"font-family: 'Times New Roman'; font-size: 12pt;\">(имзо, муҳр)</span></p>\n<p class=\"a8\" style=\" text-align: justify;\"></p>\n</td>\n</tr>\n</tbody></table>\n<p style=\"text-align: justify; margin-bottom: 0pt;\"></p>\n\n                    ",
+  "source": "https://yurxizmat.uz/uz/document/681",
+  "title": "Транспорт экспедицияси шартномаси",
+  "id": "681",
+  "retrieved": "2026-10-14",
+  "form_groups": [
+    {
+      "hint": "",
+      "id": "2",
+      "label": "Шартнома тузилган жой",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "3",
+      "label": "Шартнома рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "4",
+      "label": "Шартнома тузилган сана",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "6",
+      "label": "Экспедитор (автотранспорт корхонаси) ташкилот номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Масалан Устав, Низом ёки ишончнома",
+      "id": "7",
+      "label": "Экспедитор (автотранспорт корхонаси) корхонасининг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "8",
+      "label": "Экспедитор (автотранспорт корхонаси) номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "9",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "10",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "11",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "12",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "13",
+      "label": "Экспедитор (автотранспорт корхонаси)нинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "15",
+      "label": "Мижоз (юридик шахс)нинг номи, ташкилий ҳуқуқий шакли",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Юридик шахснинг Устав, Низом ёки ишончнома асосида фаолият олиб бориши кўрсатилади",
+      "id": "16",
+      "label": "Мижоз (юридик шахс)нинг вакилига шартнома тузиш ҳуқуқини берувчи ҳужжат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "17",
+      "label": "Мижоз (юридик шахс)нинг номидан иш олиб борувчи шахс лавозими, Ф.И.О.си",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "18",
+      "label": "Мижоз (юридик шахс)нинг манзили",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "19",
+      "label": "Мижоз (юридик шахс)нинг ҳисоб рақами жойлашган банк номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "20",
+      "label": "Мижоз (юридик шахс)нинг ҳисоб рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "21",
+      "label": "Мижоз (юридик шахс)нинг СТИР рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "22",
+      "label": "Мижоз (юридик шахс)нинг телефон рақами",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "24",
+      "label": "Экспедитор (автотранспорт корхонасининг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "25",
+      "label": "Мижоз (юридик шахс)нинг бошқа мажбуриятлари",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Маблағ миқдори рақам ва сўз билан ёзилиши лозим",
+      "id": "26",
+      "label": "Бажарилган хизматлар учун Мижоз томонидан тўланадиган маблағ миқдори",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "27",
+      "label": "Олдиндан тўланиши лозим бўлган маблағ миқдори (фоизда)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Аниқ сана кўрсатилади (сана)",
+      "id": "28",
+      "label": "Олдиндан тўланиши лозим бўлган маблағни тўлаш муддати",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "29",
+      "label": "Асосий суммани тўлаш муддати (сана)",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "Изоҳ: Нақд пуллар билан ёки нақд пулсиз ҳисоб-китоб тури кўрсатилади",
+      "id": "30",
+      "label": "Тарафлар ўртасида тўловларни амалга ошириш тури",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "33",
+      "label": "Тарафлар ўртасида келиб чиққан низоларни ҳал этиш юзасидан мурожаат қилинувчи суд номи",
+      "parent": "element-parent-0 ",
+      "radios": []
+    },
+    {
+      "hint": "",
+      "id": "32",
+      "label": "Тарафлардан бири шартнома шартларини бажаришдан бош тортган ҳолларда иккинчи тарафни огоҳлантирувчи муддат",
+      "parent": "element-parent-0 ",
+      "radios": []
+    }
+  ]
+}

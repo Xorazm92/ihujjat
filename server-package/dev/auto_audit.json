@@ -1,0 +1,55 @@
+[
+  {
+    "id": "2617",
+    "title": "Автомобил транспортида йўловчиларни ташиш шартномаси",
+    "source": "https://yurxizmat.uz/uz/document/2617",
+    "questions": 24,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_sample_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 40033,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "2548",
+    "title": "Автотранспорт воситасини қисқа муддатли ижарага бериш шартномаси",
+    "source": "https://yurxizmat.uz/uz/document/2548",
+    "questions": 28,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [
+      "33"
+    ],
+    "recovered_source_fields": [],
+    "visual_check": "manual_sample_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 42088,
+    "visual_check_report": "visual_check.json"
+  },
+  {
+    "id": "2512",
+    "title": "ГАРОВГА ҚЎЙИЛАЁТГАН ТРАНСПОРТ ВОСИТАЛАРИНИ КОМПЛEКС СУҒУРТАЛАШ ШАРТНОМАСИ",
+    "source": "https://yurxizmat.uz/uz/document/2512",
+    "questions": 23,
+    "status": "offline_verified",
+    "issues": [],
+    "unused_source_fields": [],
+    "recovered_source_fields": [],
+    "visual_check": "manual_sample_reviewed",
+    "live_telegram": "not_run",
+    "source_adjustments": [],
+    "omitted_radio_questions": [],
+    "missing_text_nodes": [],
+    "docx_bytes": 40522,
+    "visual_check_report": "visual_check.json"
+  }
+]
