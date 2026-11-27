@@ -18,6 +18,7 @@ from pathlib import Path
 from ..config import Settings
 
 TRANSIENT_SOURCES = {"network", "telegram-api", "poll-loop"}
+MONITOR_USER_AGENT = "iHujjat-monitor/1.0 (+health-check)"
 
 
 def _tolerate_missing_numbering() -> None:
@@ -67,7 +68,9 @@ def prepare(settings: Settings):
             url = web
         elif public and url == public + "/health":
             url = public + "/api/health"
-        with urllib.request.urlopen(url, timeout=8) as response:
+        # Cloudflare standart "Python-urllib/x.y" ni bot deb 403 qaytaradi — o‘z nomimiz bilan so‘raymiz.
+        request = urllib.request.Request(url, headers={"User-Agent": MONITOR_USER_AGENT, "Accept": "application/json"})
+        with urllib.request.urlopen(request, timeout=8) as response:
             return json.load(response).get("ok") is True
 
     def health_issues(runtime, now=None, fetch_=None):

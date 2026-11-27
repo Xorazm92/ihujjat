@@ -879,5 +879,46 @@ class PrivacyPolicyTest(unittest.TestCase):
         self.assertEqual(db.execute("SELECT COUNT(*) FROM privacy_events WHERE owner=?", (self.USER,)).fetchone()[0], 2)
 
 
+# --------------------------------------------------------------------------- Monitor va Cloudflare
+class MonitorUserAgentTest(unittest.TestCase):
+    """Cloudflare standart "Python-urllib" ni 403 bilan bloklaydi — monitor sog‘lom saytni "ochilmayapti" derdi."""
+
+    def test_health_checks_send_own_user_agent(self):
+        import io
+        import os
+        import urllib.request
+        from ihujjat.ops import monitor as adapter
+        tmp = Path(tempfile.mkdtemp(prefix="ihujjat-mon-ua-"))
+        self.addCleanup(shutil.rmtree, tmp, True)
+        cwd = os.getcwd()
+        self.addCleanup(os.chdir, cwd)
+        (tmp / "runtime.json").write_text(json.dumps({"state": "polling", "last_poll_at": "2999-01-01T00:00:00+00:00"}))
+        module = adapter.prepare(load_settings().with_overrides(runtime_dir=tmp, port=59998, public_url="", bot_token=""))
+        seen = []
+
+        class Reply(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *exc):
+                return False
+
+        def fake_urlopen(request, timeout=None):
+            seen.append(request)
+            agent = request.get_header("User-agent") if isinstance(request, urllib.request.Request) else None
+            if not agent or agent.startswith("Python-urllib"):
+                raise urllib.error.HTTPError(getattr(request, "full_url", str(request)), 403, "Forbidden", None, None)
+            return Reply(b'{"ok": true}')
+        original = urllib.request.urlopen
+        urllib.request.urlopen = fake_urlopen
+        try:
+            issues = module.health_issues(tmp)
+        finally:
+            urllib.request.urlopen = original
+        self.assertTrue(seen)
+        self.assertNotIn("web", issues)                                     # 403 bo‘lganda "web" muammo chiqardi
+        self.assertTrue(all(r.get_header("User-agent", "").startswith("iHujjat-monitor/") for r in seen))
+
+
 if __name__ == "__main__":
     unittest.main()
