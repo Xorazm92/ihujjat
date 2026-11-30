@@ -24,6 +24,8 @@ if __name__ == "__main__":
     install(bot)  # saytga Telegram orqali kirish (bot kodini o‘zgartirmasdan)
     from ihujjat.infrastructure.billing_guard import install_scoped_recovery
     install_scoped_recovery()  # bot ishga tushganda faqat o‘z rezervlarini bo‘shatadi (veb Word jarayoni buzilmaydi)
+    from ihujjat.infrastructure.pricing import install as install_pricing
+    install_pricing()  # bepul hujjatlar limiti sayt bilan bir xil (bot paketi o‘zgartirilmaydi)
     from ihujjat.infrastructure.privacy_policy import install as install_policy
     install_policy(settings.legal_dir)  # sayt bilan bir xil siyosat versiyasi va rozilik oynasi (egasi faollashtirsa)
     from ihujjat.infrastructure.notifications import install as install_notifications

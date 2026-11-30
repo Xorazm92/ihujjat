@@ -18,6 +18,7 @@ from typing import Callable
 from ..domain.errors import Conflict, DomainError, Forbidden, NotFound, ValidationFailed
 from ..domain.models import User
 from ..domain.ports import UnitOfWork
+from ..infrastructure.pricing import FREE_DOCUMENTS
 
 TZ = timezone(timedelta(hours=5))
 SPECIAL_STATES = {"approved", "rejected", "revoked"}
@@ -120,7 +121,7 @@ class AdminService:
             name = names.get(uid, "")
             if q and q not in str(uid) and q not in name.casefold():
                 continue
-            items.append({"id": uid, "name": name, "balance": balance, "free_left": max(0, 5 - used),
+            items.append({"id": uid, "name": name, "balance": balance, "free_left": max(0, FREE_DOCUMENTS - used),
                           "documents": docs, "companies": companies, "last_document": last,
                           "role": self._p().role(uid)})
         page = max(1, page)

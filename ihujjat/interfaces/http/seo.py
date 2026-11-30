@@ -16,6 +16,7 @@ import json
 import re
 from dataclasses import dataclass, field
 from typing import Callable
+from ...infrastructure.pricing import FREE_DOCUMENTS
 
 SITE = "iHujjat"
 DEFAULT_DESC = ("Rasmiy yuridik hujjat shablonlari: shartnoma, ariza, buyruq va ishonchnomalarni onlayn "
@@ -124,7 +125,7 @@ class SeoRenderer:
         return Page(title=f"{SITE} — shartnoma, ariza va buyruq shablonlari onlayn | Word",
                     description=_clip(f"{total} ta rasmiy yuridik hujjat shabloni: shartnoma, ariza, buyruq, ishonchnoma. "
                                       "Onlayn to‘ldiring, firma rekvizitlarini bir bosishda qo‘ying va Word faylini oling. "
-                                      "5 ta hujjat bepul."),
+                                      f"{FREE_DOCUMENTS} ta hujjat bepul."),
                     canonical=origin + "/", jsonld=[{"@context": "https://schema.org", "@graph": graph}], body=body)
 
     def _catalog_page(self, query: dict[str, list[str]], origin: str) -> Page:

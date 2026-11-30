@@ -18,6 +18,7 @@ import { Deferred } from '@/shared/ui/deferred';
 import { Button, Skeleton } from '@/shared/ui/primitives';
 import { Container } from '@/widgets/app-shell';
 import { Hero3D } from '@/widgets/hero-3d';
+import { FREE_DOCUMENTS } from '@/shared/lib/pricing';
 
 const FEATURES = [
   { icon: Eye, title: 'Jonli A4 ko‘rinish', text: 'Har bir kiritilgan qiymat hujjat matnida darhol ko‘rinadi. Bo‘sh yoki xato maydonni bosing — forma o‘sha joyga olib boradi.' },
@@ -38,7 +39,7 @@ const TRUST = [
 const FAQ = [
   { q: 'iHujjat nima?', a: 'O‘zbekiston qonunchiligi asosidagi rasmiy (yurxizmat.uz) yuridik hujjat shablonlari xizmati: shartnoma, ariza, buyruq, ishonchnoma va boshqalarni onlayn to‘ldirib, Word (.docx) formatida olasiz.' },
   { q: 'Ro‘yxatdan o‘tish kerakmi?', a: 'Shablonni ko‘rish, to‘ldirish va jonli ko‘rish uchun — yo‘q. Word faylini olish, firmalarni saqlash va arxiv uchun Telegram orqali kirasiz; parol kerak emas.' },
-  { q: 'Qancha turadi?', a: 'Dastlabki 5 ta hujjat bepul. Keyin har bir yangi Word hujjat 1 000 Ucoin (1 Ucoin = 1 so‘m). Arxivdagi hujjatni qayta yuklash bepul.' },
+  { q: 'Qancha turadi?', a: `Dastlabki ${FREE_DOCUMENTS} ta hujjat bepul. Keyin har bir yangi Word hujjat 1 000 Ucoin (1 Ucoin = 1 so‘m). Arxivdagi hujjatni qayta yuklash bepul.` },
   { q: 'Hujjat qaysi tilda bo‘ladi?', a: 'Hujjat matni rasmiy shablondagi kabi (o‘zbek tili, kirill yozuvi). Sayt interfeysi va maydon nomlari lotin yozuvida.' },
   { q: 'Ma’lumotlarim qayerda saqlanadi?', a: 'Xizmat bazasida, faqat sizning hisobingizga bog‘langan holda. Yaratilgan hujjatlar 90 kundan keyin tozalanadi. Batafsil — Maxfiylik siyosatida.' },
   { q: 'Bu yuridik maslahat o‘rnini bosadimi?', a: 'Yo‘q. iHujjat — shablon asosida hujjat tayyorlash vositasi. Muhim bitimlardan oldin hujjat mazmunini tekshiring va zarur bo‘lsa yurist bilan maslahatlashing.' },
@@ -107,7 +108,7 @@ export function DashboardPage() {
                 : <Button size="lg" icon={PenLine} onClick={() => navigate('/studio/2703')}>Namunani sinash</Button>}
             </motion.div>
             <motion.dl initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mt-9 flex flex-wrap gap-x-10 gap-y-4">
-              {[[tree.data?.total ?? 670, 'shablon'], [5, 'bepul hujjat'], guest ? [6, 'hujjat turi'] : [me?.documents_count ?? 0, 'siz yaratgan']].map(([v, l]) => (
+              {[[tree.data?.total ?? 670, 'shablon'], [FREE_DOCUMENTS, 'bepul hujjat'], guest ? [6, 'hujjat turi'] : [me?.documents_count ?? 0, 'siz yaratgan']].map(([v, l]) => (
                 <div key={l as string}><dt className="display text-3xl font-semibold"><CountUp value={v as number} /></dt><dd className="text-sm text-muted">{l}</dd></div>
               ))}
             </motion.dl>
@@ -276,7 +277,7 @@ export function DashboardPage() {
               <span className="grid size-12 place-items-center rounded-2xl bg-surface text-coin"><Coins className="size-6" aria-hidden /></span>
               <h2 id="price-title" className="display mt-5 text-2xl font-semibold">Narx — oddiy va shaffof</h2>
               <dl className="mt-5 grid grid-cols-2 gap-4">
-                <div className="rounded-2xl bg-surface p-4"><dt className="text-xs text-muted">Dastlabki hujjatlar</dt><dd className="display mt-1 text-3xl font-semibold">5 ta bepul</dd></div>
+                <div className="rounded-2xl bg-surface p-4"><dt className="text-xs text-muted">Dastlabki hujjatlar</dt><dd className="display mt-1 text-3xl font-semibold">{FREE_DOCUMENTS} ta bepul</dd></div>
                 <div className="rounded-2xl bg-surface p-4"><dt className="text-xs text-muted">Keyingi har bir Word</dt><dd className="display mt-1 text-3xl font-semibold">1 000 <span className="text-base">Ucoin</span></dd></div>
               </dl>
               <ul className="mt-5 space-y-2 text-sm">

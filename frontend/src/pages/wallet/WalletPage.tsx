@@ -5,10 +5,11 @@ import { LEDGER_LABELS, useWalletInfo } from '@/entities/wallet';
 import { TopupModal } from '@/features/wallet-topup';
 import { cn, formatDate, formatNumber } from '@/shared/lib/utils';
 import { Button, EmptyState, ErrorState, PageHeader, SectionTitle, Skeleton, Stat } from '@/shared/ui/primitives';
+import { FREE_DOCUMENTS } from '@/shared/lib/pricing';
 
 export function WalletPage() {
   return (
-    <RequireLogin title="Ucoin hisobingiz" text="Kiring — 5 ta hujjat bepul. Balans bot bilan umumiy.">
+    <RequireLogin title="Ucoin hisobingiz" text={`Kiring — ${FREE_DOCUMENTS} ta hujjat bepul. Balans bot bilan umumiy.`}>
       <WalletPageInner />
     </RequireLogin>
   );
@@ -21,7 +22,7 @@ function WalletPageInner() {
   return (
     <>
       <PageHeader eyebrow="iHujjat" title="Hisobim"
-        description={`Dastlabki 5 ta hujjat bepul. Keyin har bir yangi Word hujjat ${formatNumber(w?.price ?? 1000)} Ucoin. Arxivdan qayta yuklash bepul.`}
+        description={`Dastlabki ${w?.free_total ?? FREE_DOCUMENTS} ta hujjat bepul. Keyin har bir yangi Word hujjat ${formatNumber(w?.price ?? 1000)} Ucoin. Arxivdan qayta yuklash bepul.`}
         actions={<Button variant="coin" icon={Coins} onClick={() => setOpen(true)}>Hisobni to‘ldirish</Button>} />
       {error ? <ErrorState error={error} onRetry={refetch} /> : loading || !w ? (
         <div className="grid gap-3 sm:grid-cols-3">{Array.from({ length: 3 }, (_, i) => <Skeleton key={i} className="h-28 rounded-2xl" />)}</div>
@@ -29,7 +30,7 @@ function WalletPageInner() {
         <>
           <div className="grid gap-3 sm:grid-cols-3">
             <Stat label="Balans" value={formatNumber(w.balance)} hint="Ucoin" icon={Coins} tone="coin" />
-            <Stat label="Bepul hujjatlar" value={w.free_left} hint="5 tadan" icon={Gift} tone="ok" />
+            <Stat label="Bepul hujjatlar" value={w.free_left} hint={`${w.free_total ?? FREE_DOCUMENTS} tadan`} icon={Gift} tone="ok" />
             <Stat label="Keyingi hujjat narxi" value={w.next_cost ? formatNumber(w.next_cost) : 'Bepul'} hint={w.next_cost ? 'Ucoin' : 'bepul limitdan'} icon={WalletIcon} tone="brand" />
           </div>
           <div className="mt-8">

@@ -119,6 +119,7 @@ class Wallet:
     free_left: int
     available: int
     price: int
+    free_total: int = 100          # dastlabki bepul hujjatlar soni (pricing.FREE_DOCUMENTS)
 
     @property
     def next_cost(self) -> int:

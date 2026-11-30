@@ -23,6 +23,7 @@ import { Badge, Button, EmptyState, ErrorState, Field, Segmented, Select, Skelet
 import { Container } from '@/widgets/app-shell';
 import { DocumentPreview } from '@/widgets/document-preview';
 import { fieldDomId, TemplateForm } from '@/widgets/template-form';
+import { FREE_DOCUMENTS } from '@/shared/lib/pricing';
 
 interface Generated { seq: number; document_id: string; title: string; filename: string; telegram: boolean }
 
@@ -114,7 +115,7 @@ export function StudioPage({ id }: { id: string }) {
   const generate = async () => {
     if (!template || generating) return;
     if (guest) {
-      openLogin('Word faylni olish uchun Telegram orqali kiring. Dastlabki 5 ta hujjat bepul, to‘ldirganlaringiz saqlanib qoladi.');
+      openLogin(`Word faylni olish uchun Telegram orqali kiring. Dastlabki ${FREE_DOCUMENTS} ta hujjat bepul, to‘ldirganlaringiz saqlanib qoladi.`);
       return;
     }
     setSubmitted(true);
@@ -244,7 +245,7 @@ export function StudioPage({ id }: { id: string }) {
           <div>
             <p className="text-xs font-medium uppercase tracking-wider text-faint">Narxi</p>
             <p className="display text-3xl font-semibold">{special ? 'Bepul' : wallet ? (wallet.free_left > 0 ? 'Bepul' : `${formatNumber(wallet.price)} Ucoin`) : 'Bepul'}</p>
-            <p className="text-xs text-muted">{special ? 'Maxsus bo‘lim — ruxsat berilgan hamkorlar uchun' : wallet ? (wallet.free_left > 0 ? `${wallet.free_left} ta bepul hujjat qoldi` : `Balans: ${formatNumber(wallet.balance)} Ucoin`) : 'Dastlabki 5 ta hujjat — kirgandan keyin'}</p>
+            <p className="text-xs text-muted">{special ? 'Maxsus bo‘lim — ruxsat berilgan hamkorlar uchun' : wallet ? (wallet.free_left > 0 ? `${wallet.free_left} ta bepul hujjat qoldi` : `Balans: ${formatNumber(wallet.balance)} Ucoin`) : `Dastlabki ${FREE_DOCUMENTS} ta hujjat — kirgandan keyin`}</p>
           </div>
           {/* progress halqasi */}
           <div className="relative grid size-16 shrink-0 place-items-center">

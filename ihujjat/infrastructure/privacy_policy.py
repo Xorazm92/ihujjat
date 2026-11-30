@@ -29,6 +29,10 @@ MARKER = "[TASDIQLANSIN"
 FILES = {"privacy": "Maxfiylik-siyosati.md", "terms": "Foydalanish-shartlari.md", "prompt": "rozilik-oynasi.txt"}
 VERSION_RE = re.compile(r"^\d{4}-\d{2}-\d{2}\.\d+$")
 LATEST_DRAFT = "2026-11-26.3"
+# Amaldagi (bot ichidagi) matnga kiritilgan tuzatish: bepul hujjatlar soni o‘zgardi (pricing.FREE_DOCUMENTS).
+# Yangi versiya — xesh o‘zgaradi, foydalanuvchilar botda qayta rozilik beradi; eski matn privacy_documents da qoladi.
+LEGACY_VERSION = "2026-10-16.2"
+AMENDED_VERSION = "2026-11-30.1"
 _state: dict = {"legal_dir": None, "warned": set()}
 
 
@@ -104,9 +108,11 @@ def install(legal_dir: Path) -> None:
             if key not in _state["warned"]:
                 _state["warned"].add(key)
                 log.warning("Yangi maxfiylik siyosati faollashmadi, amaldagi versiya qoldi: %s", error)
-            return
+            policy = None
         if policy is None:
-            return
+            policy = _amended_legacy(self, original_document)
+            if policy is None:
+                return
         self._policy = policy
         self.version = policy["version"]
         self.digest = digest(policy)
@@ -122,7 +128,7 @@ def install(legal_dir: Path) -> None:
 
     def prompt(self, user):
         policy = getattr(self, "_policy", None)
-        if not policy:
+        if not policy or not policy.get("prompt"):
             return original_prompt(self, user)
         import secrets
         import time
@@ -136,6 +142,24 @@ def install(legal_dir: Path) -> None:
 
     __init__._ihujjat_policy = True
     cls.__init__, cls.document, cls.prompt = __init__, document, prompt
+
+
+def _amended_legacy(privacy, original_document) -> dict | None:
+    """Bot ichidagi amaldagi matn + narx tuzatishi. Bot kodi kutilmagan tarzda o‘zgargan bo‘lsa — None (tegilmaydi)."""
+    from .pricing import FREE_DOCUMENTS
+    if getattr(privacy, "version", None) != LEGACY_VERSION:
+        return None
+    texts = {}
+    for kind in ("privacy", "terms"):
+        text = original_document(privacy, kind)
+        if f"Versiya: {LEGACY_VERSION}" not in text:
+            return None
+        texts[kind] = text.replace(f"Versiya: {LEGACY_VERSION}", f"Versiya: {AMENDED_VERSION}")
+    old = "Birinchi 5 ta muvaffaqiyatli yuborilgan hujjat bepul."
+    if old not in texts["terms"]:
+        return None
+    texts["terms"] = texts["terms"].replace(old, f"Birinchi {FREE_DOCUMENTS} ta muvaffaqiyatli yuborilgan hujjat bepul.")
+    return {"version": AMENDED_VERSION, "privacy": texts["privacy"], "terms": texts["terms"], "prompt": ""}
 
 
 def status(legal_dir: Path, config: dict | None) -> tuple[str, str]:

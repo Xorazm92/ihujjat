@@ -71,7 +71,7 @@ class SqliteWalletRepository:
     def summary(self, owner: int) -> Wallet:
         data = self._store.summary(owner)
         return Wallet(balance=data["balance"], free_left=max(0, data["free_left"] - data["held_free"]),
-                      available=data["available"], price=self._legacy.PRICE)
+                      available=data["available"], price=self._legacy.PRICE, free_total=self._legacy.FREE)
 
     def reserve(self, owner: int, key: str) -> str:
         try:

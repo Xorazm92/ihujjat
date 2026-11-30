@@ -2,7 +2,7 @@ import { http } from '@/shared/api/http';
 import { useQuery } from '@/shared/api/query';
 
 export interface Wallet {
-  balance: number; free_left: number; available: number; price: number; next_cost: number; can_generate: boolean;
+  balance: number; free_left: number; free_total?: number; available: number; price: number; next_cost: number; can_generate: boolean;
 }
 export interface LedgerEntry { kind: string; amount: number; note: string; created_at: string; document_seq?: number | null }
 export interface WalletInfo { wallet: Wallet; ledger: LedgerEntry[]; amounts: number[]; demo_topup: boolean; bot: string }

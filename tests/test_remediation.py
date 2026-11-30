@@ -237,7 +237,8 @@ class PaymentConsistencyTest(unittest.TestCase):
         template = self.c.studio.describe("2703")
         self.answers = sample_answers(template)
         self.c.account.wallet(self._user())                              # hamyon yaratiladi
-        self.db.execute("UPDATE wallets SET free_used=5, balance=1000 WHERE user_id=?", (self.OWNER,))
+        from ihujjat.infrastructure.pricing import FREE_DOCUMENTS
+        self.db.execute("UPDATE wallets SET free_used=?, balance=1000 WHERE user_id=?", (FREE_DOCUMENTS, self.OWNER))   # bepullar tugagan
         self.db.commit()
 
     def tearDown(self):
@@ -825,7 +826,7 @@ class PrivacyPolicyTest(unittest.TestCase):
     def test_not_activated_without_policy_version(self):
         from ihujjat.infrastructure.privacy_policy import status
         privacy = self.privacy(self.resolved)
-        self.assertEqual(privacy.version, "2026-10-16.2")
+        self.assertEqual(privacy.version, "2026-11-30.1")                 # amaldagi matn + narx tuzatishi
         self.assertEqual(status(self.raw, self.config)[0], "pending")
 
     def test_unconfirmed_draft_is_never_activated(self):
@@ -833,7 +834,7 @@ class PrivacyPolicyTest(unittest.TestCase):
         self.config["policy_version"] = "2026-11-26.3"
         self.write_config()
         privacy = self.privacy(self.raw)                  # [TASDIQLANSIN] belgilari qolgan
-        self.assertEqual(privacy.version, "2026-10-16.2")   # amaldagi versiya ishlashda davom etadi
+        self.assertEqual(privacy.version, "2026-11-30.1")   # amaldagi versiya ishlashda davom etadi
         state, note = status(self.raw, self.config)
         self.assertEqual(state, "invalid")
         self.assertIn("tasdiqlanmagan", note)
@@ -856,7 +857,7 @@ class PrivacyPolicyTest(unittest.TestCase):
         self.assertEqual(status(self.resolved, self.config)[0], "active")
         db = new.db
         self.assertEqual({r[0] for r in db.execute("SELECT version FROM privacy_documents")},
-                         {"2026-10-16.2", "2026-11-26.3"})                    # ikkala matn saqlangan
+                         {"2026-10-16.2", "2026-11-30.1", "2026-11-26.3"})    # barcha versiyalar matni saqlangan
         self.assertEqual(db.execute("SELECT digest FROM privacy_events WHERE owner=?", (self.USER,)).fetchall(),
                          [(old_digest,)])                                    # eski rozilik hodisasi tegilmagan
         text = c.account.legal("privacy")
@@ -918,6 +919,70 @@ class MonitorUserAgentTest(unittest.TestCase):
         self.assertTrue(seen)
         self.assertNotIn("web", issues)                                     # 403 bo‘lganda "web" muammo chiqardi
         self.assertTrue(all(r.get_header("User-agent", "").startswith("iHujjat-monitor/") for r in seen))
+
+
+# --------------------------------------------------------------------------- Narx: 100 ta bepul hujjat
+class PricingTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp(prefix="ihujjat-price-"))
+        self.addCleanup(shutil.rmtree, self.tmp, True)
+
+    def test_old_wallets_table_is_migrated_without_data_loss(self):
+        from accounts import AccountStore
+        from billing import BillingStore
+        from ihujjat.infrastructure.pricing import FREE_DOCUMENTS, install, migrate_wallets
+        db = sqlite3.connect(self.tmp / "old.sqlite3")
+        db.execute("CREATE TABLE wallets (user_id INTEGER PRIMARY KEY,balance INTEGER NOT NULL DEFAULT 0 CHECK(balance>=0),"
+                   "free_used INTEGER NOT NULL DEFAULT 0 CHECK(free_used>=0 AND free_used<=5))")
+        db.executemany("INSERT INTO wallets VALUES (?,?,?)", [(1, 198000, 4), (2, 0, 5), (3, 7000, 0)])
+        db.commit()
+        install()
+        store = BillingStore(db, AccountStore(db))                      # o‘rnatilgan ilgak migratsiyani bajaradi
+        sql = db.execute("SELECT sql FROM sqlite_master WHERE name='wallets'").fetchone()[0]
+        self.assertNotIn("free_used<=5", sql.replace(" ", ""))
+        self.assertEqual(db.execute("SELECT * FROM wallets ORDER BY user_id").fetchall(), [(1, 198000, 4), (2, 0, 5), (3, 7000, 0)])
+        self.assertFalse(migrate_wallets(db))                            # idempotent
+        self.assertEqual(store.summary(2)["free_left"], FREE_DOCUMENTS - 5)
+        with db:                                                         # eski cheklov 6 ni rad etardi
+            db.execute("UPDATE wallets SET free_used=50 WHERE user_id=2")
+        self.assertEqual(store.summary(2)["free_left"], FREE_DOCUMENTS - 50)
+        with self.assertRaises(sqlite3.IntegrityError):                  # manfiy qiymat hali ham taqiqlangan
+            with db:
+                db.execute("UPDATE wallets SET free_used=-1 WHERE user_id=2")
+        self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
+
+    def test_free_documents_beyond_five_and_wallet_reports_total(self):
+        from ihujjat.domain.models import User
+        from ihujjat.infrastructure.pricing import FREE_DOCUMENTS
+        settings = load_settings().with_overrides(runtime_dir=self.tmp / "rt", static_dir=self.tmp, auth_mode="local",
+                                                  bot_token="", user_id=4242)
+        c = build_container(settings)
+        answers = sample_answers(c.studio.describe("2703"))
+        c.account.wallet(User(id=4242, name="t", is_owner=True))
+        charges = [c.studio.generate(4242, "2703", answers, f"free{i:04d}x")["charge"] for i in range(7)]
+        self.assertEqual(charges, ["free"] * 7)                          # oldin 6-hujjat pullik edi
+        w = c.account.wallet(User(id=4242, name="t", is_owner=True))
+        data = w if isinstance(w, dict) else w.to_dict()
+        wallet = data.get("wallet", data)
+        self.assertEqual((wallet["free_left"], wallet["free_total"]), (FREE_DOCUMENTS - 7, FREE_DOCUMENTS))
+
+    def test_terms_amendment_requires_reconsent_and_keeps_history(self):
+        from types import SimpleNamespace
+        from privacy import Privacy
+        from ihujjat.infrastructure.privacy_policy import install as install_policy
+        install_policy(ROOT / "outputs" / "ihujjat-legal")
+        db = sqlite3.connect(self.tmp / "p.sqlite3")
+        config = {"enabled": True, "operator_name": "Sinov", "contact": "@sinov", "retention_days": 90}
+        p = Privacy(SimpleNamespace(companies=SimpleNamespace(db=db)), dict(config))
+        self.assertEqual(p.version, "2026-11-30.1")
+        terms = p.document("terms")
+        self.assertIn("Birinchi 100 ta muvaffaqiyatli yuborilgan hujjat bepul.", terms)
+        self.assertNotIn("Birinchi 5 ta", terms)
+        self.assertIn("Versiya: 2026-11-30.1", terms)
+        with db:                                                         # eski versiyaga berilgan rozilik
+            db.execute("INSERT INTO privacy_consents VALUES (7,'2026-10-16.2','old',datetime('now'),NULL)")
+        self.assertFalse(p.valid(7))                                      # qayta rozilik shart
+        self.assertEqual({r[0] for r in db.execute("SELECT version FROM privacy_documents")}, {"2026-10-16.2", "2026-11-30.1"})
 
 
 if __name__ == "__main__":

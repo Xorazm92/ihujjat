@@ -81,6 +81,8 @@ def build_container(settings: Settings | None = None, recover_holds: bool = True
     from .infrastructure.outbox import OutboxWorker
     worker = OutboxWorker(new_uow)                 # ishonchli yetkazish (serve() da ishga tushadi)
     install_notifications(settings.bot_token, worker)   # bot bilan bir xil bildirishnomalar
+    from .infrastructure.pricing import install as install_pricing
+    install_pricing()                              # 100 ta bepul hujjat — bot bilan bir xil (BillingStore dan OLDIN)
     from .infrastructure.privacy_policy import install as install_policy
     install_policy(settings.legal_dir)             # yangilangan siyosat (faqat egasi faollashtirsa) — bot bilan bir xil
     delivery = TelegramDelivery(new_uow, worker)
